@@ -1,0 +1,171 @@
+{
+  "case_id": "T37-REF-BOX",
+  "rama": {
+    "id": "REF-BOX",
+    "jednostki": "m",
+    "uklad": "prawoskretny"
+  },
+  "geometria_z": "../../startowe/models/REF-BOX/case.json",
+  "eksporty": {
+    "CFD": {
+      "eksport": "CFD",
+      "format": "OpenFOAM polyMesh",
+      "mesh_id": "T37-REF-BOX:T37_CFD:6168c472b424f166",
+      "siatka": {
+        "id": "T37_CFD",
+        "typ": "tet",
+        "h_m": 0.07
+      },
+      "rama": {
+        "id": "REF-BOX",
+        "jednostki": "m",
+        "uklad": "prawoskretny"
+      },
+      "pliki_sha256": {
+        "points": "edb391ca02539d41d386fb0a9c86929d68d5ca20174a8a05685834921f0d5b98",
+        "faces": "2188e192f53eb44bf96989452f6f25a969a1061d9dc8f09124dde0f9366975d6",
+        "owner": "30220393e51da33de758d15a86ef62eef82898f893a97166b5f78959098aa879",
+        "neighbour": "57c99e73afb2fb34d8bdf6facc3bb614aa577ddbfa01665facbe552d6cd98c95",
+        "boundary": "d1daaa2414928a55b4e2d29efe62e06bf74b9a1a6263e310e34782795c0635b5",
+        "cellZones": "a0af9b9b9b340f8875602fe5c6bcd6cf369bb9539a287136be90bb8ae0f3f3f6"
+      },
+      "encje": {
+        "sciany": {
+          "rodzaj": "patch",
+          "typ": "wall",
+          "n_scian": 704,
+          "n_wezlow": 367,
+          "pole_m2": 1.1,
+          "wektor_pola_m2": [
+            -0.2000000000000001,
+            4.336808689942018e-19,
+            -4.119968255444917e-18
+          ],
+          "obwiednia_m": [
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            0.4
+          ],
+          "normalna_zadana": "na_zewnatrz",
+          "mesh_id": "T37-REF-BOX:T37_CFD:6168c472b424f166",
+          "pole_geo_m2": 1.1
+        },
+        "panel_x_max": {
+          "rodzaj": "patch",
+          "typ": "wall",
+          "n_scian": 120,
+          "n_wezlow": 75,
+          "pole_m2": 0.2,
+          "wektor_pola_m2": [
+            0.20000000000000004,
+            0.0,
+            0.0
+          ],
+          "obwiednia_m": [
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            0.4
+          ],
+          "normalna_zadana": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "mesh_id": "T37-REF-BOX:T37_CFD:6168c472b424f166",
+          "pole_geo_m2": 0.2
+        },
+        "strefa_luku": {
+          "rodzaj": "cellZone",
+          "n_komorek": 461,
+          "V_m3": 0.01999999999999999,
+          "mesh_id": "T37-REF-BOX:T37_CFD:6168c472b424f166",
+          "V_geo_m3": 0.020000000000000007
+        },
+        "gaz_poza_strefa": {
+          "rodzaj": "cellZone",
+          "n_komorek": 1808,
+          "V_m3": 0.08000000000000002,
+          "mesh_id": "T37-REF-BOX:T37_CFD:6168c472b424f166",
+          "V_geo_m3": 0.08
+        }
+      }
+    },
+    "FEA": {
+      "eksport": "FEA",
+      "format": "CalculiX INP",
+      "mesh_id": "T37-REF-BOX:T37_FEA:9a0467ea38ab999b",
+      "siatka": {
+        "id": "T37_FEA",
+        "typ": "quad",
+        "h_m": 0.05,
+        "element": "S4",
+        "przenumerowanie": {
+          "ziarno": 37,
+          "wezly_od": 100001,
+          "elementy_od": 500001
+        }
+      },
+      "rama": {
+        "id": "REF-BOX",
+        "jednostki": "m",
+        "uklad": "prawoskretny"
+      },
+      "pliki_sha256": {
+        "FEA_B.inp": "fce8c2dba53ab02bc8d8ff314e23468f6ad801bb47ea8f9f45aa4517be635997"
+      },
+      "encje": {
+        "panel_x_max": {
+          "rodzaj": "ELSET+NSET",
+          "n_elementow": 80,
+          "n_wezlow": 99,
+          "nset_n": 99,
+          "nset_rowny_wezlom": true,
+          "typy": [
+            "S4"
+          ],
+          "pole_m2": 0.2,
+          "wektor_pola_m2": [
+            0.20000000000000012,
+            0.0,
+            0.0
+          ],
+          "obwiednia_m": [
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            0.4
+          ],
+          "normalna_zadana": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "mesh_id": "T37-REF-BOX:T37_FEA:9a0467ea38ab999b",
+          "pole_geo_m2": 0.2
+        }
+      }
+    }
+  },
+  "pary": [
+    {
+      "nazwa": "panel_x_max",
+      "CFD": "panel_x_max",
+      "FEA": "panel_x_max"
+    }
+  ],
+  "poprzednie": {
+    "FEA": {
+      "mesh_id": "T37-REF-BOX:T37_FEA:802e4a61b3456e47",
+      "plik": "FEA/FEA_R.inp",
+      "uwaga": "numeracja Gmsh; zastąpiona eksportem przenumerowanym"
+    }
+  }
+}

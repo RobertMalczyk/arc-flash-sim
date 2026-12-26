@@ -1,0 +1,82 @@
+{
+  "case_id": "T37-REF-BOX",
+  "family_id": "synthetic-T37",
+  "role": "TECH",
+  "revision": 1,
+  "uwaga": "karta TECH przygotowana przez agenta (K05.3, T37); wymiary, początek i płat z karty REF-BOX właściciela",
+  "geometria_z": "../../startowe/models/REF-BOX/case.json",
+  "rama": {
+    "id": "REF-BOX",
+    "jednostki": "m",
+    "uklad": "prawoskretny"
+  },
+  "strefa": {
+    "nazwa": "strefa_luku",
+    "ksztalt": "prostopadloscian",
+    "origin_m": [
+      0.2,
+      0.0,
+      0.0
+    ],
+    "dims_m": [
+      0.1,
+      0.5,
+      0.4
+    ]
+  },
+  "encje_CFD": [
+    {
+      "nazwa": "strefa_luku",
+      "rodzaj": "cellZone",
+      "wymagana": true
+    },
+    {
+      "nazwa": "gaz_poza_strefa",
+      "rodzaj": "cellZone",
+      "wymagana": true
+    },
+    {
+      "nazwa": "panel_x_max",
+      "rodzaj": "patch",
+      "wymagana": true,
+      "plat": true
+    },
+    {
+      "nazwa": "sciany",
+      "rodzaj": "patch",
+      "wymagana": true,
+      "reszta": true
+    }
+  ],
+  "encje_FEA": [
+    {
+      "nazwa": "panel_x_max",
+      "rodzaj": "ELSET+NSET",
+      "wymagana": true,
+      "plat": true
+    }
+  ],
+  "pary": [
+    {
+      "nazwa": "panel_x_max",
+      "CFD": "panel_x_max",
+      "FEA": "panel_x_max"
+    }
+  ],
+  "siatka_CFD": {
+    "id": "T37_CFD",
+    "typ": "tet",
+    "h_m": 0.07
+  },
+  "siatka_FEA": {
+    "id": "T37_FEA",
+    "typ": "quad",
+    "h_m": 0.05,
+    "element": "S4",
+    "przenumerowanie": {
+      "ziarno": 37,
+      "wezly_od": 100001,
+      "elementy_od": 500001
+    }
+  }
+}

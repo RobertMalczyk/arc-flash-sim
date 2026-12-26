@@ -1,0 +1,47 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_V2_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T22R",
+    "przypadek": "SYN-T22R-L1",
+    "sensor_id": "V2",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzgledne_p_ref",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_ref(t)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.45,
+      0.25,
+      0.2
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_V2_EXP.csv",
+  "sha256": "4c13b32f813a6ea0e550e45dbc7fab0dc8f83dd713b0a82da309a23d76f27f07",
+  "plik_p_ref": "R_V2_EXP_pref.csv",
+  "sha256_p_ref": "570eba57b1ce4c95cd59681900415c7e9d79cb8ae6e75703ff906e7bb15a949e",
+  "p_ref_opis": "port odniesienia w komorze po drugiej stronie przegrody (2 ms + węzły zdarzenia)",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_4.py)",
+  "uwaga": "czujnik różnicowy; krótki spadek p_ref o 10 kPa w 20,5 ms między próbkami prognozy (1 ms)"
+}

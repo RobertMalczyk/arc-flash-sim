@@ -1,0 +1,6 @@
+f9d886595c0b3a459b233e496fb24d4cede94df0703aed957edb1baaae49b980  models/REF-BOX/case.json
+81b5b468e0396edbf9ed5ace120c77dfbf18ab387ffb5899abb9a0d7e6121d3d  models/REF-BOX/power.csv
+d0d4b19272c19aea04cd815b941de64655d2933068b56c56edee6cf5d29897a7  models/REF-PAIR/case.json
+1abae146e717d51f1bf79711951d799d9d4bd55f699fbaa9ba5eeadae22d8b26  reference/technical-oracles.json
+cbc313aa114e564cb8dcbbd6fb29e30fffb11719bdb9fce3f121c07e67ee78de  models/LI-CYL/case.json
+86ab120d24d8fe49c0ce3565c621c8d18ccb3a0fa090b8760243cfb1f49b38af  models/LI-CYL/envelope.geo

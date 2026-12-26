@@ -1,0 +1,22 @@
+{
+ "opis": "K06.4 (T16 + T47): wzorzec rachunkowy (raporty/K06_4_specyfikacja.md). Czytają go tylko testy.",
+ "pole": {"wzor": "p(x, t) = 100000 + 1000*x + 50000*t [Pa], ciśnienie absolutne", "p0_Pa": 100000.0, "dp_dx_Pa_m": 1000.0,
+          "dp_dt_Pa_s": 50000.0, "rozpietosc_Pa": 1000.0, "chwile_s": [0.0, 0.001, 0.002], "n_punktow": 315, "n_komorek": 160,
+          "h_min_m": 0.01118033988749895},
+ "sondy_pole": {
+  "P-01": {"typ": "wartosc_lokalna", "xyz_siatki_m": [0.25, 0.085, 0.035], "typ_cisnienia": "absolutne", "wartosci_Pa": [100250.0, 100300.0, 100350.0]},
+  "P-02": {"typ": "wartosc_lokalna", "xyz_siatki_m": [0.62, 0.13, 0.07], "typ_cisnienia": "przyrost", "wartosci_Pa": [0.0, 50.0, 100.0]},
+  "P-03": {"typ": "wartosc_lokalna", "xyz_siatki_m": [0.837, 0.115, 0.022], "typ_cisnienia": "absolutne", "wartosci_Pa": [100837.0, 100887.0, 100937.0]},
+  "WALL-01": {"typ": "srednia_powierzchniowa", "plat": "plat_y0", "A_m2": 0.1, "typ_cisnienia": "absolutne", "wartosci_Pa": [100500.0, 100550.0, 100600.0]},
+  "WALL-02": {"typ": "srednia_powierzchniowa", "plat": "panel_x_max", "A_m2": 0.02, "typ_cisnienia": "absolutne", "wartosci_Pa": [101000.0, 101050.0, 101100.0]}
+ },
+ "rdzen_T47": {"P-01_t0_Pa": 100250.0, "WALL-01_t0_Pa": 100500.0},
+ "typy": {"P-01": "wartosc_lokalna", "P-02": "wartosc_lokalna", "P-03": "wartosc_lokalna", "WALL-01": "srednia_powierzchniowa",
+          "WALL-02": "srednia_powierzchniowa", "ANG-01": "kat_zawiasu", "CH-01": "srednia_komory", "S_A": "wartosc_lokalna", "S_B": "wartosc_lokalna"},
+ "liczby_rekordow": {"P-01": 3, "P-02": 3, "P-03": 3, "WALL-01": 3, "WALL-02": 3, "ANG-01": 3, "CH-01": 101, "S_A": 2600, "S_B": 2600},
+ "probes": {"S_A": [1.505, 0.005, 0.005], "S_B": [2.505, 0.005, 0.005], "h_m": 0.01, "operator": "wartosc_komorki"},
+ "zerod": {"wzor": "p_abs = 100000 + 2000*t [Pa], t ≤ 0,1 s (REF-BOX 0D: (γ−1)·kₚ·P/V = 0,4·500/0,1)", "p0_Pa": 100000.0, "dp_dt_Pa_s": 2000.0,
+           "typ": "srednia_komory", "nosnik": "region:gaz"},
+ "tol": {"T47_Pa": 1.0, "rozpietosc_ulamek": 0.01, "pozycja_h": 0.1, "powrot_m": 1e-12, "blad_pozycji_vtk_m": 1e-12, "vtk_Pa": 1e-6,
+         "probes": 1e-12, "pole_wzgl": 1e-9, "zerod_plik": 1e-12, "zerod_wzor_wzgl": 1e-6, "W_Pa": 1e-9, "wezly_Pa": 1e-9}
+}

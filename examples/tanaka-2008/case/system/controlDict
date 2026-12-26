@@ -1,0 +1,87 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      controlDict;
+}
+
+application     rhoPimpleFoam;
+startFrom       startTime;
+startTime       0.0;
+stopAt          endTime;
+endTime         0.1401;
+deltaT          1e-05;
+writeControl    timeStep;
+writeInterval   1000;
+purgeWrite      0;
+writeFormat     ascii;
+writePrecision  15;
+writeCompression off;
+timeFormat      general;
+timePrecision   6;
+runTimeModifiable false;
+
+functions
+{
+    sensor
+    {
+        type            probes;
+        libs            (sampling);
+        fields          (p);
+        probeLocations  ((0.540006993440999 0.0119074227783533 -0.00669846846532817));   // pressure sensor
+        interpolationScheme cell;
+        writeControl    timeStep;
+        writeInterval   1;
+        log             false;
+    }
+    average
+    {
+        type            volFieldValue;
+        libs            (fieldFunctionObjects);
+        fields          (p T rho);
+        operation       volAverage;
+        regionType      all;
+        writeFields     false;
+        writeControl    timeStep;
+        writeInterval   1;
+        log             false;
+    }
+    mass
+    {
+        type            volFieldValue;
+        libs            (fieldFunctionObjects);
+        fields          (rho);
+        operation       volIntegrate;
+        regionType      all;
+        writeFields     false;
+        writeControl    timeStep;
+        writeInterval   1;
+        log             false;
+    }
+    maximum
+    {
+        type            volFieldValue;
+        libs            (fieldFunctionObjects);
+        fields          (p T);
+        operation       max;
+        regionType      all;
+        writeFields     false;
+        writeControl    timeStep;
+        writeInterval   1;
+        log             false;
+    }
+    minimum
+    {
+        type            volFieldValue;
+        libs            (fieldFunctionObjects);
+        fields          (p T rho);
+        operation       min;
+        regionType      all;
+        writeFields     false;
+        writeControl    timeStep;
+        writeInterval   1;
+        log             false;
+    }
+}

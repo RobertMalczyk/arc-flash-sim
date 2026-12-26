@@ -1,0 +1,16 @@
+{
+  "opis": "K12.1 karta TECH (agent): mapowanie przestrzenne obciążenia panelu panel_x_max, jedna chwila; raporty/K12_1_specyfikacja.md",
+  "t_s": 0.1,
+  "punkt_momentu_m": [0.5, 0.15, 0.1],
+  "pola": {
+    "S": {"opis": "stałe, Δp = 10 kPa", "p0_Pa": 110000.0, "dp_dy_Pa_m": 0.0, "dp_dz_Pa_m": 0.0, "y0_m": 0.25, "z0_m": 0.2},
+    "L": {"opis": "liniowe", "p0_Pa": 110000.0, "dp_dy_Pa_m": 8000.0, "dp_dz_Pa_m": 20000.0, "y0_m": 0.25, "z0_m": 0.2},
+    "Z": {"opis": "podciśnienie gazu, Δp = −10 kPa", "p0_Pa": 90000.0, "dp_dy_Pa_m": 0.0, "dp_dz_Pa_m": 0.0, "y0_m": 0.25, "z0_m": 0.2}
+  },
+  "otoczenie": {"wartosc": 100000.0, "jednostka": "Pa", "typ": "absolutne", "zrodlo": "karta TECH K12.1: stałe 100 kPa abs po stronie zewnętrznej"},
+  "sciany": {
+    "zwykla": {"plus": "gaz", "minus": "otoczenie", "normalna": [1.0, 0.0, 0.0]},
+    "odwrocona_spojnie": {"plus": "otoczenie", "minus": "gaz", "normalna": [-1.0, 0.0, 0.0]},
+    "X1_odwrocona_normalna": {"plus": "gaz", "minus": "otoczenie", "normalna": [-1.0, 0.0, 0.0]}
+  }
+}

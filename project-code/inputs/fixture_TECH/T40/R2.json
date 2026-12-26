@@ -1,0 +1,15 @@
+{
+  "charakter": "TECH syntetyczny (K03.3, T40), nie pomiar",
+  "generator": "tools/gen_T40.py",
+  "rejestrator": "REJ-E",
+  "zegar": "E",
+  "port": "PORT-LUK-1",
+  "topologia": "1f",
+  "fazy": [
+    "L1"
+  ],
+  "odniesienie_napiecia": "elektroda_2",
+  "kierunek_pradu": "do_portu",
+  "t_znacznik_lok_s": 1.01,
+  "fs_nom_Hz": 1000.0
+}

@@ -1,0 +1,23 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvSchemes;
+}
+// K02.8 / T29 R: zamknięta bryła REF-BOX 0,5 x 0,5 x 0,4 m, stan jednorodny p0 = 101325 Pa, T0 = 300 K, U = 0.
+
+ddtSchemes      { default Euler; }
+gradSchemes     { default Gauss linear; }
+divSchemes
+{
+    default         none;
+    div(phi,U)      Gauss linear;
+    div(phi,e)      Gauss linear;
+    div(phi,K)      Gauss linear;
+    div(phiv,p)     Gauss linear;
+    div(((rho*nuEff)*dev2(T(grad(U))))) Gauss linear;
+}
+laplacianSchemes { default Gauss linear corrected; }
+interpolationSchemes { default linear; }
+snGradSchemes   { default corrected; }

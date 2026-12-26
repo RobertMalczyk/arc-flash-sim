@@ -1,0 +1,47 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_V4_WZGL",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T22R",
+    "przypadek": "SYN-T22R-L1",
+    "sensor_id": "V4",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzgledne_p_ref",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_ref(t)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_V4_WZGL.csv",
+  "sha256": "0d9827755107f4a82164ec66edde560cdfad7a33637eac98b72965757b9ad0a8",
+  "plik_p_ref": "R_V4_WZGL_pref.csv",
+  "sha256_p_ref": "6385c1d48c5b49fc238afe8df55f009d80407de0d48a054e0113de21f7c70830",
+  "p_ref_opis": "port odniesienia",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_4.py)",
+  "uwaga": "pułapka F13: ten sam sensor_id co V4, typ wzgledne_p_ref i odniesienie p_ref(t) (dwa pola klucza różne)"
+}

@@ -1,0 +1,63 @@
+{
+ "opis": "K15.6d (C5): teksty angielskie filmu i plansz (D-JEZYK-FILMU v1), po recenzji (uzupełnienie 1 spec.). Liczby w nawiasach {} wypełnia kod z plików źródłowych.",
+ "etykieta": "scenario variant, not validation",
+ "naglowek": "Switchgear, second scenario (C5) — {etykieta}   |   t = {t_ms} ms   |   arc source {P_MW} MW, {t_od_ms}–{t_do_ms} ms: {stan}",
+ "stan": {"on": "ON", "off": "OFF"},
+ "slad": "film {run_id}  |  fields {run_pola}, instant {chwila} s  |  pressures and flap {run_oceny}  |  panel {run_panelu}  |  view: {ujecie}",
+ "ujecia": {"przekroj": "front, section x = 0.457 m", "ukos": "oblique 3D, sections x = 0.457 m and z = 1.143 m", "gora": "top, section z = 1.143 m"},
+ "tytuly": {"T": "Gas temperature T [K] (log scale, fixed)", "dp_kPa": "Overpressure p − p₀ [kPa] (fixed scale), p₀ = {p0_kPa} kPa", "magU": "Gas speed |U| [m/s] (fixed scale), arrows: direction only"},
+ "geometria": {"otoczenie": "ambient", "wylacznik": "breaker compartment", "luk": "arc compartment", "strefa": "arc zone", "otwor": "opening", "klapa": "flap", "panel": "panel\n(×20)"},
+ "info": "Flap angle θ = {theta}°.   Panel centre deflection {u} (drawn ×20).",
+ "u_mm": "u = {u} mm", "u_brak": "u: first record at 1 ms",
+ "wykresy": {"p": "Mean overpressure (solid) and wall probes (dotted)", "T": "Temperature: mean (solid) and maximum (dashed)", "theta": "Flap angle θ", "u": "Panel centre deflection u"},
+ "osie": {"t": "t [ms]", "p": "p − p₀ [kPa]", "T": "T [K]", "theta": "θ [°]", "u": "u [mm]"},
+ "serie": {"p_luk": "arc compartment", "p_wyl": "breaker compartment", "p_panel": "on the panel", "S1_wyl": "probe S1", "S2_luk": "probe S2", "S3_panel": "probe S3",
+           "T_luk": "arc comp., mean", "T_wyl": "breaker comp., mean", "Tmax_luk": "arc comp., max", "Tmax_wyl": "breaker comp., max", "theta": "flap angle", "u": "deflection"},
+ "gdzie_U_max": {"otwor": "at the opening in the partition", "klapa": "at the flap opening", "inne": "away from both openings"},
+ "zastrzezenia": {
+  "A1": "Gas speed: up to {U_max} m/s ({t_U_max} ms), {gdzie}. Above the flap: up to {U_jet} m/s; in the CFD the flap is an opening on a fixed mesh, so speeds next to the flap come from that substitute model.",
+  "A2": "Ambient temperature up to {T_amb} K ({t_T_amb} ms) follows from the energy rule of the flap model, not from a resolved outflow.",
+  "A3": "Mean temperature of the arc compartment: up to {T_vol} K averaged by volume, {T_mass} K averaged by mass.",
+  "A4": "Maximum temperature {T_max} K ({t_T_max} ms) is a result of the volumetric heat source and ideal gas with constant heat capacity. It is not the arc temperature.",
+  "C": "Known numerical flaw: in some cells the computed temperature falls up to {dT} K below the lowest physically possible value."
+ },
+ "podstawa": "Computed on a laptop to show the phenomena, not for accuracy. C5 was not compared with any measurement.",
+ "plansza_napis": "static board {k}/2: {tytul} | film {run_id}",
+ "plansza_1": {
+  "tytul": "Second scenario (C5): what changed and where the numbers come from",
+  "kolumny": ["Quantity", "First film (V3)", "This film (C5)", "Origin of the C5 value"],
+  "wiersze": [
+   ["Arc power", "{P_V3} MW", "{P_C5} MW", "publication: {E_kema} MJ in {t_kema} s (NIST TN 2188, p. 236)"],
+   ["Arc duration", "{t_V3} ms", "{t_C5} ms", "longest in the checked range of the numerical scheme"],
+   ["Depth of the arc compartment", "{d_V3} m", "{d_C5} m", "agent's choice: same flap with 0.1 m margins"],
+   ["Opening in the partition", "{o_V3} × {o_V3} m", "{o_C5} × {o_C5} m", "agent's choice, made knowing the NIST pressure ratio"],
+   ["Panel model (same size and steel)", "elastic", "elastic–plastic", "higher load expected; no hardening assumed"],
+   ["Outer size, flap, gas, heat share", "same", "same", "flap and arc zone moved to mid-compartment"]
+  ],
+  "tekst": [
+   "Why a second film: V3 gave a lower peak pressure than the NIST tests in an enclosure of the same outer size, and almost equal peaks in both compartments.",
+   "The NIST values (peak about {nist_szczyt} kPa, breaker-to-arc ratio {nist_min}–{nist_max}) were known before the parameters were chosen, so a similar result would prove nothing.",
+   "The inside of the NIST enclosure is not known to us. The source is also inconsistent: p. 236 gives {E_kema} MJ, p. 140 says that arc energy was not measured."
+  ]
+ },
+ "plansza_2": {
+  "tytul": "Both scenarios side by side",
+  "wykres": "Mean overpressure in the two compartments [kPa]",
+  "legenda": ["V3, arc compartment", "V3, breaker compartment", "C5, arc compartment", "C5, breaker compartment"],
+  "kolumny": ["Computed result", "V3", "C5"],
+  "wiersze": [
+   ["Peak in the arc compartment", "{pl_V3} kPa", "{pl_C5} kPa"],
+   ["Peak in the breaker compartment", "{pw_V3} kPa", "{pw_C5} kPa"],
+   ["Breaker-to-arc ratio of peaks", "{r_V3}", "{r_C5}"],
+   ["Flap released", "{z_V3} ms", "{z_C5} ms"],
+   ["Max. panel centre deflection", "{u_V3} mm", "{u_C5} mm"]
+  ],
+  "tekst": [
+   "What it shows: how all changes listed on the first board, taken together, alter the course of events.",
+   "What it does not show: agreement with a test. C5 was not compared with any measurement.",
+   "C5 uses a finer mesh and half the time step of V3: with the V3 time step the run failed at 73.6 ms. Convergence was not studied for C5.",
+   "The effect of the simplified flap work on the C5 pressures was not measured.",
+   "The panel frame is perfectly rigid in the model; a real frame may let the panel deflect more. Panel model: V3 elastic, C5 elastic–plastic."
+  ]
+ }
+}

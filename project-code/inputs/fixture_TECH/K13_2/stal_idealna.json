@@ -1,0 +1,41 @@
+{
+ "material": "stal_idealna_TECH",
+ "rola": "TECH (karta syntetyczna, nie dane panelu) — pręt idealnie sprężysto-plastyczny do T15",
+ "rodzaj": "stal_izotropowa",
+ "zakres_T_K": [
+  273.15,
+  373.15
+ ],
+ "E": {
+  "wartosc": 200,
+  "jednostka": "GPa"
+ },
+ "nu": {
+  "wartosc": 0.3,
+  "jednostka": "-"
+ },
+ "rho": {
+  "wartosc": 7850,
+  "jednostka": "kg/m3"
+ },
+ "krzywa_plastyczna": {
+  "kolumny": [
+   "sigma",
+   "eps_pl"
+  ],
+  "jednostka_sigma": "MPa",
+  "punkty": [
+   [
+    250,
+    0.0
+   ]
+  ]
+ },
+ "pochodzenie": {
+  "E, nu": "Katalog T38 (E 200 GPa, ν 0,3)",
+  "sigma_y": "wybór agenta: 250 MPa, ta sama wartość co w karcie TECH T38 (K05.4)",
+  "krzywa jednopunktowa (bez wzmocnienia)": "wymóg T15 (Katalog): pręt idealnie sprężysto-plastyczny; w CCX *PLASTIC z jednym wierszem = plastyczność idealna",
+  "rho, zakres_T": "jak karta TECH T38 (wybór agenta, K05.4)",
+  "data": "2026-12-09, K13.2 (raporty/K13_2_specyfikacja.md)"
+ }
+}

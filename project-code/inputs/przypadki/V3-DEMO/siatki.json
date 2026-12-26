@@ -1,0 +1,16 @@
+{
+  "schemat": "siatki-V3-v1",
+  "case_id": "V3-DEMO",
+  "karta": "zrodla/karty_V3/DEMO-V3.json",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-14; spec. raporty/K15_2b_specyfikacja.md",
+  "rama": {"id": "V3-rama-1", "jednostka": "m"},
+  "CFD": {"id": "CFD_h008", "typ": "tet", "h_obudowa_m": 0.08, "h_otoczenie_m": 0.5,
+          "pochodzenie": {"etykieta": "wybór agenta",
+                          "uzasadnienie": "rząd 10⁵ komórek: koszt B3 w limicie D04 v2 (≤ 24 h solverów); Li K06.7 miało 64 tys. komórek przy h 0,04 m na 0,31 m³; otoczenie (warunek oddalony) rzadziej",
+                          "wplyw": "ściany płaskie: V i pola nie zależą od h; zbieżność sond ocenia B3 (T09)"}},
+  "FEA": {"id": "FEA_panel_h0025", "element": "S4", "h_m": 0.025, "przenumerowanie": {"ziarno": 20261214, "wezly_od": 5001, "elementy_od": 9001},
+          "pochodzenie": {"etykieta": "wybór agenta",
+                          "uzasadnienie": "czworokąty transfinite 28 × 40 na panelu 0,7 × 1,0 m (jak płat T37 w K05.3); przenumerowanie sprawdza tożsamość encji",
+                          "wplyw": "element i podpory w CCX oraz zbieżność u_max ustala B4 (T09)"}},
+  "para_panelu": {"nazwa": "panel", "CFD": "panel_y_max", "FEA": "panel_y_max"}
+}

@@ -1,0 +1,59 @@
+{
+  "opis": "Wzorzec analityczny T40 (K03.3). Czyta go wyłącznie warstwa testowa.",
+  "port_luku": "PORT-LUK-1",
+  "okno_s": [
+    0.0,
+    0.1
+  ],
+  "T_s": 0.1,
+  "R1": {
+    "E_J": 20.0,
+    "P_W": 200.0
+  },
+  "R2": {
+    "E_J": 20.0,
+    "P_W": 200.0,
+    "U_V": 20.0,
+    "I_A": 10.0
+  },
+  "R3": {
+    "luka_s": [
+      0.039,
+      0.05
+    ],
+    "E_pokryte_J": 17.8,
+    "pokrycie": 0.89
+  },
+  "PR1": {
+    "I_A": 10.0,
+    "U_luk_V": 20.0,
+    "P_W": 200.0,
+    "E_J": 20.0,
+    "wersja_prawa_luku": "ZAST-U-STALE-1.0",
+    "wzor": "I = (U_zr − U_łuk)/R = (30 − 20)/1 = 10 A; P = U_łuk·I = 200 W; E = P·0,1 s = 20 J"
+  },
+  "G1": {
+    "I_A": 0.0,
+    "P_W": 0.0,
+    "E_J": 0.0,
+    "flaga": "luk_niepodtrzymany"
+  },
+  "E1": {
+    "E_J": 20.0,
+    "bilans": "zgodny",
+    "e": 0.0
+  },
+  "E2": {
+    "E_J": 25.0,
+    "bilans": "niezgodny",
+    "e": 0.25
+  },
+  "kody": {
+    "X1": "E_POMIAR_W_PREDICTIVE",
+    "X2": "E_POMIAR_W_PREDICTIVE",
+    "X3": "E_PRAWO",
+    "X4": "E_ZAKRES",
+    "E1_czas": "E_BRAK_PT"
+  },
+  "N1_P_zwarcie_W": 900.0
+}

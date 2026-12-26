@@ -1,0 +1,112 @@
+{
+  "schemat": "M18-prognoza-v1",
+  "rodzina": "SYN-T51",
+  "przypadek": "SYN-T51-L1",
+  "opis": "TECH: syntetyczna prognoza p(t) sond P1–P4 (siatka 0,1 ms), jawna; nie wynik modelu",
+  "obserwacje": [
+    {
+      "obs_id": "P1",
+      "klucz": {
+        "rodzina": "SYN-T51",
+        "przypadek": "SYN-T51-L1",
+        "sensor_id": "P1",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzrost_od_zaplonu",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_abs(t_zaplonu)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.25,
+          0.25,
+          0.2
+        ],
+        "t_zaplonu_s": 0.0,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "P1.csv",
+      "sha256": "0d5127062d39b2f5536206a308efff85a7d56a6e20e163f621617b56d1579121"
+    },
+    {
+      "obs_id": "P2",
+      "klucz": {
+        "rodzina": "SYN-T51",
+        "przypadek": "SYN-T51-L1",
+        "sensor_id": "P2",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzrost_od_zaplonu",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_abs(t_zaplonu)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.45,
+          0.25,
+          0.2
+        ],
+        "t_zaplonu_s": 0.0,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "P2.csv",
+      "sha256": "f032ccf5538686b01cc4e31834f78e457b8e91ea4c2ffbf0380a18067972aba7"
+    },
+    {
+      "obs_id": "P3",
+      "klucz": {
+        "rodzina": "SYN-T51",
+        "przypadek": "SYN-T51-L1",
+        "sensor_id": "P3",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzrost_od_zaplonu",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_abs(t_zaplonu)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.25,
+          0.05,
+          0.35
+        ],
+        "t_zaplonu_s": 0.0,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "P3.csv",
+      "sha256": "5624d49759b0e485d2982a9527e5c6c3ba949722b48943a960d0e0e74e285f01"
+    },
+    {
+      "obs_id": "P4",
+      "klucz": {
+        "rodzina": "SYN-T51",
+        "przypadek": "SYN-T51-L1",
+        "sensor_id": "P4",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzrost_od_zaplonu",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_abs(t_zaplonu)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.1,
+          0.4,
+          0.1
+        ],
+        "t_zaplonu_s": 0.0,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "P4.csv",
+      "sha256": "be8ba359f87c1ea55709c378854738d8c4176743fc7841aa52b82898a4590542"
+    }
+  ]
+}

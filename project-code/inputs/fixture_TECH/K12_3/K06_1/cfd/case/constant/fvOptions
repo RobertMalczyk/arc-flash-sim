@@ -1,0 +1,29 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant";
+    object      fvOptions;
+}
+// K05.1 M10 arcflash/cfd.py — plik wygenerowany
+
+// źródło M08 (F05): strefa strefa_luku z siatki po imporcie: 4008 komórek, V = 0.1 m3;
+// q_v = Q_gaz / V [W/m3]; duration = okno + 0,5 dt (zaokrąglenie zegara)
+zrodlo_luku
+{
+    type            scalarSemiImplicitSource;
+    timeStart       0.0;
+    duration        0.10005;
+    selectionMode   cellZone;
+    cellZone        strefa_luku;
+    volumeMode      specific;
+    sources
+    {
+        e
+        {
+            explicit    table ( (0.0 5000.0) (0.1 5000.0) );
+            implicit    none;
+        }
+    }
+}

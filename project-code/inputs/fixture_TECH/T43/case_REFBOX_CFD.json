@@ -1,0 +1,13 @@
+{
+ "case_id": "REF-BOX-CFD",
+ "family_id": "synthetic-box",
+ "role": "TECH",
+ "revision": 1,
+ "uwaga": "karta TECH agenta (K06.1: T43, T07, T54, T32); geometria, gaz i źródło z karty REF-BOX właściciela",
+ "karta_wlasciciela": "inputs/startowe/models/REF-BOX/case.json",
+ "strefa": {"nazwa": "strefa_luku", "cala_objetosc": true},
+ "sciany": [{"nazwa": "panel_x_max", "plaszczyzna": {"os": "x", "wartosc_m": 0.5}}, {"nazwa": "sciany", "reszta": true}],
+ "siatki": [{"id": "tet", "typ": "tet", "h_m": 0.05}],
+ "cfd": {"dt_s": 0.0001, "zapis_co_krokow": 100, "t_koniec_s": 0.15, "solver": "rhoPimpleFoam (OpenFOAM v2312)"},
+ "kp_zrodlo": "karta REF-BOX właściciela (source.kp)"
+}

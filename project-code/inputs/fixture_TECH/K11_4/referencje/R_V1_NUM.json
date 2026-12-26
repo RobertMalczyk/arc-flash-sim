@@ -1,0 +1,39 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_V1_NUM",
+  "etykieta": "NUM",
+  "klucz": {
+    "rodzina": "SYN-T22R",
+    "przypadek": "SYN-T22R-L1",
+    "sensor_id": "V1",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzgledne_p_ref",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_ref(t)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.25,
+      0.25,
+      0.2
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_V1_NUM.csv",
+  "sha256": "b804697f33ee51c9a16e76dbf248ff85ffa782927ed2fa6ee826a8bc02620abe",
+  "plik_p_ref": "R_V1_NUM_pref.csv",
+  "sha256_p_ref": "6385c1d48c5b49fc238afe8df55f009d80407de0d48a054e0113de21f7c70830",
+  "p_ref_opis": "port odniesienia czujnika w hali (barometr różnicowy, 2 ms)",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_4.py)",
+  "uwaga": "NUM: inna symulacja (p_abs), pik −4%; własna kopia p_ref czujnika"
+}

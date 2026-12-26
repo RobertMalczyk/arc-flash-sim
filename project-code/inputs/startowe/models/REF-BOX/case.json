@@ -1,0 +1,39 @@
+{
+  "case_id": "REF-BOX",
+  "family_id": "synthetic-box",
+  "role": "TECH",
+  "revision": 1,
+  "dimensions_m": {
+    "x": 0.5,
+    "y": 0.5,
+    "z": 0.4
+  },
+  "origin_m": [
+    0,
+    0,
+    0
+  ],
+  "panel": {
+    "face": "x_max",
+    "normal": [
+      1,
+      0,
+      0
+    ],
+    "outside_p_abs_Pa": 100000
+  },
+  "fluid": {
+    "model": "ideal_gas",
+    "gamma": 1.4,
+    "R_J_kgK": 287.0,
+    "initial_T_K": 300,
+    "initial_p_abs_Pa": 100000
+  },
+  "boundary": "closed_rigid_adiabatic",
+  "source": {
+    "csv": "power.csv",
+    "interpolation": "linear within [0,0.1] s",
+    "kp": 0.5,
+    "region": "whole_volume"
+  }
+}

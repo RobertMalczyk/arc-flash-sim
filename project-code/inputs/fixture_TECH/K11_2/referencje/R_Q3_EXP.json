@@ -1,0 +1,44 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_Q3_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T22",
+    "przypadek": "SYN-T22-L1",
+    "sensor_id": "Q3",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzrost_od_zaplonu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.25,
+      0.05,
+      0.35
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_Q3_EXP.csv",
+  "sha256": "4c056c4d2d1798383549b1037ccf15b3d00bafe657d8c1b49f6328915a36b96a",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_2.py)",
+  "uwaga": "przesunięcie 8 ms: pik i impuls 0%, NRMSE FAIL"
+}

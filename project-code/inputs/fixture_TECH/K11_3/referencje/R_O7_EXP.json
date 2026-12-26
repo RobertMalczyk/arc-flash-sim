@@ -1,0 +1,38 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_O7_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T23",
+    "przypadek": "SYN-T23-L1",
+    "sensor_id": "KLAPA-O7",
+    "wielkosc": "theta",
+    "typ_cisnienia": "nie_dotyczy",
+    "typ_obserwacji": "kat_zawiasu",
+    "odniesienie": "pozycja_zamknieta",
+    "jednostka": "rad",
+    "frame_id": "KLAPA",
+    "xyz_rama_m": [
+      0.5,
+      0.25,
+      0.4
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ],
+    "prog_kata_deg": 2.0
+  },
+  "metryki": {
+    "t_otw": {
+      "U95_ms": 0.5
+    }
+  },
+  "definicja_ruchu": "kąt od pozycji zamkniętej; pierwsze przekroczenie progu interpolantu liniowego próbek",
+  "rejestracja": "kamera 2 kHz",
+  "plik": "R_O7_EXP.csv",
+  "sha256": "c0321285cbe8fe13286464f94632b19d4c5f04b916004b37859034594d8e181b",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_3.py)",
+  "uwaga": "przekroczenie referencji po końcu okna (105 ms)"
+}

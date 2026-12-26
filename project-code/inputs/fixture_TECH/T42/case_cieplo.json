@@ -1,0 +1,28 @@
+{
+  "case_id": "REF-PAIR-TECH-cieplo",
+  "family_id": "synthetic-pair-TECH",
+  "role": "TECH",
+  "model": "two rigid adiabatic lumped chambers; same ideal gas",
+  "volumes_m3": [
+    0.1,
+    0.1
+  ],
+  "p_abs_Pa": [
+    120000,
+    100000
+  ],
+  "initial_T_K": [
+    300,
+    300
+  ],
+  "gamma": 1.4,
+  "R_J_kgK": 287.0,
+  "port_area_m2": 0.001,
+  "Cd": 0.8,
+  "initial_action": "open port at t=0",
+  "external_heat_J": 50,
+  "external_mass_kg": 0,
+  "reference": "long-time equilibrium only; no reference transient",
+  "pochodzenie": "agent: kopia REF-PAIR/case.json, zmiana ['external_heat_J'] (tools/gen_T42.py)",
+  "cel": "przypadek błędny D6: energia zewnętrzna bez przebiegu czasowego"
+}

@@ -1,0 +1,12 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    object      U;
+}
+// K02.8 / T29 R: zamknięta bryła REF-BOX 0,5 x 0,5 x 0,4 m, stan jednorodny p0 = 101325 Pa, T0 = 300 K, U = 0.
+
+dimensions      [0 1 -1 0 0 0 0];
+internalField   uniform (0 0 0);
+boundaryField { walls { type noSlip; } }

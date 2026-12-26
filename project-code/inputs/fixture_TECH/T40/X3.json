@@ -1,0 +1,19 @@
+{
+  "charakter": "TECH syntetyczny (K03.3, T40), nie pomiar",
+  "port": "PORT-LUK-1",
+  "zrodlo": {
+    "typ": "DC",
+    "U_zr_V": 30.0
+  },
+  "obwod": {
+    "R_Ohm": 1.0,
+    "L_H": 0.0
+  },
+  "prawo_luku": {
+    "typ": "U_stale",
+    "U_luk_V": 20.0
+  },
+  "t_zaplonu_s": 0.0,
+  "t_wylaczenia_s": 0.1,
+  "dt_s": 0.0001
+}

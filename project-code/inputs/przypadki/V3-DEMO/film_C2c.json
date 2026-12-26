@@ -1,0 +1,16 @@
+{
+ "opis": "K14.3c (C2c): konfiguracja filmu sceny V3 (spec. raporty/K14_3c_specyfikacja.md §4). Tempo: k_f klatek wideo na chwilę pól, bez interpolacji.",
+ "przypadek": "V3-DEMO",
+ "zrodlo_pol": "K14.3a-20261217T134353-8084ebee",
+ "t_od_s": 0.0,
+ "t_do_s": 0.1,
+ "krok_s": 0.001,
+ "klatek_na_chwile": 5,
+ "fps": 30,
+ "rozdzielczosc": [1920, 1080],
+ "kamera": {"pozycja": [10.4572, 1.05, 1.45], "cel": [0.4572, 1.05, 1.45], "gora": [0, 0, 1], "skala": 1.95},
+ "skale": "S1",
+ "plansze_koncowe_s": 3.0,
+ "filmy": ["combined", "temperature", "pressure"],
+ "kodek": {"crf": 16, "preset": "medium", "threads": 4}
+}

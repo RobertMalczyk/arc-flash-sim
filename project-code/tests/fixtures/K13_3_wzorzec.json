@@ -1,0 +1,1882 @@
+{
+ "opis": "K13.3 (T46) wzorce: rachunek ręczny (raporty/K13_3_specyfikacja.md); bez importu arcflash",
+ "L_m": 0.2,
+ "A0_m2": 0.00012,
+ "E_Pa": 200000000000.0,
+ "sigma_y_Pa": 250000000.0,
+ "u_max_m": 0.00092,
+ "eps_y": 0.00125,
+ "eps_max": 0.0046,
+ "eps_res": 0.0033499999999999997,
+ "d_eps_el": 0.0012500000000000002,
+ "skala_eps": 0.0046,
+ "skala_u_m": 0.00092,
+ "F_skala_N": 30000.0,
+ "cofniecie_m": 2.5e-05,
+ "cofn_koniec_amp": 0.9728260869565218,
+ "dt_s": 1e-05,
+ "zapis_co": 5,
+ "czasy_krokow_s": [
+  0.002,
+  0.0005,
+  0.006
+ ],
+ "czas_rampy_s": 0.002,
+ "t_konca_fazy_s": {
+  "1": 0.0025,
+  "2": 0.0085
+ },
+ "t_konca_rampy_s": 0.0045000000000000005,
+ "chwile": {
+  "P": [
+   {
+    "t_s": 5e-05,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 5
+   },
+   {
+    "t_s": 0.0001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 10
+   },
+   {
+    "t_s": 0.00015000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 15
+   },
+   {
+    "t_s": 0.0002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 20
+   },
+   {
+    "t_s": 0.00025,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 25
+   },
+   {
+    "t_s": 0.00030000000000000003,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 30
+   },
+   {
+    "t_s": 0.00035000000000000005,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 35
+   },
+   {
+    "t_s": 0.0004,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 40
+   },
+   {
+    "t_s": 0.00045000000000000004,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 45
+   },
+   {
+    "t_s": 0.0005,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 50
+   },
+   {
+    "t_s": 0.00055,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 55
+   },
+   {
+    "t_s": 0.0006000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 60
+   },
+   {
+    "t_s": 0.0006500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 65
+   },
+   {
+    "t_s": 0.0007000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 70
+   },
+   {
+    "t_s": 0.00075,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 75
+   },
+   {
+    "t_s": 0.0008,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 80
+   },
+   {
+    "t_s": 0.0008500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 85
+   },
+   {
+    "t_s": 0.0009000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 90
+   },
+   {
+    "t_s": 0.0009500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 95
+   },
+   {
+    "t_s": 0.001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 100
+   },
+   {
+    "t_s": 0.0010500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 105
+   },
+   {
+    "t_s": 0.0011,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 110
+   },
+   {
+    "t_s": 0.0011500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 115
+   },
+   {
+    "t_s": 0.0012000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 120
+   },
+   {
+    "t_s": 0.00125,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 125
+   },
+   {
+    "t_s": 0.0013000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 130
+   },
+   {
+    "t_s": 0.00135,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 135
+   },
+   {
+    "t_s": 0.0014000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 140
+   },
+   {
+    "t_s": 0.0014500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 145
+   },
+   {
+    "t_s": 0.0015,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 150
+   },
+   {
+    "t_s": 0.0015500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 155
+   },
+   {
+    "t_s": 0.0016,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 160
+   },
+   {
+    "t_s": 0.0016500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 165
+   },
+   {
+    "t_s": 0.0017000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 170
+   },
+   {
+    "t_s": 0.00175,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 175
+   },
+   {
+    "t_s": 0.0018000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 180
+   },
+   {
+    "t_s": 0.00185,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 185
+   },
+   {
+    "t_s": 0.0019000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 190
+   },
+   {
+    "t_s": 0.0019500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 195
+   },
+   {
+    "t_s": 0.002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 200
+   },
+   {
+    "t_s": 0.00205,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 5
+   },
+   {
+    "t_s": 0.0021,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 10
+   },
+   {
+    "t_s": 0.00215,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 15
+   },
+   {
+    "t_s": 0.0022,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 20
+   },
+   {
+    "t_s": 0.0022500000000000003,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 25
+   },
+   {
+    "t_s": 0.0023,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 30
+   },
+   {
+    "t_s": 0.00235,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 35
+   },
+   {
+    "t_s": 0.0024000000000000002,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 40
+   },
+   {
+    "t_s": 0.00245,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 45
+   },
+   {
+    "t_s": 0.0025,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 50
+   },
+   {
+    "t_s": 0.00255,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 5
+   },
+   {
+    "t_s": 0.0026,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 10
+   },
+   {
+    "t_s": 0.00265,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 15
+   },
+   {
+    "t_s": 0.0027,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 20
+   },
+   {
+    "t_s": 0.00275,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 25
+   },
+   {
+    "t_s": 0.0028,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 30
+   },
+   {
+    "t_s": 0.00285,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 35
+   },
+   {
+    "t_s": 0.0029000000000000002,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 40
+   },
+   {
+    "t_s": 0.00295,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 45
+   },
+   {
+    "t_s": 0.003,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 50
+   },
+   {
+    "t_s": 0.00305,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 55
+   },
+   {
+    "t_s": 0.0031000000000000003,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 60
+   },
+   {
+    "t_s": 0.00315,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 65
+   },
+   {
+    "t_s": 0.0032,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 70
+   },
+   {
+    "t_s": 0.0032500000000000003,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 75
+   },
+   {
+    "t_s": 0.0033,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 80
+   },
+   {
+    "t_s": 0.00335,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 85
+   },
+   {
+    "t_s": 0.0034000000000000002,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 90
+   },
+   {
+    "t_s": 0.00345,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 95
+   },
+   {
+    "t_s": 0.0035,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 100
+   },
+   {
+    "t_s": 0.00355,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 105
+   },
+   {
+    "t_s": 0.0036,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 110
+   },
+   {
+    "t_s": 0.0036500000000000005,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 115
+   },
+   {
+    "t_s": 0.0037,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 120
+   },
+   {
+    "t_s": 0.00375,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 125
+   },
+   {
+    "t_s": 0.0038000000000000004,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 130
+   },
+   {
+    "t_s": 0.00385,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 135
+   },
+   {
+    "t_s": 0.0039000000000000003,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 140
+   },
+   {
+    "t_s": 0.00395,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 145
+   },
+   {
+    "t_s": 0.004,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 150
+   },
+   {
+    "t_s": 0.00405,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 155
+   },
+   {
+    "t_s": 0.0041,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 160
+   },
+   {
+    "t_s": 0.00415,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 165
+   },
+   {
+    "t_s": 0.004200000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 170
+   },
+   {
+    "t_s": 0.00425,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 175
+   },
+   {
+    "t_s": 0.0043,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 180
+   },
+   {
+    "t_s": 0.00435,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 185
+   },
+   {
+    "t_s": 0.0044,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 190
+   },
+   {
+    "t_s": 0.00445,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 195
+   },
+   {
+    "t_s": 0.0045000000000000005,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 200
+   },
+   {
+    "t_s": 0.00455,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 205
+   },
+   {
+    "t_s": 0.0046,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 210
+   },
+   {
+    "t_s": 0.00465,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 215
+   },
+   {
+    "t_s": 0.0047,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 220
+   },
+   {
+    "t_s": 0.004750000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 225
+   },
+   {
+    "t_s": 0.0048000000000000004,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 230
+   },
+   {
+    "t_s": 0.00485,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 235
+   },
+   {
+    "t_s": 0.0049,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 240
+   },
+   {
+    "t_s": 0.00495,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 245
+   },
+   {
+    "t_s": 0.005,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 250
+   },
+   {
+    "t_s": 0.005050000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 255
+   },
+   {
+    "t_s": 0.0051,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 260
+   },
+   {
+    "t_s": 0.00515,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 265
+   },
+   {
+    "t_s": 0.0052,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 270
+   },
+   {
+    "t_s": 0.00525,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 275
+   },
+   {
+    "t_s": 0.005300000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 280
+   },
+   {
+    "t_s": 0.005350000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 285
+   },
+   {
+    "t_s": 0.0054,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 290
+   },
+   {
+    "t_s": 0.00545,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 295
+   },
+   {
+    "t_s": 0.0055,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 300
+   },
+   {
+    "t_s": 0.00555,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 305
+   },
+   {
+    "t_s": 0.005600000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 310
+   },
+   {
+    "t_s": 0.0056500000000000005,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 315
+   },
+   {
+    "t_s": 0.0057,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 320
+   },
+   {
+    "t_s": 0.00575,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 325
+   },
+   {
+    "t_s": 0.0058000000000000005,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 330
+   },
+   {
+    "t_s": 0.00585,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 335
+   },
+   {
+    "t_s": 0.005900000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 340
+   },
+   {
+    "t_s": 0.00595,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 345
+   },
+   {
+    "t_s": 0.006,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 350
+   },
+   {
+    "t_s": 0.00605,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 355
+   },
+   {
+    "t_s": 0.0061,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 360
+   },
+   {
+    "t_s": 0.006150000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 365
+   },
+   {
+    "t_s": 0.006200000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 370
+   },
+   {
+    "t_s": 0.00625,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 375
+   },
+   {
+    "t_s": 0.0063,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 380
+   },
+   {
+    "t_s": 0.00635,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 385
+   },
+   {
+    "t_s": 0.0064,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 390
+   },
+   {
+    "t_s": 0.006450000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 395
+   },
+   {
+    "t_s": 0.006500000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 400
+   },
+   {
+    "t_s": 0.00655,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 405
+   },
+   {
+    "t_s": 0.0066,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 410
+   },
+   {
+    "t_s": 0.00665,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 415
+   },
+   {
+    "t_s": 0.006700000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 420
+   },
+   {
+    "t_s": 0.006750000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 425
+   },
+   {
+    "t_s": 0.0068000000000000005,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 430
+   },
+   {
+    "t_s": 0.00685,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 435
+   },
+   {
+    "t_s": 0.0069,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 440
+   },
+   {
+    "t_s": 0.00695,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 445
+   },
+   {
+    "t_s": 0.007000000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 450
+   },
+   {
+    "t_s": 0.007050000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 455
+   },
+   {
+    "t_s": 0.0071,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 460
+   },
+   {
+    "t_s": 0.00715,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 465
+   },
+   {
+    "t_s": 0.0072,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 470
+   },
+   {
+    "t_s": 0.007250000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 475
+   },
+   {
+    "t_s": 0.007300000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 480
+   },
+   {
+    "t_s": 0.007350000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 485
+   },
+   {
+    "t_s": 0.0074,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 490
+   },
+   {
+    "t_s": 0.00745,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 495
+   },
+   {
+    "t_s": 0.0075,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 500
+   },
+   {
+    "t_s": 0.007550000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 505
+   },
+   {
+    "t_s": 0.007600000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 510
+   },
+   {
+    "t_s": 0.0076500000000000005,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 515
+   },
+   {
+    "t_s": 0.0077,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 520
+   },
+   {
+    "t_s": 0.00775,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 525
+   },
+   {
+    "t_s": 0.0078,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 530
+   },
+   {
+    "t_s": 0.007850000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 535
+   },
+   {
+    "t_s": 0.0079,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 540
+   },
+   {
+    "t_s": 0.00795,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 545
+   },
+   {
+    "t_s": 0.008,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 550
+   },
+   {
+    "t_s": 0.00805,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 555
+   },
+   {
+    "t_s": 0.008100000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 560
+   },
+   {
+    "t_s": 0.008150000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 565
+   },
+   {
+    "t_s": 0.0082,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 570
+   },
+   {
+    "t_s": 0.00825,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 575
+   },
+   {
+    "t_s": 0.0083,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 580
+   },
+   {
+    "t_s": 0.00835,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 585
+   },
+   {
+    "t_s": 0.008400000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 590
+   },
+   {
+    "t_s": 0.008450000000000001,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 595
+   },
+   {
+    "t_s": 0.0085,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 600
+   }
+  ],
+  "X3a": [
+   {
+    "t_s": 5e-05,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 5
+   },
+   {
+    "t_s": 0.0001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 10
+   },
+   {
+    "t_s": 0.00015000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 15
+   },
+   {
+    "t_s": 0.0002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 20
+   },
+   {
+    "t_s": 0.00025,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 25
+   },
+   {
+    "t_s": 0.00030000000000000003,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 30
+   },
+   {
+    "t_s": 0.00035000000000000005,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 35
+   },
+   {
+    "t_s": 0.0004,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 40
+   },
+   {
+    "t_s": 0.00045000000000000004,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 45
+   },
+   {
+    "t_s": 0.0005,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 50
+   },
+   {
+    "t_s": 0.00055,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 55
+   },
+   {
+    "t_s": 0.0006000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 60
+   },
+   {
+    "t_s": 0.0006500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 65
+   },
+   {
+    "t_s": 0.0007000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 70
+   },
+   {
+    "t_s": 0.00075,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 75
+   },
+   {
+    "t_s": 0.0008,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 80
+   },
+   {
+    "t_s": 0.0008500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 85
+   },
+   {
+    "t_s": 0.0009000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 90
+   },
+   {
+    "t_s": 0.0009500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 95
+   },
+   {
+    "t_s": 0.001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 100
+   },
+   {
+    "t_s": 0.0010500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 105
+   },
+   {
+    "t_s": 0.0011,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 110
+   },
+   {
+    "t_s": 0.0011500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 115
+   },
+   {
+    "t_s": 0.0012000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 120
+   },
+   {
+    "t_s": 0.00125,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 125
+   },
+   {
+    "t_s": 0.0013000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 130
+   },
+   {
+    "t_s": 0.00135,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 135
+   },
+   {
+    "t_s": 0.0014000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 140
+   },
+   {
+    "t_s": 0.0014500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 145
+   },
+   {
+    "t_s": 0.0015,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 150
+   },
+   {
+    "t_s": 0.0015500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 155
+   },
+   {
+    "t_s": 0.0016,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 160
+   },
+   {
+    "t_s": 0.0016500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 165
+   },
+   {
+    "t_s": 0.0017000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 170
+   },
+   {
+    "t_s": 0.00175,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 175
+   },
+   {
+    "t_s": 0.0018000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 180
+   },
+   {
+    "t_s": 0.00185,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 185
+   },
+   {
+    "t_s": 0.0019000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 190
+   },
+   {
+    "t_s": 0.0019500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 195
+   },
+   {
+    "t_s": 0.002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 200
+   },
+   {
+    "t_s": 0.00205,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 5
+   },
+   {
+    "t_s": 0.0021,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 10
+   },
+   {
+    "t_s": 0.00215,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 15
+   },
+   {
+    "t_s": 0.0022,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 20
+   },
+   {
+    "t_s": 0.0022500000000000003,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 25
+   },
+   {
+    "t_s": 0.0023,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 30
+   },
+   {
+    "t_s": 0.00235,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 35
+   },
+   {
+    "t_s": 0.0024000000000000002,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 40
+   },
+   {
+    "t_s": 0.00245,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 45
+   },
+   {
+    "t_s": 0.0025,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 50
+   }
+  ],
+  "X3b": [
+   {
+    "t_s": 5e-05,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 5
+   },
+   {
+    "t_s": 0.0001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 10
+   },
+   {
+    "t_s": 0.00015000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 15
+   },
+   {
+    "t_s": 0.0002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 20
+   },
+   {
+    "t_s": 0.00025,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 25
+   },
+   {
+    "t_s": 0.00030000000000000003,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 30
+   },
+   {
+    "t_s": 0.00035000000000000005,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 35
+   },
+   {
+    "t_s": 0.0004,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 40
+   },
+   {
+    "t_s": 0.00045000000000000004,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 45
+   },
+   {
+    "t_s": 0.0005,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 50
+   },
+   {
+    "t_s": 0.00055,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 55
+   },
+   {
+    "t_s": 0.0006000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 60
+   },
+   {
+    "t_s": 0.0006500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 65
+   },
+   {
+    "t_s": 0.0007000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 70
+   },
+   {
+    "t_s": 0.00075,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 75
+   },
+   {
+    "t_s": 0.0008,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 80
+   },
+   {
+    "t_s": 0.0008500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 85
+   },
+   {
+    "t_s": 0.0009000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 90
+   },
+   {
+    "t_s": 0.0009500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 95
+   },
+   {
+    "t_s": 0.001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 100
+   },
+   {
+    "t_s": 0.0010500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 105
+   },
+   {
+    "t_s": 0.0011,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 110
+   },
+   {
+    "t_s": 0.0011500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 115
+   },
+   {
+    "t_s": 0.0012000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 120
+   },
+   {
+    "t_s": 0.00125,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 125
+   },
+   {
+    "t_s": 0.0013000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 130
+   },
+   {
+    "t_s": 0.00135,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 135
+   },
+   {
+    "t_s": 0.0014000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 140
+   },
+   {
+    "t_s": 0.0014500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 145
+   },
+   {
+    "t_s": 0.0015,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 150
+   },
+   {
+    "t_s": 0.0015500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 155
+   },
+   {
+    "t_s": 0.0016,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 160
+   },
+   {
+    "t_s": 0.0016500000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 165
+   },
+   {
+    "t_s": 0.0017000000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 170
+   },
+   {
+    "t_s": 0.00175,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 175
+   },
+   {
+    "t_s": 0.0018000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 180
+   },
+   {
+    "t_s": 0.00185,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 185
+   },
+   {
+    "t_s": 0.0019000000000000002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 190
+   },
+   {
+    "t_s": 0.0019500000000000001,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 195
+   },
+   {
+    "t_s": 0.002,
+    "faza": 1,
+    "krok": 1,
+    "przyrost": 200
+   },
+   {
+    "t_s": 0.00205,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 5
+   },
+   {
+    "t_s": 0.0021,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 10
+   },
+   {
+    "t_s": 0.00215,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 15
+   },
+   {
+    "t_s": 0.0022,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 20
+   },
+   {
+    "t_s": 0.0022500000000000003,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 25
+   },
+   {
+    "t_s": 0.0023,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 30
+   },
+   {
+    "t_s": 0.00235,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 35
+   },
+   {
+    "t_s": 0.0024000000000000002,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 40
+   },
+   {
+    "t_s": 0.00245,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 45
+   },
+   {
+    "t_s": 0.0025,
+    "faza": 1,
+    "krok": 2,
+    "przyrost": 50
+   },
+   {
+    "t_s": 0.00255,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 5
+   },
+   {
+    "t_s": 0.0026,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 10
+   },
+   {
+    "t_s": 0.00265,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 15
+   },
+   {
+    "t_s": 0.0027,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 20
+   },
+   {
+    "t_s": 0.00275,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 25
+   },
+   {
+    "t_s": 0.0028,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 30
+   },
+   {
+    "t_s": 0.00285,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 35
+   },
+   {
+    "t_s": 0.0029000000000000002,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 40
+   },
+   {
+    "t_s": 0.00295,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 45
+   },
+   {
+    "t_s": 0.003,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 50
+   },
+   {
+    "t_s": 0.00305,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 55
+   },
+   {
+    "t_s": 0.0031000000000000003,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 60
+   },
+   {
+    "t_s": 0.00315,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 65
+   },
+   {
+    "t_s": 0.0032,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 70
+   },
+   {
+    "t_s": 0.0032500000000000003,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 75
+   },
+   {
+    "t_s": 0.0033,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 80
+   },
+   {
+    "t_s": 0.00335,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 85
+   },
+   {
+    "t_s": 0.0034000000000000002,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 90
+   },
+   {
+    "t_s": 0.00345,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 95
+   },
+   {
+    "t_s": 0.0035,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 100
+   },
+   {
+    "t_s": 0.00355,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 105
+   },
+   {
+    "t_s": 0.0036,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 110
+   },
+   {
+    "t_s": 0.0036500000000000005,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 115
+   },
+   {
+    "t_s": 0.0037,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 120
+   },
+   {
+    "t_s": 0.00375,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 125
+   },
+   {
+    "t_s": 0.0038000000000000004,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 130
+   },
+   {
+    "t_s": 0.00385,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 135
+   },
+   {
+    "t_s": 0.0039000000000000003,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 140
+   },
+   {
+    "t_s": 0.00395,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 145
+   },
+   {
+    "t_s": 0.004,
+    "faza": 2,
+    "krok": 3,
+    "przyrost": 150
+   }
+  ]
+ },
+ "n_klatek": {
+  "P": 170,
+  "X3a": 50,
+  "X3b": 80,
+  "faza1": 50
+ },
+ "X3b_t_konca_fazy2_s": 0.004,
+ "okno": {
+  "t_od_s": 0.007500000000000001,
+  "t_do_s": 0.0085,
+  "n_klatek": 21
+ },
+ "pik": {
+  "t_s": 0.002,
+  "faza": 1,
+  "krok": 1,
+  "przyrost": 200,
+  "eps": 0.0046
+ },
+ "pierwsza_klatka_fazy2": {
+  "krok": 3,
+  "przyrost": 5,
+  "klatka_frd": 1,
+  "t_s": 0.00255
+ },
+ "progi": {
+  "C_dt_min_s": 1e-09,
+  "C_t_frd_s": 1e-12,
+  "C_siatka_s": 1e-09,
+  "U_konwersja": 0.001,
+  "U_dat": 1e-05,
+  "U_punkt_m": 1e-06,
+  "K": 0.02,
+  "O_F": 0.01,
+  "Z_rozrzut": 0.005,
+  "Z_min_klatek": 10,
+  "B_t_s": 1e-09,
+  "H_wzgl": 1e-12,
+  "S_wzgl": 1e-09,
+  "P_eps": 1e-05,
+  "I_amp": 1e-11,
+  "Q": 1e-12,
+  "pole_znakow": 20
+ }
+}

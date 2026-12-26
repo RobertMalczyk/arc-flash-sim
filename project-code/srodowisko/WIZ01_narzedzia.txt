@@ -1,0 +1,60 @@
+== data: 2026-12-07T14:19:18+01:00
+== system
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+VERSION_ID="22.04"
+6.18.58.1-microsoft-standard-WSL2
+== zasoby
+16
+               total        used        free      shared  buff/cache   available
+Mem:           11961         507       10549           4         904       11283
+/dev/sdd       1007G   48G  908G   5% /
+== polecenia w PATH (bez OpenFOAM)
+pvpython: BRAK
+pvbatch: BRAK
+paraview: BRAK
+ffmpeg: BRAK
+ffprobe: BRAK
+python3: /usr/bin/python3
+xvfb-run: BRAK
+Xvfb: BRAK
+== pakiety dpkg (paraview/ffmpeg/vtk/mesa/egl/xvfb)
+libegl1 1.4.0-1 install ok installed
+libgl1-mesa-dri 23.2.1-1ubuntu3.1~22.04.4 install ok installed
+== OpenFOAM v2312: ParaView/foamToVTK w środowisku OpenFOAM
+foamToVTK: /usr/lib/openfoam/openfoam2312/platforms/linux64GccDPInt32Opt/bin/foamToVTK
+paraFoam: /usr/lib/openfoam/openfoam2312/bin/paraFoam
+pvpython: BRAK
+pvbatch: BRAK
+ParaView_DIR=brak
+ParaView_VERSION=brak
+/usr/lib/openfoam/openfoam2312/ThirdParty
+== Python: vtk / paraview / matplotlib / imageio (systemowy python3)
+vtk: BRAK (ModuleNotFoundError)
+paraview: BRAK (ModuleNotFoundError)
+matplotlib: BRAK (ModuleNotFoundError)
+numpy: BRAK (ModuleNotFoundError)
+imageio: BRAK (ModuleNotFoundError)
+imageio_ffmpeg: BRAK (ModuleNotFoundError)
+meshio: BRAK (ModuleNotFoundError)
+== venv ccx2paraview: vtk
+vtk: 9.7.2
+vtkRenderWindow klasa: vtkXOpenGLRenderWindow
+numpy: 2.2.6
+matplotlib: 3.10.9
+== GPU/wyświetlanie
+DISPLAY=:0 WAYLAND_DISPLAY=wayland-0
+/dev/dxg
+/dev/dxg jest (WSLg/GPU)
+== apt: dostępne wersje kandydatów (bez instalacji)
+paraview:
+  Installed: (none)
+  Candidate: 5.10.0~rc1-1build3
+ffmpeg:
+  Installed: (none)
+  Candidate: 7:4.4.2-0ubuntu0.22.04.1
+xvfb:
+  Installed: (none)
+  Candidate: 2:21.1.4-2ubuntu1.7~22.04.16
+== koniec
+== Windows
+ffmpeg (imageio-ffmpeg, Windows): ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers

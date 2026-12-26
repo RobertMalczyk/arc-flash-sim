@@ -1,0 +1,10 @@
+{
+  "charakter": "TECH syntetyczny (K03.3, T40), nie pomiar",
+  "port": "PORT-LUK-1",
+  "E_J": 25.0,
+  "okno_s": [
+    0.0,
+    0.1
+  ],
+  "zrodlo_wartosci": "energia podana bez przebiegu P(t) (TECH)"
+}

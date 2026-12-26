@@ -1,0 +1,12 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      T;
+}
+
+dimensions      [0 0 0 1 0 0 0];
+internalField   uniform 293.15;
+boundaryField { kolnierz_x_max { type zeroGradient; } kolnierz_x_min { type zeroGradient; } kolnierz_z_max { type zeroGradient; } kolnierz_z_min { type zeroGradient; } plaszcz { type zeroGradient; } }

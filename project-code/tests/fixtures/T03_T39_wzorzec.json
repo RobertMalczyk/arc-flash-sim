@@ -1,0 +1,46 @@
+{
+  "opis": "Wzorzec T03/T39 (K04.1): niezależne odejmowanie w Pa. Czyta go wyłącznie warstwa testowa.",
+  "T03": {
+    "PA_Pa_abs": 100000.0,
+    "PB_Pa_abs": 112000.0,
+    "dp_Pa": 12000.0,
+    "T_K": 300.0,
+    "kody": {
+      "B1": "E_ODNIESIENIE",
+      "B2": "E_JEDNOSTKA",
+      "B3": "E_FIZYKA",
+      "B4": "E_FIZYKA"
+    }
+  },
+  "T39": {
+    "K1": {
+      "p_abs": 175000.0,
+      "p_gauge": 75000.0,
+      "p_rise": 15000.0
+    },
+    "S12": 10000.0,
+    "S21": -10000.0,
+    "PROG_K1_abs": 170000.0,
+    "PROG_K1_przekroczony": true,
+    "kody": {
+      "D1": "E_STRONA",
+      "D2": "E_TYP",
+      "D3": "E_ODNIESIENIE",
+      "D4": "E_ODNIESIENIE",
+      "D5": "E_CZAS"
+    },
+    "N1_Pa": 75000.0,
+    "N2_Pa": 110000.0
+  },
+  "REF-BOX": {
+    "p0_abs": 100000.0,
+    "otoczenie_abs": 100000.0,
+    "normalna": [
+      1,
+      0,
+      0
+    ],
+    "dp_wall_t0": 0.0
+  },
+  "tolerancja_Pa": 1.0
+}

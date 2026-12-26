@@ -1,0 +1,1 @@
+{"taryfa_id": "TK", "wersja": "v3", "techniczny": true, "uwaga": "Taryfa kontrolna TECH w walucie testowej XTS (ISO 4217, kod do testów). Nie jest cennikiem żadnego dostawcy.", "waluta": "XTS", "stawki": {"token_wej_za_1000": 3, "token_wyj_za_1000": 15, "cpu_core_h": 0}}

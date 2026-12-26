@@ -1,0 +1,48 @@
+{
+  "schemat": "rejestr-P7-v1",
+  "wersja": 1,
+  "opis": "Karta rejestru P7 (K07.2): role i pliki referencji ciśnienia Li dla bramki partition.DevLoader. Magazyn: katalog runs/ projektu. Struktura rodzin jak zrodla/rejestr_rodzin.json (bez zmian w tamtym pliku). Pole typ: NUM (symulacja autorów) albo EXP (pomiar). Protokół CAL P7 dopuszcza typ NUM (D-DIGIT v3).",
+  "spec": "raporty/K07_2_specyfikacja.md §3, §8",
+  "magazyn": "runs",
+  "role_dozwolone_dla_budujacego": ["CAL", "DEV"],
+  "role_tylko_powiernik": ["TEST", "HOLD"],
+  "rodziny": [
+    {
+      "family_id": "Li2017",
+      "rodzic": null,
+      "publikacje": [{"doi": "10.3390/en10030294", "tytul": "Analysis of Pressure Rise in a Closed Container Due to Internal Arcing", "plik": "inputs/energies-10-00294.pdf"}],
+      "eksperymenty": [
+        {"exp_id": "E1-NUM", "rola": "CAL", "typ": "NUM", "kanal": "LI-E1-dp14-calc",
+         "plik_A": "K01.8-20261211T100406-61b5eb1b/kanaly/LI-E1-dp14-calc_A.csv", "sha256_A": "5585950959aaf12119612148700358fc3d61e96ea9feeadef63d0d30cb18526a",
+         "plik_B": "K01.8-20261211T100406-61b5eb1b/kanaly/LI-E1-dp14-calc_B.csv", "sha256_B": "f13a116060b74647a0c82ae7feed4235f7846c8c87ca3ad4f2542aa27d282695",
+         "zrodlo_roli": "zrodla/rejestr_rodzin.json: Li2017 E1 CAL; D-DIGIT v3 (odniesienie modelu = krzywa autorów)"},
+        {"exp_id": "E1-EXP", "rola": "CAL", "typ": "EXP", "kanal": "LI-E1-dp14",
+         "plik_A": "K01.7-20261211T080952-2edb5ae8/kanaly/LI-E1-dp14_A.csv", "sha256_A": "e6096d89750b0e214ed1828368559045dd17d4f8e3490b823033ca32494bc3c6",
+         "plik_B": "K01.7-20261211T080952-2edb5ae8/kanaly/LI-E1-dp14_B.csv", "sha256_B": "376d29fcac128497226a278252cdf98f147e62e13483fb736ada8f5b4455ef73",
+         "zrodlo_roli": "zrodla/rejestr_rodzin.json: Li2017 E1 CAL; pomiar E1 poza funkcją celu P7 (D-DIGIT v3), ocena w P8"},
+        {"exp_id": "E2-EXP", "rola": "DEV", "typ": "EXP", "kanal": "LI-E2-dp11a",
+         "plik_A": "K01.7-20261211T080952-2edb5ae8/kanaly/LI-E2-dp11a_A.csv", "sha256_A": "829a48aeb9bc632695a9e7fa6c10af051f1bfe6f90686348dd65e1f5da990372",
+         "plik_B": "K01.7-20261211T080952-2edb5ae8/kanaly/LI-E2-dp11a_B.csv", "sha256_B": "de4813653dbe194449954f211e1e8089facc89a0dcc0f8abfb8c1e40d60b3e75",
+         "zrodlo_roli": "zrodla/rejestr_rodzin.json: Li2017 E2 DEV"}
+      ],
+      "ujawnienie": "publiczna, znana agentowi budującemu",
+      "uwagi": "DEV E2 dzieli rodzinę z CAL E1 — DEV nie jest niezależnym potwierdzeniem."
+    },
+    {
+      "family_id": "Tanaka",
+      "rodzic": null,
+      "publikacje": "U_POWIERNIKA",
+      "eksperymenty": [{"exp_id": "E3", "rola": "TEST", "typ": "EXP", "zrodlo_roli": "zrodla/rejestr_rodzin.json: Tanaka E3 TEST"}],
+      "ujawnienie": "nieujawniona agentowi budującemu",
+      "uwagi": ""
+    },
+    {
+      "family_id": "NOWA-HOLD",
+      "rodzic": null,
+      "publikacje": [],
+      "eksperymenty": [{"exp_id": "HOLD", "rola": "HOLD", "typ": "EXP", "zrodlo_roli": "zrodla/rejestr_rodzin.json: NOWA-HOLD"}],
+      "ujawnienie": "brak danych",
+      "uwagi": ""
+    }
+  ]
+}

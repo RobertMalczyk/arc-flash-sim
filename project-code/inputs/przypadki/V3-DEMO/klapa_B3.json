@@ -1,0 +1,26 @@
+{
+  "schemat": "karta-klapa-CFD-V3-v1",
+  "case_id": "V3-DEMO",
+  "opis": "Karta sprzężenia klapy V3 (K15.3b): port M12 przez parę płatów klapy, Cd, Δt sprzężenia, nOuter, okna biegów P1/P2/P1s",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-14; spec. raporty/K15_3b_specyfikacja.md §2 i uzupełnienie 1",
+  "etykieta": "pokaz techniczny V3 na geometrii demo (D01 v2); jawne, bez powiernika (D03 v4); moc = scenariusz zadany (wybór agenta), nie pomiar",
+  "wejscia": {
+    "karta_B3": {"plik": "inputs/przypadki/V3-DEMO/cfd_B3.json", "sha256": "38712c986e702953eeb1abbfdf806398f5053dd96b6493babc9e7929c0adbd55"},
+    "karta_zawiasu": {"plik": "inputs/przypadki/V3-DEMO/zawias_B3.json", "sha256": "c4383dbdeb7409c2d5911024f6182bfffda3b008d692c276962b45225d6967fd"},
+    "przebieg_K15_3a": {"run_id": "K15.3a-20261214T210537-e03b6c8f"}
+  },
+  "port": {"a": "przedzial_luku", "b": "otoczenie", "platy": {"przedzial_luku": "klapa_luk", "otoczenie": "klapa_otoczenie"},
+           "Cd": 0.8, "jednostka": "kg/s", "stan_prawa": "statyczne", "relaksacja": true,
+           "pochodzenie": {"Cd": {"etykieta": "wybór agenta", "uzasadnienie": "jak karta gazu K10.2 (pętla zweryfikowana T12); M12 stosuje Cd raz", "wplyw": "ṁ ∝ Cd w fazie otwartej"},
+                           "stan_prawa": {"etykieta": "wybór agenta", "uzasadnienie": "K10.2 uzupełnienie 2 (D-a): p̄ strefy, T_t ważone masą"}}},
+  "zrodlo": {"strefa": "strefa_luku", "uwaga": "scenariusz mocy i kₚ z karty B3; q̇ᵥ = kₚ·P₀ / V_strefy zmierzone w przypadku"},
+  "cfd": {"n_outer": 3, "dt_s": 1e-05, "time_precision": 6, "zapis_pol_co_krokow": 1000,
+          "schematy_V3": {"div(phi,U)": "Gauss upwind", "div(phi,K)": "Gauss upwind"},
+          "pochodzenie": {"schematy_V3": {"etykieta": "decyzja właściciela D-V3-PORT v1 (wariant A) na wniosek agenta", "uzasadnienie": "diagnoza raporty/K15_3b_diagnoza_stabilnosci.md: B′ przy płacie wypływu klapy wywraca się w 62 ms; upwind U usuwa wywrotkę, upwind U + K najmniejsze niedobicie (−2,13 K) z 8 wariantów", "wplyw": "większa dyfuzja numeryczna pędu i energii kinetycznej; kryterium C spodziewane FAIL lokalnie przy otworze (progi bez zmian)"},
+"n_outer": {"etykieta": "wybór agenta regułą spec. K15.3b §2", "uzasadnienie": "próba DEV skoku ṁ: nOuter 3 M 1,6e-5 ≤ 5e-4, ΔT_viol ≥ −1 K (uzupełnienie 1); nOuter 1 wykluczone (K09.2 N3)", "wplyw": "koszt kroku ok. ×2,4–2,8 względem nOuter 1"}}},
+  "biegi": {
+    "P1": {"kroki_odcinka": 20, "start": "0", "koniec_s": 0.1},
+    "P2": {"kroki_odcinka": 10, "start": "chwila zatrzymana P1 (co 10 ms) największa ≤ t_zw(P1) − 0,005 s (≥ 0)", "koniec_s": 0.1},
+    "P1s": {"kroki_odcinka": 20, "start_s": 0.05, "koniec_s": 0.06}
+  }
+}

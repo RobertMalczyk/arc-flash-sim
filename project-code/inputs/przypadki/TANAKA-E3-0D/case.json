@@ -1,0 +1,62 @@
+{
+  "schemat": "karta-0D-v1",
+  "case_id": "TANAKA-E3-0D",
+  "family_id": "Tanaka",
+  "role": "E3 — predykcja zamrożonym modelem (kₚ_CAL z K07.2, bez strojenia), jawnie (D03 v4); krok P11 planu v18 (K08.4); karta 0D wejścia CFD (gaz, p₀, T₀, V, rekord mocy, kₚ)",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-14; spec. raporty/K08_4_specyfikacja.md",
+  "etykieta": "jawne, bez powiernika; agent widział dane wejściowe i referencję w tej samej publikacji",
+  "karta_E3": {"plik": "inputs/przypadki/TANAKA-E3/karta.json",
+               "sha256": "d1677a141e0319c4c2d0303e222c02b8bb5612b7846c8dc666fa53dbc3d92c21"},
+  "geometria": {
+    "typ": "dwa_walce",
+    "zrodlo": "karta E3 (r = D/2 = 0,25 m, L1 = 1,1 m wzdłuż x, L2 = 1,0 m wzdłuż z; k08_2.geometria)",
+    "pochodzenie": {"etykieta": "publikacja podaje", "opis": "tabela 1 i rys. 1 Tanaki (karta E3, K08.2)"}
+  },
+  "objetosc": {
+    "V_m3": 0.32900070277582705,
+    "rodzaj": "eksport_geometrii",
+    "zrodlo": {"run_id": "K08.2-20261214T070822-ca5c7942", "plik": "runs/K08.2-20261214T070822-ca5c7942/results.json",
+               "sha256": "0b8b6d1a99e61497505bfd838d9893e8b4b473c0ca5a1994da5b51b7d82ba6c4", "klucz": "kontrole.K5.step.V_m3",
+               "opis": "odczyt V z eksportu STEP K08.2 (wzorzec 0,329000702 m³, T02 PASS); publikacja: „około 0,32 m³” (−2,74%, obserwacja R12.2)"}
+  },
+  "fluid": {
+    "model": "ideal_gas",
+    "nazwa": "powietrze",
+    "gamma": 1.4,
+    "R_J_kgK": 287.0,
+    "initial_p_abs_Pa": 101325.0,
+    "initial_T_K": 293.15,
+    "pochodzenie": {
+      "nazwa": {"etykieta": "publikacja podaje", "cytat": {"strona": 1562, "tekst": "Gas in chamber: Air"}, "plik": "zrodla/Tanaka2008_wyciag.json"},
+      "gamma": {"etykieta": "publikacja nie podaje", "zalozenie": "karta gazu Li (powietrze suche, gaz doskonały o stałym γ; R-E3-13), ten sam model gazu co CAL"},
+      "R_J_kgK": {"etykieta": "publikacja nie podaje", "zalozenie": "karta gazu Li (R-E3-13); Δp od R nie zależy (0D)"},
+      "initial_p_abs_Pa": {"etykieta": "wybór agenta", "zalozenie": "publikacja: ciśnienie atmosferyczne bez liczby („アーク発生前の初期内部圧力は，大気圧である”, s. 1562); atmosfera wzorcowa ISO 2533 jak Li (karta E3 p0_Pa)"},
+      "initial_T_K": {"etykieta": "publikacja nie podaje", "zalozenie": "20 °C jak Li (karta E3 T0_K, R-E3-13); Δp izochoryczne od T₀ nie zależy"}
+    }
+  },
+  "otoczenie": {
+    "p_abs_Pa": 101325.0,
+    "pochodzenie": {"etykieta": "wybór agenta", "zalozenie": "p_otoczenia = p₀ (komora zamknięta, ciśnienie atmosferyczne przed łukiem)"}
+  },
+  "boundary": "closed_rigid_adiabatic",
+  "source": {
+    "rekord_M07": {
+      "tryb": "Replay",
+      "csv": "runs/K08.3d-20261214T103458-fac60042/wejscie_P11/P_TANAKA-E3.csv",
+      "sha256_csv": "4dbcb1f3529a2e33cd6c8ff671f25d26ae4a5b93158ba59175990c8c6b8613e2",
+      "json": "runs/K08.3d-20261214T103458-fac60042/wejscie_P11/P_TANAKA-E3.json",
+      "sha256_json": "1e52f3c9e5a07194d999a960f7543b3eab7df99f58e8fa52f5cf62e42b9f2da0",
+      "port": "TANAKA2008/E3/luk",
+      "okno_s": [0.0, 0.1401],
+      "uwaga": "rekord moc_TANAKA-E3 z odebranego przebiegu K08.3d (P = U·I, R-E3-7; 14 011 próbek co 10 µs; E_rek 267 511 J; ENG autorów 270 754 J, −1,198%); moc po końcu zapisu = 0"
+    },
+    "kp": 0.5329397750805427,
+    "kp_pochodzenie": "kₚ_CAL zamrożone w K07.2 (kalibracja na krzywej autorów Li E1, NUM); bez strojenia na E3; ekstrapolacja poza zakres energii Li (ok. 268 kJ wobec ok. 26 kJ) — etykieta R-E3-4 v2",
+    "zamrozenie_P7": {
+      "plik": "runs/K07.2-20261213T211533-0b1d495d/zamrozenie_P7.json",
+      "sha256": "f916c85556307ecef05f7047bdec25854e1ff7bcb0cc060fe0b2c691fc1c7fd1",
+      "hash": "a4a8b05de5c7e85b3e09a4a64a579aaf47685c18456780de2d1b3479c504feaa"
+    },
+    "region": "strefa_luku (karta CFD E3)"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "zrodlo_przebieg": "runs/K05.3-20261207T135828-e7ec2c8c",
+  "zrodlo_katalog": "T37",
+  "uwaga": "kopia shutil.copyfile; para przyjęta w K05.3 (T37 PASS)",
+  "pliki": {
+    "CFD/case/constant/polyMesh/points": "edb391ca02539d41d386fb0a9c86929d68d5ca20174a8a05685834921f0d5b98",
+    "CFD/case/constant/polyMesh/faces": "2188e192f53eb44bf96989452f6f25a969a1061d9dc8f09124dde0f9366975d6",
+    "CFD/case/constant/polyMesh/owner": "30220393e51da33de758d15a86ef62eef82898f893a97166b5f78959098aa879",
+    "CFD/case/constant/polyMesh/neighbour": "57c99e73afb2fb34d8bdf6facc3bb614aa577ddbfa01665facbe552d6cd98c95",
+    "CFD/case/constant/polyMesh/boundary": "d1daaa2414928a55b4e2d29efe62e06bf74b9a1a6263e310e34782795c0635b5",
+    "CFD/case/constant/polyMesh/cellZones": "a0af9b9b9b340f8875602fe5c6bcd6cf369bb9539a287136be90bb8ae0f3f3f6",
+    "FEA/FEA_R.inp": "745f2d166ccb91acb989e8495c85f78c7c875a04c10ef619dd43bbe798e7a7f6",
+    "FEA/FEA_B.inp": "fce8c2dba53ab02bc8d8ff314e23468f6ad801bb47ea8f9f45aa4517be635997",
+    "przekazanie/para.json": "b688734e4a0616fa39ea91100bb26a84f9793dbd728d737b87503d329658c175",
+    "mapa_encji.json": "fd27f2dc3d89a0d20c59476a916ea75e6bf7b09de62648be6a19a8212b79b271"
+  }
+}

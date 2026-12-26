@@ -1,0 +1,52 @@
+{
+  "karta_id": "LI-REF-U95",
+  "wersja": "karta-REF-U95-v1",
+  "opis": "Karta składników U95 referencji ciśnienia Li 2017 (K06.9, krok P6b planu v9). Referencje tylko do odczytu z przebiegów K01.7 i K01.8; domena rekordów mocy z K03.4; U95 modelu K06.8 tylko do zapisu zasady połączenia. Wyników modelu (CFD, 0D) nie czyta się. Spec.: raporty/K06_9_specyfikacja.md.",
+  "zrodla": {
+    "K01.7": {"run_id": "K01.7-20261211T080952-2edb5ae8", "results_sha256": "d359e207ba9ded5b2eb71d838d85a8aa14d47653e7c58e33bc3b8120a7e6b42c", "status_INDEX": "ODEBRANY_WYNIK_FAIL"},
+    "K01.8": {"run_id": "K01.8-20261211T100406-61b5eb1b", "results_sha256": "f168e755f1038d3046ca960dfaf813b63de280a458384cef6d148a166ab7e97d", "status_INDEX": "ODEBRANY"},
+    "K03.4": {"run_id": "K03.4-20261211T131144-877b81b9", "status_INDEX": "ODEBRANY"},
+    "K06.8": {"run_id": "K06.8-20261211T214052-a2bfb141", "results_sha256": "449b9c9aa9b9a3cadd9cdf1a4fc560f177220065332259b8b40a77cc8926a361", "status_INDEX": "ODEBRANY"},
+    "pdf": {"plik": "inputs/energies-10-00294.pdf", "sha256": "449d7ae126071b2b308be1c6c9c0600018668b71bd3bf1d1dddd58de064460a1"}
+  },
+  "referencje": {
+    "E1-NUM": {
+      "typ": "NUM", "strzal": "E1", "opis": "symulacja autorów Li (rys. 14 'Calculated'), odniesienie CAL wg D-DIGIT v3",
+      "przebieg": "K01.8", "kanal": "LI-E1-dp14-calc", "kanal_kalibracji": "LI-E1-dp14-calc",
+      "moc": {"przebieg": "K03.4", "rekord": "moc_LI-E1.json", "kanal_osi": "LI-E1-u"},
+      "zero": "os_rysunku", "konwencja_przed_zerem": "zero", "rozbieznosc": null
+    },
+    "E1-EXP": {
+      "typ": "EXP", "strzal": "E1", "opis": "pomiar Li (rys. 14 'Measured'), wielkość EXP osobna wg D-DIGIT v3",
+      "przebieg": "K01.7", "kanal": "LI-E1-dp14", "kanal_kalibracji": "LI-E1-dp14",
+      "moc": {"przebieg": "K03.4", "rekord": "moc_LI-E1.json", "kanal_osi": "LI-E1-u"},
+      "zero": "os_rysunku", "konwencja_przed_zerem": "zero",
+      "kontrola_zapadu": {"okno_s": [0.0, 0.002], "kanal_zaplonu": "LI-E1-u"},
+      "rozbieznosc": {"rodzaj": "rys. 14 a 11b (D-DIGIT v2)", "przebieg": "K01.7", "kanal": "LI-E1-dp11b", "t0": "K01.7 kontrole.C3.t0_s"}
+    },
+    "E2-EXP": {
+      "typ": "EXP", "strzal": "E2", "opis": "pomiar Li (rys. 11a), DEV; jedna krzywa",
+      "przebieg": "K01.7", "kanal": "LI-E2-dp11a", "kanal_kalibracji": "LI-E2-p11a",
+      "moc": {"przebieg": "K03.4", "rekord": "moc_LI-E2.json", "kanal_osi": "LI-E2-u"},
+      "zero": {
+        "kolko": {"strona": 11, "kolor_rgb": [0.749, 0.0, 0.749], "bbox_pt": [193.73199462890625, 554.1419067382812, 199.607666015625, 560.1035766601562],
+                  "opis": "fioletowe kółko z podpisem 'Starting point of arcing' (rys. 11a, adnotacja autorów)"},
+        "prostokat": "K01.7 kanaly.LI-E2-dp11a.t_s_s (lewa krawędź 'Arc duration 50 ms')",
+        "zapad": {"polokno_s": 0.005, "prog_sigma": 4.0, "okno_tla": "K01.7 kanaly.LI-E2-dp11a.okno_bazy_s"}
+      },
+      "konwencja_przed_zerem": null,
+      "rozbieznosc": {"rodzaj": "oszacowanie z E1 (D-DIGIT v2): te same wartości składnika co E1-EXP", "z_referencji": "E1-EXP"}
+    }
+  },
+  "probkowanie_Hz": 5000,
+  "probkowanie_cytat": {"strona": 8, "tekst": "the sampling frequency is set to 5000 Hz"},
+  "siatka_s": 1e-05,
+  "wygladzanie_s": 0.002,
+  "mc": {"N": 1000000, "ziarno": 20261213, "kwantyl": 0.95},
+  "zalozenia": [
+    "Zero osi rys. 14 (obie krzywe) i zero osi rys. 9c/9b (rekord mocy) = początek łuku (publikacja; metadane rekordu M07 K03.4). Założenie z etykietą.",
+    "Przyrost ciśnienia przed zerem osi rys. 14 = 0 (definicja Δp = p(t) − p(t₀), D02); między 0 a pierwszym wierzchołkiem liniowo od (0; 0), jak punkt (t₀; 0) w zbieznosc.pik_impuls. Założenie z etykietą.",
+    "Zapad sygnału ciśnienia przy zapłonie (zakłócenie elektryczne) wyznacza chwilę zapłonu na zapisie ciśnienia (kontrola E1, składnik markera E2). Założenie z etykietą.",
+    "Szum referencji nieskorelowany z odchyłką modelu od wygładzonej referencji (podstawa składnika krzywej ρ). Założenie z etykietą."
+  ]
+}

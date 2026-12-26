@@ -1,0 +1,17 @@
+{
+  "charakter": "TECH syntetyczny (K03.2, T05), nie pomiar",
+  "generator": "tools/gen_T05.py",
+  "rejestrator": "REJ-E",
+  "zegar": "E",
+  "port": "PORT-LUK-1",
+  "topologia": "3f-gwiazda-N",
+  "fazy": [
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "odniesienie_napiecia": "N",
+  "kierunek_pradu": "do_portu",
+  "t_znacznik_lok_s": 0.02345,
+  "fs_nom_Hz": 10000.0
+}

@@ -1,0 +1,73 @@
+{
+  "schemat": "karta-0D-v1",
+  "case_id": "LI-CYL-0D-E2",
+  "family_id": "Li2017",
+  "role": "E2 (4,35 kV, DEV) — 0D Replay z mocy K03.4 E2 i kₚ_CAL zamrożonym w K07.2; krok P8 planu v11; bez strojenia na E2",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), sesja 046da086, 2026-12-13; spec. raporty/K08_1_specyfikacja.md",
+  "etykieta": "jawne, bez powiernika (D03 v3/v4); E2: ta sama rodzina co CAL, widoczne przed zamrożeniem",
+  "zrodlo_karty": {
+    "plik": "inputs/przypadki/LI-CYL-0D-E1/case.json",
+    "sha256": "e8db35fb243c490cd214eaa0d26401d09f127cef0d4e489ddf8127d4b9b36032",
+    "zmiany": "case_id, role, autor, etykieta, source (rekord mocy E2, kₚ_CAL); geometria, objętość, gaz, p₀, T₀ i otoczenie bez zmian (ten sam zbiornik)"
+  },
+  "geometria": {
+    "typ": "walec",
+    "os": "x",
+    "diameter_m": 0.7,
+    "length_m": 0.8,
+    "zrodlo": {"plik": "inputs/startowe/models/LI-CYL/case.json", "sha256": "cbc313aa114e564cb8dcbbd6fb29e30fffb11719bdb9fce3f121c07e67ee78de", "klucze": "diameter_m, length_m"},
+    "pochodzenie": {"etykieta": "publikacja podaje", "opis": "E1 i E2 w tym samym zbiorniku (rys. 8) i tej samej szczelinie",
+                    "cytat": {"strona": 10, "tekst": "The pressure signals due to the arcing in a closed container are shown in Figure 11 when the charging voltages are 4.35 and 6 kV (g = 10 cm)."}}
+  },
+  "objetosc": {
+    "V_m3": 0.30787608005179967,
+    "rodzaj": "eksport_geometrii",
+    "zrodlo": {"run_id": "K01-20261206T183942-d21c9731", "plik": "runs/K01-20261206T183942-d21c9731/results.json",
+               "sha256": "988a9d6b68c0e5bccdd61115e0466bd2b02b58d236cb914a8ec7d37f4bdb1806", "klucz": "readback_A_step.V_m3",
+               "opis": "jak karta 0D E1 (ten sam zbiornik)"}
+  },
+  "fluid": {
+    "model": "ideal_gas",
+    "nazwa": "powietrze",
+    "gamma": 1.4,
+    "R_J_kgK": 287.0,
+    "initial_p_abs_Pa": 101325.0,
+    "initial_T_K": 293.15,
+    "pochodzenie": {
+      "nazwa": {"cytat": {"strona": 8, "tekst": "The gas in the closed container is air with ambient pressure."},
+                "plik": "zrodla/karty_prob/LI2017.json", "sha256": "6c78e0a9374c2aadd00a41a0a055ce0a5760b75699f14d78c533173918c981fe"},
+      "gamma": {"etykieta": "publikacja nie podaje", "zalozenie": "jak karta 0D E1: powietrze suche, gaz doskonały o stałym γ"},
+      "R_J_kgK": {"etykieta": "publikacja nie podaje", "zalozenie": "jak karta 0D E1; Δp od R nie zależy"},
+      "initial_p_abs_Pa": {"etykieta": "publikacja nie podaje", "zalozenie": "jak E1 (założenie z etykietą): „air with ambient pressure” (s. 8) bez wartości dla żadnego strzału; atmosfera wzorcowa ISO 2533; Δp od p₀ nie zależy (K04.4 K10)"},
+      "initial_T_K": {"etykieta": "publikacja nie podaje", "zalozenie": "jak E1 (założenie z etykietą): 20 °C; Δp od T₀ nie zależy (K04.4 K10)"}
+    }
+  },
+  "otoczenie": {
+    "p_abs_Pa": 101325.0,
+    "pochodzenie": {"etykieta": "publikacja nie podaje", "zalozenie": "jak E1: p_otoczenia = p₀ (s. 8)",
+                    "cytat": {"strona": 8, "tekst": "The gas in the closed container is air with ambient pressure."}}
+  },
+  "boundary": "closed_rigid_adiabatic",
+  "source": {
+    "rekord_M07": {
+      "tryb": "Replay",
+      "csv": "runs/K03.4-20261211T131144-877b81b9/wejscie_P5/P_LI-E2.csv",
+      "sha256_csv": "1877502a1ac3e64197bf4411bfc036133b435ac509edc947fef281197e76b58e",
+      "json": "runs/K03.4-20261211T131144-877b81b9/wejscie_P5/P_LI-E2.json",
+      "sha256_json": "6fbccc562d686029cd7543c2c261ed9be286d0bce6dce47c960940df36cc64ca",
+      "port": "LI2017/E2/luk",
+      "okno_s": [0.0, 0.05825],
+      "zgodny_z": {"json": "runs/K03.4-20261211T131144-877b81b9/moc_LI-E2.json",
+                   "sha256_json": "40f708408baef293f6c3e2b766f289e84b10622e6163188ef7477de8c11ef613",
+                   "csv": "runs/K03.4-20261211T131144-877b81b9/moc_LI-E2.csv",
+                   "sha256_csv": "b62c2ad2a89c8c6f5e534794bf31ef50e17bb198661a6b4f5d613ca029a79dc8"},
+      "uwaga": "energia dolna: cięciwa w przedziale ucięcia napięcia (K03.4), E_dol 16 620,67 J, górna 18 759,30 J; publikacja nie podaje energii E2; rekord zbudowany jak E1 (reguła, do której odnosi się kₚ_CAL)"
+    },
+    "kp": 0.5329397750805427,
+    "kp_pochodzenie": "kₚ_CAL zamrożone w K07.2 (kalibracja na krzywej autorów E1, NUM); bez strojenia na E2",
+    "zamrozenie_P7": {"plik": "runs/K07.2-20261213T211533-0b1d495d/zamrozenie_P7.json",
+                      "sha256": "f916c85556307ecef05f7047bdec25854e1ff7bcb0cc060fe0b2c691fc1c7fd1",
+                      "hash": "a4a8b05de5c7e85b3e09a4a64a579aaf47685c18456780de2d1b3479c504feaa"},
+    "region": "whole_volume"
+  }
+}

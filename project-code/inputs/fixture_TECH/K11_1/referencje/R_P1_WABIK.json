@@ -1,0 +1,33 @@
+{
+  "schemat": "M18-referencja-v1",
+  "ref_id": "R_P1_WABIK",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T51",
+    "przypadek": "SYN-T51-L1",
+    "sensor_id": "P1",
+    "wielkosc": "p",
+    "typ_cisnienia": "roznica_na_panelu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.25,
+      0.25,
+      0.2
+    ],
+    "t_zaplonu_s": 0.0,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryka": "pik_dp",
+  "U95_pp": 2.0,
+  "skala_min_Pa": 1000.0,
+  "plik": "R_P1_WABIK.csv",
+  "sha256": "a809b628002b9d8290a2dcda6ec7a18a5a7577b7268d9886fc5e35a1787241b9",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_1.py)",
+  "uwaga": "pułapka: ten sam sensor_id, inny typ ciśnienia"
+}

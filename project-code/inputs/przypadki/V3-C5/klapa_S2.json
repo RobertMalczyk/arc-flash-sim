@@ -1,0 +1,59 @@
+{
+ "schemat": "karta-klapa-CFD-V3-v1",
+ "case_id": "V3-C5",
+ "opis": "Karta sprzężenia klapy C5 dla siatki S2 i kroku 5 µs; odcinek 0,2 ms i zapis pól co 1 ms jak w klapa.json",
+ "autor": "Claude Opus 5.6 (claude-opus-5-6), 2026-12-22; decyzje/D-C5-SIATKA.md v1, raporty/K15_6b_specyfikacja_uzupelnienie_2.md",
+ "etykieta": "wariant scenariusza, nie walidacja; NIST = rodzina znana; EXP BLOCKED",
+ "wejscia": {
+  "karta_B3": {
+   "plik": "inputs/przypadki/V3-C5/cfd_S2.json",
+   "sha256": "fc0358e09684e046e5430f6280d510706b9613794acbe31a114a3c52f34c80c6"
+  },
+  "karta_zawiasu": {
+   "plik": "inputs/przypadki/V3-DEMO/zawias_B3.json",
+   "sha256": "c4383dbdeb7409c2d5911024f6182bfffda3b008d692c276962b45225d6967fd"
+  }
+ },
+ "port": {
+  "a": "przedzial_luku",
+  "b": "otoczenie",
+  "platy": {
+   "przedzial_luku": "klapa_luk",
+   "otoczenie": "klapa_otoczenie"
+  },
+  "Cd": 0.8,
+  "jednostka": "kg/s",
+  "stan_prawa": "statyczne",
+  "relaksacja": true
+ },
+ "zrodlo": {
+  "strefa": "strefa_luku"
+ },
+ "cfd": {
+  "n_outer": 3,
+  "dt_s": 5e-06,
+  "time_precision": 6,
+  "zapis_pol_co_krokow": 200,
+  "schematy_V3": {
+   "div(phi,U)": "Gauss upwind",
+   "div(phi,K)": "Gauss upwind"
+  }
+ },
+ "biegi": {
+  "P1": {
+   "kroki_odcinka": 40,
+   "start": "0",
+   "koniec_s": 0.1
+  },
+  "P2": {
+   "kroki_odcinka": 10,
+   "start": "chwila zatrzymana P1 (co 10 ms) największa ≤ t_zw(P1) − 0,005 s (≥ 0)",
+   "koniec_s": 0.1
+  },
+  "P1s": {
+   "kroki_odcinka": 20,
+   "start_s": 0.05,
+   "koniec_s": 0.06
+  }
+ }
+}

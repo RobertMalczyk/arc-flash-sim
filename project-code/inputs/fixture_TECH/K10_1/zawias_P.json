@@ -1,0 +1,17 @@
+{
+  "opis": "TECH K10.1: klapa stalowa ok. 0,1 × 0,1 × 0,002 m na zawiasie wzdłuż krawędzi b; próg Δp po obu stronach panelu",
+  "rola": "TECH",
+  "J_kgm2": 0.0005,
+  "b_m": 0.1,
+  "L_m": 0.1,
+  "A_panelu_m2": 0.010000000000000002,
+  "r_c_m": 0.05,
+  "prog": {"wartosc": 10000.0, "jednostka": "Pa", "odniesienie": "roznica_stron"},
+  "theta_max_rad": 1.2,
+  "zwolniony_na_starcie": false,
+  "theta0_rad": 0.0,
+  "omega0_rad_s": 0.0,
+  "tarcie_Nm": 0.0,
+  "sprezyna_Nm_rad": 0.0,
+  "ciezar_Nm": 0.0
+}

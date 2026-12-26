@@ -1,0 +1,11 @@
+{
+  "name": "Li et al. 2017, 6 kV shot",
+  "role": "tuning",
+  "kp": 0.5329397750805427,
+  "zone_volume_m3": 0.019683,
+  "end_time_s": 0.06628,
+  "compare_until_s": 0.0595300000000076,
+  "chamber_volume_m3": 0.30787608005179967,
+  "reference": "reference/authors_calculation.csv",
+  "reference_kind": "calculation by the authors of the paper"
+}

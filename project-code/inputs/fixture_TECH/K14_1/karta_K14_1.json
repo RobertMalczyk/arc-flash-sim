@@ -1,0 +1,37 @@
+{
+ "id": "K14.1",
+ "opis": "Synchronizacja sond, pola i panelu na wspólnym zegarze (TECH V3 częściowy). Kryteria: raporty/K14_1_specyfikacja.md. Źródła to przebiegi odebrane TECH; korzeń przebiegów: zmienna ARCFLASH_RUNS albo ROOT/runs.",
+ "zegar": {
+  "nazwa": "t od zapłonu [s] = t_solver CFD K06.1 − t_znacznik (pierwsza chwila tablicy źródła fvOptions z q > 0)",
+  "widok_zegara": "POLE",
+  "nazwa_w_tablicach": "CFD K06.1",
+  "jednostka": "s"
+ },
+ "okno_s": [0.0, 0.15],
+ "klatki_zadane_s": [],
+ "widoki": {
+  "POLE": {"run_id": "K06.1-20261207T151605-b6d7b003", "katalog": "cfd/case", "mesh_id": "REF-BOX-CFD:tet:449cf39eb395d383",
+           "plat": "panel_x_max", "wielkosc": "Δp̄ ściany panelu (średnia ważona polem ścian, M10)", "typ": "przyrost_od_zaplonu", "jednostka": "Pa"},
+  "SONDA": {"run_id": "K06.1-20261207T151605-b6d7b003", "katalog": "cfd/case", "mesh_id": "REF-BOX-CFD:tet:449cf39eb395d383",
+            "sensor_id": "MAX_DP", "wielkosc": "max Δp po komórkach (M14 maksimum_domeny)", "typ": "przyrost_od_zaplonu", "jednostka": "Pa"},
+  "OBC_B": {"run_id": "K12.3-20261209T124046-e56ebb1c", "katalog": "P_B", "mesh_id": "T37-REF-BOX:T37_FEA:9a0467ea38ab999b",
+            "wielkosc": "ΣF_x tablicy M12 (DOF 1), FEA_B", "typ": "roznica_stron", "jednostka": "N"},
+  "OBC_S": {"run_id": "K13.4-20261210T075146-22b5ab3a", "katalog": "P", "mesh_id": "K13.4-PANEL:FEA_S_S4_40x32:3ee95c932dd336da",
+            "wielkosc": "ΣF_x tablicy M12 (DOF 1), FEA_S", "typ": "roznica_stron", "jednostka": "N"},
+  "PANEL_U": {"run_id": "K13.4-20261210T075146-22b5ab3a", "katalog": "P", "mesh_id": "K13.4-PANEL:FEA_S_S4_40x32:3ee95c932dd336da",
+              "wezel": 300677, "wielkosc": "u_x(P) węzła 300677 (CCX stat.dat, historia.csv)", "typ": "przemieszczenie", "jednostka": "m"}
+ },
+ "zegar_wzorcowy": {
+  "srednia": "postProcessing/panel_srednia/0/surfaceFieldValue.dat",
+  "calka": "postProcessing/panel_calka/0/surfaceFieldValue.dat",
+  "druga_z": "OBC_S"
+ },
+ "zakresy_zablokowane": [
+  {"widok": "KLAPA", "status": "BLOCKED",
+   "powod": "łańcuch TECH REF-BOX (K06.1 → K12.3 → K13.4) nie ma klapy; ruch klapy (M11/M12 V2) policzono w K10 na REF-PAIR — inny przypadek i inny zegar",
+   "warunek": "przebieg V3 z klapą i panelem w jednym scenariuszu (wspólny zegar CFD) i przyjęta historia kąta M12"},
+  {"widok": "EXP", "status": "BLOCKED",
+   "powod": "REF-BOX nie ma pomiaru; EXP T22 i T23 zablokowane danymi (T35) i decyzją D03 v2; rejestr K11: T51, T22 (wzrost od zapłonu, czujnik względny), T23 — PASS TECH (K11.1–K11.4)",
+   "warunek": "zmierzone krzywe p(t) i θ(t) z U95 i synchronizacją zegara (T35) oraz rozstrzygnięcie D03"}
+ ]
+}

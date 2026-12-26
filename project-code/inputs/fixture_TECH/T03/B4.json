@@ -1,0 +1,39 @@
+{
+  "charakter": "TECH syntetyczny (K04.1, T03/T39), nie pomiar",
+  "wartosci": {
+    "PREF": {
+      "wartosc": 1,
+      "jednostka": "bar",
+      "typ": "absolutne",
+      "zrodlo": "p_ref = 1 bar (Katalog T03)"
+    },
+    "PA": {
+      "wartosc": 1,
+      "jednostka": "bar",
+      "typ": "absolutne",
+      "zrodlo": "1 bar abs (Katalog T03)"
+    },
+    "PB": {
+      "wartosc": 12,
+      "jednostka": "kPa",
+      "typ": "wzgledem_otoczenia",
+      "odniesienie": "PREF",
+      "zrodlo": "12 kPa rel (Katalog T03)"
+    }
+  },
+  "temperatury": {
+    "T1": {
+      "wartosc": -5,
+      "jednostka": "K",
+      "zrodlo": "T TECH"
+    },
+    "T2": {
+      "wartosc": 26.85,
+      "jednostka": "°C",
+      "zrodlo": "T TECH w °C"
+    }
+  },
+  "regiony": {},
+  "sciany": {},
+  "progi": {}
+}

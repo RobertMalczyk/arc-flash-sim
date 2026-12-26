@@ -1,0 +1,16 @@
+{
+  "source": "Arc-Flash-Plan rev. 2, T42 and T54. Synthetic, openly supplied before the experiment.",
+  "REF-BOX": {
+    "V_m3": 0.1,
+    "A_m2": 0.2,
+    "E_arc_J": 100,
+    "Q_gas_J": 50,
+    "dp_Pa": 200,
+    "p_final_abs_Pa": 100200,
+    "Fx_end_N": 40,
+    "impulse_x_Ns": 2
+  },
+  "REF-PAIR": {
+    "p_final_each_abs_Pa": 110000
+  }
+}

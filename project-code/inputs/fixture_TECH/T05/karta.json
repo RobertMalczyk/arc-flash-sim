@@ -1,0 +1,15 @@
+{
+  "charakter": "TECH syntetyczny (K03.2, T05), nie pomiar",
+  "port_luku": "PORT-LUK-1",
+  "okna_s": {
+    "pelne": [
+      0.0,
+      0.1
+    ],
+    "niepelne": [
+      0.0,
+      0.105
+    ]
+  },
+  "tryb": "Replay"
+}

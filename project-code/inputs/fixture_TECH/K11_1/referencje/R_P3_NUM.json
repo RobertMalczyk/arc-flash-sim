@@ -1,0 +1,33 @@
+{
+  "schemat": "M18-referencja-v1",
+  "ref_id": "R_P3_NUM",
+  "etykieta": "NUM",
+  "klucz": {
+    "rodzina": "SYN-T51",
+    "przypadek": "SYN-T51-L1",
+    "sensor_id": "P3",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzrost_od_zaplonu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.25,
+      0.05,
+      0.35
+    ],
+    "t_zaplonu_s": 0.0,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryka": "pik_dp",
+  "U95_pp": 2.0,
+  "skala_min_Pa": 1000.0,
+  "plik": "R_P3_NUM.csv",
+  "sha256": "f5ff39cb3bf071d0bd4d293807c6702c60bd1d2677a2d02a0cce8cd1cca84cde",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_1.py)",
+  "uwaga": "NUM: inna symulacja, błąd 4%"
+}

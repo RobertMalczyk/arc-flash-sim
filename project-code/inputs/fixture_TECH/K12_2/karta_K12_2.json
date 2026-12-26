@@ -1,0 +1,35 @@
+{
+  "opis": "K12.2 karta TECH (agent): historia ciśnienia na płacie panel_x_max (pole a(t)·Δp + b(t)·gradient), siatka FEA, konstrukcja CCX; raporty/K12_2_specyfikacja.md",
+  "para_T37": "inputs/fixture_TECH/K12_1/T37 (kopia K05.3, pochodzenie.json)",
+  "punkt_momentu_m": [0.5, 0.15, 0.1],
+  "zrodlo": {
+    "zegar": "CFD",
+    "t_znacznik_s": 0.002,
+    "chwile": {"opis": "t_s,j = t0 + T·(j/N)^w, j = 0…N", "t0_s": -0.002, "T_s": 0.014, "N": 40, "w": 1.3}
+  },
+  "pole": {
+    "p_otoczenia_Pa": 100000.0,
+    "dp_Pa": 10000.0,
+    "dp_dy_Pa_m": 8000.0,
+    "dp_dz_Pa_m": 20000.0,
+    "y0_m": 0.25,
+    "z0_m": 0.2,
+    "a": {"opis": "trójkąt części stałej Δp", "t_start_s": 0.0, "t_szczyt_s": 0.0043, "t_koniec_s": 0.0107},
+    "b": {"opis": "trójkąt gradientu", "t_start_s": 0.001, "t_szczyt_s": 0.0061, "t_koniec_s": 0.0094}
+  },
+  "otoczenie": {"wartosc": 100000.0, "jednostka": "Pa", "typ": "absolutne", "zrodlo": "karta TECH K12.2: stałe 100 kPa abs po stronie zewnętrznej"},
+  "sciana": {"plus": "gaz", "minus": "otoczenie", "normalna": [1.0, 0.0, 0.0]},
+  "siatka_FEA": {"dt_s": 0.0005, "t_koniec_s": 0.012},
+  "tol_impulsu": 0.01,
+  "konstrukcja": {
+    "material": {"E_Pa": 2.0e11, "nu": 0.3, "rho_kg_m3": 7850.0, "zrodlo": "inputs/fixture_TECH/T38/stal.json (E 200 GPa, ν 0,3, ρ 7850); krzywa plastyczna pominięta — statyka liniowa"},
+    "grubosc_m": 0.003,
+    "podpory": "brzeg płata (krawędzie jednego elementu), DOF 1–3"
+  },
+  "bledne": {
+    "X5_dt_s": 0.003,
+    "X6_t_koniec_s": 0.02,
+    "X4_przesuniecie_s": 0.0005,
+    "X3_rama": "PLAT-lokalna"
+  }
+}

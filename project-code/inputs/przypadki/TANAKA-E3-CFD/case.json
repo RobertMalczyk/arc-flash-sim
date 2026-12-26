@@ -1,0 +1,74 @@
+{
+  "schemat": "karta-CFD-E3-v1",
+  "case_id": "TANAKA-E3-CFD",
+  "family_id": "Tanaka",
+  "role": "E3 — predykcja Δp czujnika zamrożonym modelem CFD (konfiguracja B K06.8, kₚ_CAL K07.2, bez strojenia), jawnie (D03 v4); krok P11 planu v18 (K08.4)",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-14; spec. raporty/K08_4_specyfikacja.md",
+  "etykieta": "jawne, bez powiernika; agent widział dane wejściowe i referencję w tej samej publikacji; predykcja — ekstrapolacja kₚ_CAL poza zakres energii Li (ok. 268 kJ wobec ok. 26 kJ) i lokalnie poza kartą gazu",
+  "karta_E3": {"plik": "inputs/przypadki/TANAKA-E3/karta.json",
+               "sha256": "d1677a141e0319c4c2d0303e222c02b8bb5612b7846c8dc666fa53dbc3d92c21"},
+  "karta_0D": {"plik": "inputs/przypadki/TANAKA-E3-0D/case.json",
+               "sha256": "06f4f4af7563941939edfb0b6335f6b53676c96b0b30f1ece0fc9bb5052f840e",
+               "uwaga": "gaz, p₀, T₀, p otoczenia, kₚ (= kₚ_CAL), rekord M07 E3 (port, okno) i V czytane wyłącznie z karty 0D"},
+  "zamrozenie_E3": {
+    "v1": {"plik": "runs/ZAMROZENIE-E3-20261214T065508-035d5a14/zamrozenie_E3.json",
+           "sha256": "a45aaa4af03b5e1719f772dfe501b39dfcbe545fc32d940a6e6aa5315dd5b7f6",
+           "hash": "e58d01282e02a6226b1161532912abd6a8e1f5096be33f8ca83675dd5c9f7ea4", "reguly": "raporty/K08_2_zamrozenie_E3.md (R-E3-1…14)"},
+    "v2": {"plik": "runs/ZAMROZENIE-E3-v2-20261214T090642/zamrozenie_E3_v2.json",
+           "sha256": "44f3875c47056267bc8b44e566b131116aebe7aa10ff662468944d90b754318c",
+           "hash": "2fbf1afc4491222885c023ae745aad02a7907e999b7178b9545996d8683a6f13", "reguly": "raporty/K08_3c_zamrozenie_R-E3-4_v2.md (R-E3-4 v2)"}
+  },
+  "rama": {
+    "id": "rama_E3", "jednostki": "m", "uklad": "prawoskretny",
+    "opis": "jak karta E3: początek w przecięciu osi walców; x = oś walca czujnika (1,1 m), czujnik na kołnierzu x_max; z = oś walca elektrod (1,0 m)"
+  },
+  "domena": {
+    "ksztalt": "dwa_walce",
+    "wymiary_z_karty_E3": "r = D/2, L1 (oś x), L2 (oś z) z karty E3 (k08_2.geometria)",
+    "pochodzenie": {"etykieta": "publikacja podaje", "opis": "dwa skrzyżowane walce Ø 0,5 m o długościach 1,1 i 1,0 m (tabela 1, rys. 1); wymiary jako wewnętrzne, pręty elektrod, przepusty i kołnierze pominięte (karta E3, R-E3-3: pręty −0,091% V)"}
+  },
+  "sciany": [
+    {"nazwa": "kolnierz_x_max", "plaszczyzna": {"os": "x", "wartosc_m": 0.55}, "normalna": [1.0, 0.0, 0.0]},
+    {"nazwa": "kolnierz_x_min", "plaszczyzna": {"os": "x", "wartosc_m": -0.55}, "normalna": [-1.0, 0.0, 0.0]},
+    {"nazwa": "kolnierz_z_max", "plaszczyzna": {"os": "z", "wartosc_m": 0.5}, "normalna": [0.0, 0.0, 1.0]},
+    {"nazwa": "kolnierz_z_min", "plaszczyzna": {"os": "z", "wartosc_m": -0.5}, "normalna": [0.0, 0.0, -1.0]},
+    {"nazwa": "plaszcz", "reszta": true, "normalna": "promieniowa (od osi walca, do którego należy ściana)"}
+  ],
+  "strefa": {
+    "nazwa": "strefa_luku",
+    "ksztalt": "szescian",
+    "bok_m": 0.35,
+    "srodek_m": [0.0, 0.0, 0.0],
+    "pochodzenie": {
+      "srodek": {"etykieta": "wybór agenta", "opis": "środek przerwy łuku z karty E3 (elektrody.srodek_przerwy_m, przecięcie osi walców)"},
+      "rozmiar": {"etykieta": "wybór agenta", "regula": "R-E3-4 v2 (zamrożenie v2, hash 2fbf1afc…): T̄ komory max 794,7 K ≤ 2000 K; żaden bok nie spełnia warunku v1 → największy bok w domenie 0,35 m (K08.3c/K08.3d K9v2); lokalnie T_max boku 92 238 K — poza kartą gazu"}
+    }
+  },
+  "siatka": {"id": "TANAKA-E3-CFD-h040", "h_m": 0.04, "typ": "tet (Gmsh), MeshSizeMin 0,25h",
+             "pochodzenie": "R-E3-2: konfiguracja B K06.8 (h = 0,040 m), bez nowej serii zbieżności"},
+  "cfd": {
+    "dt_s": 1e-05,
+    "zapis_co_krokow": 1000,
+    "schematy": {"div(phi,U)": "Gauss limitedLinearV 1", "div(phi,e)": "Gauss upwind"},
+    "interpolacja": {"interpolate(rho)": "upwind phi"},
+    "pochodzenie": "R-E3-2: Δt = 10 µs, schematy, solver i zapis co 1000 kroków jak bieg B K06.8 / C005 (K07.2)",
+    "schematy_pochodzenie": "K08.4a (P11a, spec. raporty/K08_4a_specyfikacja.md §6–§7): konfiguracja B′ = B + div(phi,e) Gauss upwind (wada W1: ogranicznik NVD/TVD na czworościanach) + interpolate(rho) upwind phi (wada W2: liniowa gęstość ściany); kandydat K2 wybrany regułą §6 (praca_ai 2026-12-14T14:12:38); zamrożenie E3 v3; etykieta: zmiana schematu po ujawnieniu danych wejściowych E3, przed odczytem ΔPRE",
+    "solver": "rhoPimpleFoam (OpenFOAM v2312), laminar, bez grawitacji, ściany adiabatyczne noSlip, p i T zeroGradient"
+  },
+  "sondy": {
+    "umieszczenie": "przyscienne_wlasciciel",
+    "opis": "ściana brzegowa deklarowanego patcha o najbliższym środku → komórka właściciela → punkt sondy = środek komórki (jak K06.7)",
+    "lista": [
+      {"sensor_id": "S_E3", "slad_m": [0.55, 0.0, 0.0], "sciana": "kolnierz_x_max",
+       "pochodzenie": "karta E3 czujnik.punkt_m: środek kołnierza x_max („圧力変換器をフランジ中央部に取り付け”, s. 1562; rys. 1) — wybór agenta (koniec +x)"}
+    ]
+  },
+  "obszar_czujnika": {
+    "sciana": "kolnierz_x_max",
+    "x_m": 0.55,
+    "dy_m": [-0.1, -0.05, 0.0, 0.05, 0.1],
+    "dz_m": [-0.15, -0.1, -0.05, 0.0, 0.05, 0.1, 0.15],
+    "pochodzenie": {"etykieta": "wybór agenta", "regula": "R-E3-6: położenie podane opisem jednoznacznym (środek kołnierza) → siatka 5 × 7 punktów co 0,05 m wokół punktu czujnika w dwóch kierunkach stycznych do ściany (±0,10 m wzdłuż y × ±0,15 m wzdłuż z); wszystkie punkty w kołnierzu (r ≤ 0,180 m < 0,25 m)",
+                    "wplyw": "składnik położenia U95 = max(E1 okna P7; max |M(R) − M(S_E3)|/M(S_E3) po 35 punktach biegu E3)"}
+  }
+}

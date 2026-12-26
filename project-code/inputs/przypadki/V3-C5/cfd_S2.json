@@ -1,0 +1,167 @@
+{
+ "schemat": "karta-CFD-V3-v1",
+ "case_id": "V3-C5",
+ "opis": "Karta CFD przypadku C5 z siatką S2 i krokiem 5 µs; scenariusz jak w cfd.json. Przebieg z siatką wskazuje karta klapa_S2.json.",
+ "autor": "Claude Opus 5.6 (claude-opus-5-6), 2026-12-22; decyzje/D-C5-SIATKA.md v1, raporty/K15_6b_specyfikacja_uzupelnienie_2.md",
+ "etykieta": "wariant scenariusza, nie walidacja; NIST = rodzina znana; EXP BLOCKED",
+ "wejscia": {
+  "karta_demo": {
+   "plik": "inputs/przypadki/V3-C5/karta.json",
+   "sha256": "8a5a7baf7dd48f08294e19531d0830c60b4e21217a91c63439c977edaa09f1ea"
+  },
+  "karta_siatek": {
+   "plik": "inputs/przypadki/V3-C5/siatki_S2.json",
+   "sha256": "d956b14b8de016cd9f4638e7f3b5a6f1c3b55d955cd8b90dd6f63f9194ed823d"
+  },
+  "zamrozenie_P7": {
+   "plik": "runs/K07.2-20261213T211533-0b1d495d/zamrozenie_P7.json",
+   "sha256": "f916c85556307ecef05f7047bdec25854e1ff7bcb0cc060fe0b2c691fc1c7fd1"
+  },
+  "zamrozenie_E3_v3": {
+   "plik": "runs/ZAMROZENIE-E3-v3-20261214T151159/zamrozenie_E3_v3.json",
+   "sha256": "55ecf8f471b1899b2df66c0f1c2a8881fb913106dfa1fd2672490120dba8312c",
+   "hash": "93531b5ecad4474f0da4e06bbef81cebba6107121041f55897a8607efd4da4a7"
+  }
+ },
+ "kp": {
+  "wartosc": 0.5329397750805427,
+  "zrodlo": "kₚ_CAL z P7 (K07.2), bez zmian w zamrożeniu E3 v3; kontrola: równe obu manifestom"
+ },
+ "fluid": {
+  "model": "ideal_gas",
+  "nazwa": "powietrze",
+  "gamma": 1.4,
+  "R_J_kgK": 287.0,
+  "initial_p_abs_Pa": 102100.0,
+  "initial_T_K": 291.15,
+  "pochodzenie": {
+   "etykieta": "wybór agenta",
+   "uzasadnienie": "jak karta B3 V3",
+   "wplyw": "prognoza 0D: średnia T w przedziale łuku do ok. 600 K, więc stałe c_p jest słabszym założeniem niż w V3"
+  }
+ },
+ "scenariusz_mocy": {
+  "typ": "prostokat",
+  "P_W": 10243902.43902439,
+  "jednostka": "W",
+  "t_od_s": 0.0,
+  "t_do_s": 0.075,
+  "zrodlo_mocy": {
+   "E_J": 21000000.0,
+   "t_s": 2.05,
+   "cytat": "Arc energy, KEMA, s. 236 TN 2188",
+   "sprzecznosc": "s. 140: energii łuku nie mierzono; 46,5 MJ to energia generatora"
+  },
+  "pochodzenie": {
+   "etykieta": "wybór agenta (scenariusz zadany z liczb publikacji, nie pomiar mocy)",
+   "uzasadnienie": "K15.6 §3: średnia moc z energii i czasu podanych przez KEMA; czas łuku skrócony do zakresu sprawdzonego schematu B′",
+   "wplyw": "przy 22,7 MW szczyt 0D wyniósłby 38,7 kPa zamiast 21,5 kPa"
+  }
+ },
+ "zakres_sprawdzony_Bprim": {
+  "E_na_V_przedzialu_kJ_m3": [
+   84.0,
+   813.0
+  ],
+  "E_na_V_strefy_MJ_m3": [
+   1.31,
+   6.24
+  ],
+  "zrodlo": "raporty/K08_4a_stabilnosc_E3.md §2 (tabela: Li E1 i Tanaka E3) i §6.6 (B′ PASS na Li E1, E2 i E3)",
+  "regula": "scenariusz poza zakresem → E_ZAKRES przed startem; kryterium C w każdym biegu"
+ },
+ "strefa_zrodla": {
+  "nazwa": "strefa_luku",
+  "ksztalt": "szescian",
+  "bok_m": 0.5,
+  "srodek_m": [
+   0.4572,
+   1.6693,
+   1.143
+  ],
+  "region": "przedzial_luku",
+  "wybor_komorek": "środek komórki w sześcianie (topoSet boxToCell → cellZone)",
+  "tol_V_wzgl": 0.05,
+  "pochodzenie": {
+   "etykieta": "wybór agenta",
+   "uzasadnienie": "strefa V3 bez zmian, przesunięta na środek nowego przedziału łuku",
+   "wplyw": "odstęp strefy od przegrody i panelu 0,1 m (V3: 0,26 m)"
+  }
+ },
+ "otwor_przegrody": {
+  "model": "sciany_wewnetrzne",
+  "metoda": "stitchMesh -perfect -overwrite otwor_przegrody_wyl otwor_przegrody_luk",
+  "platy": [
+   "otwor_przegrody_wyl",
+   "otwor_przegrody_luk"
+  ],
+  "pochodzenie": {
+   "etykieta": "wybór agenta",
+   "uzasadnienie": "jak karta B3 V3",
+   "wplyw": "wyrównanie ciśnień między przedziałami wynika z CFD i z pola otworu"
+  }
+ },
+ "cfd": {
+  "konfiguracja": "B′ (zamrożenie E3 v3: konfiguracja_B ⊕ zmiana)",
+  "schematy": {
+   "div(phi,U)": "Gauss limitedLinearV 1",
+   "div(phi,e)": "Gauss upwind"
+  },
+  "interpolacja": {
+   "interpolate(rho)": "upwind phi"
+  },
+  "dt_s": 5e-06,
+  "okno_s": [
+   0.0,
+   0.1
+  ],
+  "zapis_co_krokow": 1000,
+  "time_precision": 6,
+  "solver": "rhoPimpleFoam (OpenFOAM v2312), laminar, bez grawitacji, ściany adiabatyczne noSlip, p i T zeroGradient; szablon fvSolution K06 (nOuter 1)",
+  "detektor_D": {
+   "schematy": "B (konfiguracja_B z manifestu E3 v3, bez interpolacji)",
+   "okno_s": [
+    0.0,
+    0.02
+   ]
+  },
+  "pochodzenie": {
+   "etykieta": "decyzja właściciela (mniejszy krok), wartość: wybór agenta",
+   "uzasadnienie": "próba wznowienia: 5 µs mija chwilę awarii 73,6 ms",
+   "wplyw": "zbieżności kroku C5 się nie bada"
+  }
+ },
+ "sondy": {
+  "S1_wyl": {
+   "metoda": "przyscienne_wlasciciel",
+   "patch": "sciany_wyl"
+  },
+  "S2_luk": {
+   "metoda": "przyscienne_wlasciciel",
+   "patch": "sciany_luk"
+  },
+  "S3_panel": {
+   "metoda": "przyscienne_wlasciciel",
+   "patch": "panel_y_max"
+  },
+  "S4_otoczenie": {
+   "metoda": "punkt_w_komorce",
+   "strefa": "otoczenie"
+  },
+  "polozenia": "karta geometrii, pole sondy (punkt_m)",
+  "tol_slad_m": 0.08,
+  "pochodzenie": {
+   "etykieta": "wybór agenta",
+   "uzasadnienie": "jak karta B3 V3"
+  }
+ },
+ "panel_obciazenie": {
+  "plat": "panel_y_max",
+  "operacja": "średnia p ważona polem",
+  "strona_zewnetrzna": "p₀ (atmosfera poza obudową)",
+  "pochodzenie": {
+   "etykieta": "wybór agenta",
+   "uzasadnienie": "jak karta B3 V3"
+  }
+ }
+}

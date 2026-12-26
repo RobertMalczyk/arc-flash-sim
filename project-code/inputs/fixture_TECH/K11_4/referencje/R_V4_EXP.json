@@ -1,0 +1,44 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_V4_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T22R",
+    "przypadek": "SYN-T22R-L1",
+    "sensor_id": "V4",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzrost_od_zaplonu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_V4_EXP.csv",
+  "sha256": "777662b5fe8c2b5097c489dc77785517f02d74eea04ec90c6b8cf8820e6430fa",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_4.py)",
+  "uwaga": "wzrost od zapłonu (jak K11.2 Q1) w tym samym pakiecie"
+}

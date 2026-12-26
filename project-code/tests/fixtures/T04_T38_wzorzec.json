@@ -1,0 +1,30 @@
+{
+ "opis": "Wzorzec K05.4 (T04, T38). Czytany wyłącznie przez testy. Rachunki analityczne w raporty/K05_4_specyfikacja.md.",
+ "R_U": 8.314462618,
+ "tol_wezly": 0.001,
+ "tol_dokladne": 1e-12,
+ "tol_interp": 1e-9,
+ "tol_ccx": 0.001,
+ "zakres_T_K": [300.0, 2000.0],
+ "liczba_wezlow": 18,
+ "cp_kontrolne": {"300.0": 1004.93, "1000.0": 1140.73, "2000.0": 1250.18},
+ "T_punkty": [300.0, 2000.0, 350.0, 1234.5],
+ "T_poza": {"299.9": "E_POZA_ZAKRESEM", "2000.1": "E_POZA_ZAKRESEM", "3500.0": "E_POZA_ZAKRESEM", "0.0": "E_POZA_ZAKRESEM", "NaN": "E_FIZYKA"},
+ "EOS_bledne": {"p0": "E_FIZYKA", "T_poza": "E_POZA_ZAKRESEM"},
+ "foam": {"T_ref_K": 300.0, "thermo": "hConst", "equationOfState": "perfectGas", "mu": 1.8e-05, "Pr": 0.7, "poza_kod": "E_POZA_ZAKRESEM"},
+ "stal": {"E_Pa": 2e11, "nu": 0.3, "rho": 7850.0, "krzywa_Pa": [[2.5e8, 0.0], [3.0e8, 0.05]]},
+ "ccx": {"L_m": 0.1, "sprezysty": {"eps": 1e-4, "F_x_N": 2e5, "u_y_m": -3e-6, "E_ef_Pa": 2e11, "nu_ef": 0.3},
+         "plastyczny": {"eps": 2e-3, "sigma_xx_Pa": 250746268.65671644, "eps_pl": 0.0007462686567164178}},
+ "bledne": {
+  "G1": [["T", "E_KARTA"]],
+  "G2": [["cp", "E_KARTA"]],
+  "G3": [["mu", "E_BRAK"]],
+  "G4": [["cp", "E_JEDNOSTKA"]],
+  "S1": [["krzywa_plastyczna", "E_BRAK"]],
+  "S2": [["E", "E_JEDNOSTKA"]],
+  "S3": [["nu", "E_KARTA"]],
+  "S4": [["krzywa_plastyczna", "E_KARTA"]],
+  "S5": [["nu", "E_BRAK"], ["rho", "E_BRAK"], ["krzywa_plastyczna", "E_BRAK"]]
+ },
+ "sprezyste_wykonalne": {"S1": "E_BRAK", "S4": "E_KARTA"}
+}

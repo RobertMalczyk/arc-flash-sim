@@ -1,0 +1,33 @@
+{
+  "opis": "Przypięte środowisko T29 (K02.8). Źródło: oss/wersje.txt przebiegu K02.8-20261206T231926-af7ec330",
+  "run_id": "K02.8-20261206T231926-af7ec330",
+  "wsl_distro": "Ubuntu-22.04",
+  "wsl": {
+    "ubuntu": "Ubuntu 22.04.5 LTS",
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "gcc": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "openfoam_pakiet": "openfoam2312-default 2312.260127-2",
+    "openfoam_api": "v2312 api=2312 patch=260127 ",
+    "openfoam_build": "branch= build=_9a9aeb73-20260127 patch=260127 ",
+    "ccx": "This is Version 2.22",
+    "ccx_sha256": "4b0008cef15559b5ff02fafe27db074f8c1b4fc12b15b051e6cc56395da68a6b",
+    "ccx_src_tar_sha256": "3a94dcc775a31f570229734b341d6b06301ebdc759863df901c8b9bf1854c0bc",
+    "ccx_test_tar_sha256": "804c1ab099f5694b67955ddd72ad4708061019298c5d1d1788bf404d900b86fc",
+    "ccx2paraview": "ccx2paraview==3.2.0 numpy==2.2.6 vtk==9.7.2 ",
+    "venv_python": "Python 3.10.12",
+    "nproc": "16",
+    "mem_total_kB": "12248944"
+  },
+  "windows": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.4.4",
+    "gmsh": "4.15.2",
+    "matplotlib": "3.10.8",
+    "arcflash": "0.1.0"
+  },
+  "instalacja": [
+    "tools/wsl/instaluj_T29.sh (srodowisko/T29_instalacja.log)",
+    "tools/wsl/instaluj_T29b.sh (srodowisko/T29b_instalacja.log; próba 1 bez vtk: T29b_instalacja_proba1.log)"
+  ]
+}

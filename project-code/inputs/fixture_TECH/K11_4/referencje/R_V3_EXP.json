@@ -1,0 +1,47 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_V3_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T22R",
+    "przypadek": "SYN-T22R-L1",
+    "sensor_id": "V3",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzgledne_p_ref",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_ref(t)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.25,
+      0.05,
+      0.35
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_V3_EXP.csv",
+  "sha256": "89b46d5c54f210c954170e2eff80da2d4315874ca7ddff03cbe5fd5c7fed2fa7",
+  "plik_p_ref": "R_V3_EXP_pref.csv",
+  "sha256_p_ref": "58a44afc33fdd8e38827ab42031b1672f12425b6bf78288f75a532ac41860f44",
+  "p_ref_opis": "port odniesienia czujnika w hali (2 ms)",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_4.py)",
+  "uwaga": "seria p_abs czujnika z jego p_ref; p_ref rośnie o 16 kPa od 40 do 80 ms; model bez wzrostu w hali"
+}

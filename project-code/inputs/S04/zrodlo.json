@@ -1,0 +1,15 @@
+{
+  "id": "S04",
+  "opis": "A. Togay, G. Cantoro, H. Düzkaya, M. C. Taplamacıoğlu, S. Uzel, E. Göksu, T. Ünver (2026). Simulation analysis and test results of internal fault arc pressure in medium voltage air insulated switchgear. Electrica 26, 0213 (kolejność autorów wg 'Cite this article as' w PDF; metadane strony wydawcy podają Düzkaya jako pierwszego)",
+  "doi": "10.5152/electrica.2026.25213",
+  "plik": "inputs/S04/electrica-2026-25213.pdf",
+  "sha256": "3084f875b55a5640779cb23486f5419c2e679a7a009e95b4d33ea52d5e67e8ea",
+  "rozmiar_B": 4729429,
+  "strony_pdf": 14,
+  "url": "https://electricajournal.org/index.php/pub/article/download/1286/1271",
+  "strona_artykulu": "https://electricajournal.org/index.php/pub/article/view/1286",
+  "wydawca": "Electrica (electricajournal.org), otwarty dostęp, HTTP 200 application/pdf",
+  "pobrano": {"start": "2026-12-14T10:59:35+01:00", "koniec": "2026-12-14T10:59:36+01:00", "zrodlo_czasu": "date -Iseconds przed i po curl"},
+  "etykieta": "jawne, bez powiernika (D03 v4); E8 (pomiar po teście) i N3 (FEA/CFD autorów), jeden family_id (plan s. 3)",
+  "kopia": "plik skopiowany bajtowo (cp) z katalogu pobrania w scratchpad; SHA-256 kopii = SHA-256 pobrania"
+}

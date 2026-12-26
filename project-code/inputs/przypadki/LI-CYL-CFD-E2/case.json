@@ -1,0 +1,70 @@
+{
+  "schemat": "karta-CFD-v1",
+  "case_id": "LI-CYL-CFD-E2",
+  "family_id": "Li2017",
+  "role": "E2 (4,35 kV, DEV) — CFD Replay z mocy K03.4 E2, kₚ_CAL zamrożone (K07.2); model = bieg B K06.8 bez zmian poza mocą i końcem okna; krok P8 planu v11",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), sesja 046da086, 2026-12-13; spec. raporty/K08_1_specyfikacja.md",
+  "etykieta": "jawne, bez powiernika (D03 v3/v4); E2: ta sama rodzina co CAL, widoczne przed zamrożeniem",
+  "zrodlo_karty": {
+    "plik": "inputs/przypadki/LI-CYL-CFD-E1/case.json",
+    "sha256": "6cb1db02a05386ac398027a1e6948f75732d3d04eaa7e87d90416f80355ad0c3",
+    "zmiany": "case_id, role, autor, etykieta, karta_0D (karta E2); rama, domena, ściany, strefa, siatka, cfd i sondy skopiowane bez zmian (model zamrożony P7)"
+  },
+  "karta_0D": {
+    "plik": "inputs/przypadki/LI-CYL-0D-E2/case.json",
+    "sha256": "b2d4d42dc7f6e78ca2a7698fa2a79aa44f57da6bc9b14aa193fea894617f304c",
+    "uwaga": "gaz, p₀, T₀, p otoczenia, kₚ (= kₚ_CAL), rekord M07 E2 (port, okno), V oraz D i L czytane wyłącznie z karty 0D"
+  },
+  "rama": {
+    "id": "rama_Li",
+    "jednostki": "m",
+    "uklad": "prawoskretny",
+    "opis": "początek w środku denka A na osi; x wzdłuż osi od A do B; z ku pokrywie odciążającej (rys. 8); rama siatki = rama Li",
+    "origin_m": [0.0, 0.0, 0.0],
+    "osie": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+  },
+  "domena": {
+    "ksztalt": "walec",
+    "srodek_podstawy_m": [0.0, 0.0, 0.0],
+    "os": [1.0, 0.0, 0.0],
+    "wymiary_z_karty_0D": "promien_m = diameter_m/2, dlugosc_m = length_m",
+    "pochodzenie": {"etykieta": "publikacja podaje", "opis": "walec 70 cm × 80 cm, oś elektrod = oś zbiornika, A i B na denkach (rys. 8); elektrody i pokrywa odciążająca nie są modelowane (obwiednia jak K01 i 0D)"}
+  },
+  "sciany": [
+    {"nazwa": "denko_A", "plaszczyzna": {"os": "x", "wartosc_m": 0.0}, "normalna": [-1.0, 0.0, 0.0]},
+    {"nazwa": "denko_B", "plaszczyzna": {"os": "x", "wartosc_m": 0.8}, "normalna": [1.0, 0.0, 0.0]},
+    {"nazwa": "plaszcz", "reszta": true, "normalna": "promieniowa"}
+  ],
+  "strefa": {
+    "nazwa": "strefa_luku",
+    "ksztalt": "szescian",
+    "bok_m": 0.27,
+    "srodek_m": [0.4, 0.0, 0.0],
+    "pochodzenie": {
+      "srodek": {"etykieta": "publikacja podaje", "cytat": {"strona": 8, "tekst": "the location of the arc is in the center of the container"}},
+      "rozmiar": {"etykieta": "publikacja nie podaje", "zalozenie": "publikacja nie podaje rozmiaru strefy źródła dla gazu doskonałego; łuk Ø 1–2 cm w modelu autorów z gazem rzeczywistym (s. 6). Reguła agenta: najmniejszy bok z ciągu bokow_m, dla którego szacunek T strefy jednorodnej ≤ T_max_K (zakres karty gazu M05, K05.4)",
+                  "boki_m": [0.10, 0.20, 0.25, 0.27, 0.30], "T_max_K": 2000.0}
+    }
+  },
+  "siatka": {"id": "LI-CYL-CFD-h040", "h_m": 0.04, "typ": "tet (Gmsh), MeshSizeMin 0,25h"},
+  "cfd": {
+    "dt_s": 1e-05,
+    "zapis_co_krokow": 200,
+    "schematy": {"div(phi,U)": "Gauss limitedLinearV 1", "div(phi,e)": "Gauss limitedLinear 1"},
+    "schematy_pochodzenie": "źródło nieciągłe na brzegu strefy; szablon T41 (Gauss linear) dotyczył źródła jednorodnego",
+    "solver": "rhoPimpleFoam (OpenFOAM v2312), laminar, bez grawitacji, ściany adiabatyczne noSlip, p i T zeroGradient"
+  },
+  "sondy": {
+    "umieszczenie": "przyscienne_wlasciciel",
+    "opis": "ściana brzegowa deklarowanego patcha o najbliższym środku → komórka właściciela → punkt sondy = środek komórki",
+    "etykieta": "publikacja nie podaje współrzędnych; rys. 8 schematycznie",
+    "lista": [
+      {"sensor_id": "S1", "slad_m": [0.8, 0.0, 0.03], "sciana": "denko_B", "pochodzenie": "#1 autorów: denko B przy wyjściu elektrody (rys. 8); r = 3 cm przyjęte (elektroda Ø 2 cm)"},
+      {"sensor_id": "S2", "slad_m": [0.8, 0.0, 0.33], "sciana": "denko_B", "pochodzenie": "#2 autorów: górna krawędź denka B (rys. 8); 2 cm od krawędzi przyjęte"},
+      {"sensor_id": "S3", "slad_m": [0.4, 0.0, 0.35], "sciana": "plaszcz", "pochodzenie": "#3 autorów: na pokrywie odciążającej (rys. 8); pokrywa niemodelowana → płaszcz pod nią, x = 0,4 m przyjęte"},
+      {"sensor_id": "S4", "slad_m": [0.6, 0.0, 0.35], "sciana": "plaszcz", "pochodzenie": "#4 autorów: przy krawędzi pokrywy (rys. 8); x = 0,6 m przyjęte"},
+      {"sensor_id": "S5", "slad_m": [0.4, -0.35, 0.0], "sciana": "plaszcz", "pochodzenie": "dp: „installed on the inner wall” (s. 8), rys. 8 schematycznie przy łuku; płaszcz w płaszczyźnie łuku, strona y− przyjęta"},
+      {"sensor_id": "S6", "slad_m": [0.4, 0.35, 0.0], "sciana": "plaszcz", "pochodzenie": "lustro S5 (kontrola symetrii osiowej, obserwacja)"}
+    ]
+  }
+}

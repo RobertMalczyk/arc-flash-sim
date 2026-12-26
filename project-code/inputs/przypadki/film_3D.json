@@ -1,0 +1,28 @@
+{
+ "opis": "K14.5: filmy 3D V3 i C5 (spec. raporty/K14_5_specyfikacja.md). Wspólne ustawienia obu filmów. dT_C: raporty/K15_6b_raport.md, najzimniejsza komórka wobec granicy fizycznej.",
+ "okno_ms": [0, 100], "klatek_na_chwile": 8, "fps": 30,
+ "postoj": {"ms": 60, "klatek": 360},
+ "kamera": {"cel": [0.4572, 1.01, 1.55], "promien_m": 8.2, "wysokosc_m": 3.7, "kat_deg": 26.0, "azymut_deg": [-40.0, 65.0], "rozmiar": [1300, 930]},
+ "izo": [{"T_K": 600, "kolor": [0.9, 0.15, 0.05], "krycie": 0.22}, {"T_K": 2000, "kolor": [1.0, 0.45, 0.05], "krycie": 0.35}, {"T_K": 6000, "kolor": [1.0, 1.0, 0.45], "krycie": 0.8}],
+ "linie": {"U_min_m_s": 5.0, "U_ciecia_m_s": 5.001, "U_skala_m_s": [0.0, 150.0], "dlugosc_m": 2.5, "promien_m": 0.0045},
+ "osie": {"p": [-3.0, 26.0], "T": [250.0, 5000.0], "theta": [0.0, 95.0], "u": [-3.0, 10.0]},
+ "powiekszenie_panelu": 20.0, "krycie_panelu": 0.32,
+ "skrot": {"chwile_ms": [0, 20, 40, 41, 45, 60, 61, 88], "klatek_na_chwile": 2, "postoj": {"ms": 60, "klatek": 4}},
+ "kodek": {"crf": 16, "preset": "medium", "threads": 4},
+ "przypadki": {
+  "V3": {"film": "K14.3c-20261218T190444-f715b530", "pola": "K14.3a-20261217T134353-8084ebee", "ocena": "K14.3a-20261217T134353-8084ebee", "panel": "K15.4a-20261216T114509-f732f38d",
+         "tytul": "Arc in a switchgear: scenario V3, 5 MW for 80 ms", "etykieta": "technical demonstration, not validation", "luk_ms": [0, 80], "dT_C": "3.7", "przegroda_y_m": 1.0},
+  "C5": {"film": "K15.6d-20261223T020704-ee728ced", "pola": "K15.6bs-20261222T115559-fb0fd206", "ocena": "K15.6b-20261222T215829-02801fcd", "panel": "K15.6c-20261223T012235-466e90c5",
+         "tytul": "Arc in a switchgear: scenario C5, 10.2 MW for 75 ms", "etykieta": "scenario variant, not validation", "luk_ms": [0, 75], "dT_C": "11.0", "przegroda_y_m": 1.3193}
+ },
+ "teksty": {
+  "legenda": "Coloured surfaces: gas at 600 K (red), 2000 K (orange), 6000 K (yellow)\nLines: gas flow, 5 m/s or faster; colour = speed\nGreen: pressure flap.  Purple: steel panel, deflection drawn ×20\nOrange frames: heat source zone and opening in the partition",
+  "zastrzezenia": "Computed on a laptop to show the phenomena, not for accuracy; not compared with measurements for this geometry.\nTemperatures come from a simplified heat source and are not the arc temperature. Surfaces are interpolated between cell values.\nIn the CFD the flap is an opening on a fixed mesh; the plate is drawn at the computed angle.",
+  "zastrzezenie_C": "Known numerical flaw: in some cells the gas is up to {dT} K colder than physically possible.",
+  "slad": "3D film {run} | fields {pola} | panel {panel}",
+  "czas": "t = {t:.0f} ms", "luk_on": "ARC ON", "luk_off": "ARC OFF", "postoj": "TIME PAUSED", "ruch": "1 ms = {k} frames, 101 stored instants, none interpolated in time",
+  "wykresy": {"p": "Mean overpressure [kPa]", "T": "Mean gas temperature [K], log scale", "theta": "Flap angle [°]", "u": "Panel centre deflection [mm]"},
+  "serie": {"p_luk": "arc compartment", "p_wyl": "breaker compartment"},
+  "pasek": "Gas speed [m/s]; faster gas has the last colour"
+ }
+}

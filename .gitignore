@@ -1,0 +1,8 @@
+*.log
+log.*
+postProcessing/
+examples/*/case/0.[0-9]*/
+examples/*/case/constant/fvOptions
+__pycache__/
+*.pyc
+.env

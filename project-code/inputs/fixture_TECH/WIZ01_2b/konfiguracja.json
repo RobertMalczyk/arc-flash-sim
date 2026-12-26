@@ -1,0 +1,12 @@
+{
+ "id": "WIZ-01.2b",
+ "uwaga": "gęsty zapis pól: ponowny bieg tej samej karty K06.2 h3_dt3 (T09 rew. 2, siatka h3, Δt dt3 = 6,25 µs) z zapisem co 0,05 ms zamiast co 1 ms; jedyna zmiana to częstotliwość zapisu; kryteria raporty/WIZ01_2b_specyfikacja.md",
+ "zrodlo": {"run_id": "K06.2-20261207T171917-67aaa76f", "bieg": "h3_dt3", "case_rel": "cfd/h3_dt3/case"},
+ "bilans_odniesienia": {"run_id": "K06.5-20261207T235425-8e9ae4f2", "bieg": "K06.2/h3_dt3"},
+ "karta_wlasciciela": "inputs/startowe/models/REF-BOX/case.json",
+ "karta_tech": "inputs/fixture_TECH/T09/case_REFBOX_PULS.json",
+ "zapis_pol_co_s": 5e-05,
+ "prog_zgodnosci_wzgl": 1e-14,
+ "prog_metryk_wzgl": 1e-12,
+ "prog_bilansu_wzgl": 1e-09
+}

@@ -1,0 +1,81 @@
+{
+ "case_id": "K10_2-P",
+ "role": "TECH",
+ "cel": "T12 V2 CFD (wiersz zakresu K10): klapa M11 w sprzężeniu z OpenFOAM",
+ "uwaga": "karta TECH agenta (K10.2): geometria i siatka K09.2 A, gaz i klapa karty P K10.1",
+ "karta_gazu": "inputs/fixture_TECH/K10_2/gaz_P.json",
+ "komory": [
+  {
+   "id": "komora_1",
+   "origin_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dims_m": [
+    0.5,
+    0.5,
+    0.4
+   ],
+   "gradacja_x": 0.5
+  },
+  {
+   "id": "komora_2",
+   "origin_m": [
+    0.6,
+    0.0,
+    0.0
+   ],
+   "dims_m": [
+    0.5,
+    0.5,
+    0.4
+   ],
+   "gradacja_x": 2.0
+  }
+ ],
+ "port": {
+  "id": "port_12",
+  "platy": {
+   "komora_1": "port_1",
+   "komora_2": "port_2"
+  },
+  "bok_m": 0.1,
+  "srodek_yz_m": [
+   0.25,
+   0.2
+  ]
+ },
+ "siatka": {
+  "h_m": 0.05,
+  "n_x": 10
+ },
+ "cfd": {
+  "dt_s": 3.125e-05,
+  "kroki_odcinka": 8,
+  "zapis_pol_co_s": 0.005,
+  "n_outer": 10,
+  "time_precision": 12,
+  "okno_s": [
+   0.0,
+   0.08
+  ]
+ },
+ "klapa": {
+  "karta_zawiasu": "inputs/fixture_TECH/K10_1/zawias_P.json",
+  "p_skala": "prog zawiasu"
+ },
+ "zrodlo": {
+  "region": "komora_1",
+  "Q_W": 90000.0,
+  "okno_s": [
+   0.0,
+   0.05
+  ]
+ },
+ "sprzezenie": {
+  "stan_prawa": "statyczne",
+  "relaksacja": true
+ },
+ "solver": "rhoPimpleFoam (OpenFOAM v2312), szablon inputs/fixture_TECH/T41/szablon, R_u = cfd.RU_SOLVERA"
+}

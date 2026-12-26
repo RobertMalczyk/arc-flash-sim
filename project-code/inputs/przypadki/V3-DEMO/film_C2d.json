@@ -1,0 +1,21 @@
+{
+ "opis": "K14.3d (C2d): konfiguracja filmu końcowego V3 (spec. raporty/K14_3d_specyfikacja.md §4). Tempo jak C2c (k_f klatek na chwilę pól, bez interpolacji); plansze pochodzenia na początku filmu łączonego; ujęcia z kilku kątów kamery (D-KAMERY-FILMU v1).",
+ "przypadek": "V3-DEMO",
+ "zrodlo_pol": "K14.3a-20261217T134353-8084ebee",
+ "t_od_s": 0.0,
+ "t_do_s": 0.1,
+ "krok_s": 0.001,
+ "klatek_na_chwile": 5,
+ "fps": 30,
+ "rozdzielczosc": [1920, 1080],
+ "kamery": {
+  "przekroj": {"pozycja": [10.4572, 1.05, 1.45], "cel": [0.4572, 1.05, 1.45], "gora": [0, 0, 1], "skala": 1.95},
+  "ukos": {"pozycja": [6.4572, -4.99, 5.493], "cel": [0.4572, 1.1, 0.95], "gora": [0, 0, 1], "skala": 1.75},
+  "gora": {"pozycja": [0.4572, 1.3, 11.143], "cel": [0.4572, 1.3, 1.143], "gora": [-1, 0, 0], "skala": 0.85}
+ },
+ "ujecia": {"combined": ["przekroj", "ukos", "gora"], "temperature": ["przekroj", "ukos"], "pressure": ["przekroj", "gora"]},
+ "skale": "S1",
+ "plansze_poczatkowe_s": 8.0,
+ "filmy": ["combined", "temperature", "pressure"],
+ "kodek": {"crf": 16, "preset": "medium", "threads": 4}
+}

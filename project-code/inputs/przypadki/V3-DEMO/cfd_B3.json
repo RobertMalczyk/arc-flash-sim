@@ -1,0 +1,73 @@
+{
+  "schemat": "karta-CFD-V3-v1",
+  "case_id": "V3-DEMO",
+  "opis": "Karta CFD przypadku pokazowego V3 (krok B3 = K15.3): scenariusz mocy, strefa źródła, gaz, konfiguracja CFD B′, kₚ_CAL, otwór przegrody, sondy. Wspólna dla K15.3a–c (klapa M11/M12: karta zawiasu K15.3b).",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-14; spec. raporty/K15_3_specyfikacja.md, raporty/K15_3a_specyfikacja.md",
+  "etykieta": "pokaz techniczny V3 na geometrii demo (D01 v2); jawne, bez powiernika (D03 v4); moc = scenariusz zadany (wybór agenta), nie pomiar",
+  "wejscia": {
+    "karta_demo": {"plik": "zrodla/karty_V3/DEMO-V3.json", "sha256": "1871fb9ac7022200ae0dd7dbbc0ef18c17ab4fdb239161cd79631454aa022de7"},
+    "karta_siatek": {"plik": "inputs/przypadki/V3-DEMO/siatki.json", "sha256": "a277d4c9bdb1ecf700d1217112e3b4ef1cc598cd209128e04cd3557324405a9a"},
+    "siatka_B2": {"run_id": "K15.2b-20261214T193740-dae5b225", "case": "runs/K15.2b-20261214T193740-dae5b225/CFD/case",
+                  "mesh_id": "V3-DEMO:CFD_h008:cc6868945f8eee54", "siatka_id": "CFD_h008"},
+    "zamrozenie_P7": {"plik": "runs/K07.2-20261213T211533-0b1d495d/zamrozenie_P7.json", "sha256": "f916c85556307ecef05f7047bdec25854e1ff7bcb0cc060fe0b2c691fc1c7fd1"},
+    "zamrozenie_E3_v3": {"plik": "runs/ZAMROZENIE-E3-v3-20261214T151159/zamrozenie_E3_v3.json", "sha256": "55ecf8f471b1899b2df66c0f1c2a8881fb913106dfa1fd2672490120dba8312c",
+                         "hash": "93531b5ecad4474f0da4e06bbef81cebba6107121041f55897a8607efd4da4a7"}
+  },
+  "kp": {"wartosc": 0.5329397750805427, "zrodlo": "kₚ_CAL z P7 (K07.2), bez zmian w zamrożeniu E3 v3; kontrola: równe obu manifestom"},
+  "fluid": {
+    "model": "ideal_gas", "nazwa": "powietrze", "gamma": 1.4, "R_J_kgK": 287.0, "initial_p_abs_Pa": 102100.0, "initial_T_K": 291.15,
+    "pochodzenie": {
+      "gamma": {"etykieta": "wybór agenta", "uzasadnienie": "karta gazu Li (ten sam model gazu co CAL i E3)", "wplyw": "Δp ∝ (γ−1)"},
+      "R_J_kgK": {"etykieta": "wybór agenta", "uzasadnienie": "karta gazu Li", "wplyw": "Δp w fazie zamkniętej od R nie zależy (0D)"},
+      "initial_p_abs_Pa": {"etykieta": "publikacja podaje", "uzasadnienie": "karta demo pole p0 (NIST 2-19: 102,1 kPa)", "wplyw": "p absolutne; przyrosty od p₀ prawie niezależne"},
+      "initial_T_K": {"etykieta": "wybór agenta", "uzasadnienie": "karta demo T0 „ok. 18 °C” → 18,0 °C = 291,15 K", "wplyw": "Δp w fazie zamkniętej od T₀ nie zależy; gęstość gazu ∝ 1/T₀"}
+    }
+  },
+  "scenariusz_mocy": {
+    "typ": "prostokat", "P_W": 5000000.0, "jednostka": "W", "t_od_s": 0.0, "t_do_s": 0.08,
+    "pochodzenie": {"etykieta": "wybór agenta (scenariusz zadany, nie pomiar)",
+                    "uzasadnienie": "D01 v2: źródła V3 nie dają pewnej mocy łuku (NIST 2-19: energia łuku sprzeczna 21,0 MJ KEMA a „not measured”; K15.1 pole E_calk); stała moc łuku to zwykłe uproszczenie obliczeń ciśnienia od łuku wewnętrznego; 5 MW ≈ 20 kA × 250 V (rząd rozdzielnicy SN); 80 ms obejmuje sprężanie, zwolnienie klapy i wypływ, 20 ms po zgaśnięciu pokazuje spadek; krótsze niż próby typu (0,5–1 s) ze względu na budżet D04 v2",
+                    "wplyw": "Δp fazy zamkniętej ∝ kₚ·P₀; zmiana P₀ o x% zmienia przyrost o x% i przesuwa chwilę zwolnienia klapy; E = 400 kJ, do gazu kₚ·E = 213,2 kJ"}
+  },
+  "zakres_sprawdzony_Bprim": {
+    "E_na_V_przedzialu_kJ_m3": [84.0, 813.0],
+    "E_na_V_strefy_MJ_m3": [1.31, 6.24],
+    "zrodlo": "raporty/K08_4a_stabilnosc_E3.md §2 (tabela: Li E1 i Tanaka E3) i §6.6 (B′ PASS na Li E1, E2 i E3)",
+    "regula": "scenariusz poza zakresem → E_ZAKRES przed startem; kryterium C w każdym biegu"
+  },
+  "strefa_zrodla": {
+    "nazwa": "strefa_luku", "ksztalt": "szescian", "bok_m": 0.5, "srodek_m": [0.4572, 1.50965, 1.143], "region": "przedzial_luku",
+    "wybor_komorek": "środek komórki w sześcianie (topoSet boxToCell → cellZone)", "tol_V_wzgl": 0.05,
+    "pochodzenie": {"etykieta": "wybór agenta",
+                    "uzasadnienie": "łuk w przedziale łuku (karta demo); środek przedziału; odstęp od przegrody, panelu i ścian bocznych ≥ 0,26 m; bok jak skala Li/E3 (0,27/0,35 m) przeskalowana do przedziału 2,13 m³",
+                    "wplyw": "K08.4a §6.7: zmiana rdzenia (20× T_max) zmienia ciśnienie przy ścianie < 0,1%; moc normalizowana na V zmierzone, więc energia nie zależy od wyboru komórek"}
+  },
+  "otwor_przegrody": {
+    "model": "sciany_wewnetrzne", "metoda": "stitchMesh -perfect -overwrite otwor_przegrody_wyl otwor_przegrody_luk", "platy": ["otwor_przegrody_wyl", "otwor_przegrody_luk"],
+    "pochodzenie": {"etykieta": "wybór agenta",
+                    "uzasadnienie": "otwór o stałym polu 0,09 m² (karta demo): CFD liczy przepływ wprost, bez prawa portu 0D; sprzężenie M11/M12 tylko dla klapy (jeden port jak K10.2); DEV 2026-12-14: 42 ściany wewnętrzne, Mesh OK, V stref bez zmian",
+                    "wplyw": "wyrównanie ciśnień między przedziałami wynika z CFD i z pola otworu"}
+  },
+  "cfd": {
+    "konfiguracja": "B′ (zamrożenie E3 v3: konfiguracja_B ⊕ zmiana)",
+    "schematy": {"div(phi,U)": "Gauss limitedLinearV 1", "div(phi,e)": "Gauss upwind"},
+    "interpolacja": {"interpolate(rho)": "upwind phi"},
+    "dt_s": 1e-05, "okno_s": [0.0, 0.1], "zapis_co_krokow": 1000, "time_precision": 6,
+    "solver": "rhoPimpleFoam (OpenFOAM v2312), laminar, bez grawitacji, ściany adiabatyczne noSlip, p i T zeroGradient; szablon fvSolution K06 (nOuter 1)",
+    "detektor_D": {"schematy": "B (konfiguracja_B z manifestu E3 v3, bez interpolacji)", "okno_s": [0.0, 0.02]},
+    "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "plan v22 B3: konfiguracja B′ z zamrożenia E3 v3; Δt jak B (K06.8/C005)", "wplyw": "K08.4a: B′ usuwa wady W1/W2; Li E1 sonda −0,14% wobec B"}
+  },
+  "klapa_K15_3a": {"stan": "zamknieta", "warunek": "płaty klapa_luk i klapa_otoczenie jako ściany (p, T zeroGradient, U noSlip)",
+                   "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "K15.3a: bieg bez ruchu klapy (bilans zamkniętej obudowy); ruch i port M12 w K15.3b"}},
+  "sondy": {
+    "S1_wyl": {"metoda": "przyscienne_wlasciciel", "patch": "sciany_wyl"},
+    "S2_luk": {"metoda": "przyscienne_wlasciciel", "patch": "sciany_luk"},
+    "S3_panel": {"metoda": "przyscienne_wlasciciel", "patch": "panel_y_max"},
+    "S4_otoczenie": {"metoda": "punkt_w_komorce", "strefa": "otoczenie"},
+    "polozenia": "karta demo pole sondy (punkt_m)",
+    "tol_slad_m": 0.08,
+    "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "metoda K06.7 (wartość komórki przy ścianie, T47); S4 punkt w otoczeniu"}
+  },
+  "panel_obciazenie": {"plat": "panel_y_max", "operacja": "średnia p ważona polem", "strona_zewnetrzna": "p₀ (atmosfera poza obudową)",
+                       "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "CLAUDE.md: obciążenie panelu z różnicy ciśnień po obu stronach; panel na ścianie zewnętrznej, poza obudową atmosfera nie jest modelowana"}}
+}

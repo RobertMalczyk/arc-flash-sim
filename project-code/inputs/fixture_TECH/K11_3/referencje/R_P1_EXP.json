@@ -1,0 +1,44 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_P1_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T23",
+    "przypadek": "SYN-T23-L1",
+    "sensor_id": "P1",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzrost_od_zaplonu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.45,
+      0.25,
+      0.2
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_P1_EXP.csv",
+  "sha256": "95ed561dfdab1e72be095b786cd9462b1058e7c5560a779f7f0463ce2f2e0c27",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_3.py)",
+  "uwaga": "S: T22 FAIL (impuls 22,33%), niezależnie od T23 O1"
+}

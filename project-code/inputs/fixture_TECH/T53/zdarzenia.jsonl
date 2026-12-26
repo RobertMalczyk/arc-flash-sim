@@ -1,0 +1,5 @@
+{"event_id": "E1", "rodzaj": "model", "techniczny": true, "sesja": "TECH-SESJA-1", "tokeny_wej": 70, "tokeny_wyj": 30, "czas_aktywny_s": 30}
+{"event_id": "E2", "rodzaj": "model", "techniczny": true, "sesja": "TECH-SESJA-1", "tokeny_wej": 70, "tokeny_wyj": 30, "czas_aktywny_s": 45}
+{"event_id": "E1", "rodzaj": "model", "techniczny": true, "sesja": "TECH-SESJA-1", "tokeny_wej": 70, "tokeny_wyj": 30, "czas_aktywny_s": 30}
+{"event_id": "H1", "rodzaj": "pomoc", "techniczny": true, "sesja": "TECH-SESJA-1", "minuty": 5, "kategoria": "pomoc operacyjna", "autor": "operator TECH"}
+{"event_id": "Z1", "rodzaj": "zasob", "techniczny": true, "sesja": "TECH-SESJA-1", "core_h": 2}

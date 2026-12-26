@@ -1,0 +1,22 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvOptions;
+}
+// K02.8 / T29 R: zamknięta bryła REF-BOX 0,5 x 0,5 x 0,4 m, stan jednorodny p0 = 101325 Pa, T0 = 300 K, U = 0.
+
+// Wariant R2 (przypadek błędny): grzanie 10 kW w całej objętości; skrypt kopiuje ten plik jako constant/fvOptions.
+grzanie
+{
+    type            scalarSemiImplicitSource;
+    timeStart       0;
+    duration        1;
+    selectionMode   all;
+    volumeMode      absolute;
+    sources
+    {
+        e           (10000 0);
+    }
+}

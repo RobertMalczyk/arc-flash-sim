@@ -1,0 +1,38 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      controlDict;
+}
+// K02.8 / T29 R: zamknięta bryła REF-BOX 0,5 x 0,5 x 0,4 m, stan jednorodny p0 = 101325 Pa, T0 = 300 K, U = 0.
+
+application     rhoPimpleFoam;
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         0.01;
+deltaT          1e-4;
+writeControl    timeStep;
+writeInterval   25;
+purgeWrite      0;
+writeFormat     ascii;
+writePrecision  12;
+writeCompression off;
+timeFormat      general;
+timePrecision   6;
+runTimeModifiable false;
+functions
+{
+    minmax
+    {
+        type            fieldMinMax;
+        libs            (fieldFunctionObjects);
+        fields          (p T);
+        mode            magnitude;
+        location        false;
+        writeControl    timeStep;
+        writeInterval   1;
+        log             false;
+    }
+}

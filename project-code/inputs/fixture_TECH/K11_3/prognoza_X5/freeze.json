@@ -1,0 +1,17 @@
+{
+  "schemat": "M18-freeze-prognozy-v1",
+  "prognoza": "prognoza.json",
+  "sha256_prognozy": "818bb25a087e64d2bcaea3cfe4184ac5ae1da059da2a9df531919221be7ee15d",
+  "pliki": {
+    "O1.csv": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1",
+    "O2.csv": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1",
+    "O3.csv": "7ed1fe7978d422a84dd2272f2d9e40dc99acf296671e1b6b322b22c28abd786f",
+    "O4.csv": "37749d34426788f9cb1a30db0634ef68ae77300dbbdb16c777ad4c1b960fae30",
+    "O5.csv": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1",
+    "O6.csv": "c3c69a9cc86c28f41f6f43b5e063e81cfa96c0c01863b75ba888a2719612f0d2",
+    "O7.csv": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1"
+  },
+  "czas_zamrozenia": "2026-12-10T00:00:00+01:00",
+  "zamrozil": "tools/gen_K11_3.py (TECH)",
+  "hash_freeze": "4a4dc1b11dc646a0884a573577f06d86ba409ff013fefae76605175700a8e76e"
+}

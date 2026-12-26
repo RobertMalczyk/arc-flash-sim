@@ -1,0 +1,97 @@
+{
+  "case_id": "T02-WALEC",
+  "family_id": "synthetic-T02",
+  "role": "TECH",
+  "revision": 1,
+  "uwaga": "karta TECH przygotowana przez agenta (K05.3, T02): walec o znanej objętości πr²L",
+  "domena": {
+    "ksztalt": "walec",
+    "srodek_podstawy_m": [
+      0.3,
+      0.3,
+      0.0
+    ],
+    "os": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "promien_m": 0.25,
+    "dlugosc_m": 0.5
+  },
+  "rama": {
+    "id": "T02",
+    "jednostki": "m",
+    "uklad": "prawoskretny"
+  },
+  "grupy": {
+    "objetosc": {
+      "nazwa": "gaz"
+    },
+    "sciany": [
+      {
+        "nazwa": "dno",
+        "plaszczyzna": {
+          "os": "z",
+          "wartosc_m": 0.0
+        },
+        "normalna": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "nazwa": "pokrywa",
+        "plaszczyzna": {
+          "os": "z",
+          "wartosc_m": 0.5
+        },
+        "normalna": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "nazwa": "sciana_boczna",
+        "reszta": true,
+        "normalna": "promieniowa"
+      }
+    ]
+  },
+  "siatki": [
+    {
+      "id": "T02_h050",
+      "typ": "tet",
+      "h_m": 0.05
+    },
+    {
+      "id": "T02_h035",
+      "typ": "tet",
+      "h_m": 0.035
+    },
+    {
+      "id": "T02_h025",
+      "typ": "tet",
+      "h_m": 0.025
+    }
+  ],
+  "przypadki_bledne": [
+    {
+      "id": "T02_h150",
+      "typ": "tet",
+      "h_m": 0.15,
+      "opis": "siatka zgrubna"
+    },
+    {
+      "id": "T02_bez_pokrywy",
+      "typ": "tet",
+      "h_m": 0.05,
+      "pomin_grupy": [
+        "pokrywa"
+      ],
+      "opis": "grupa pokrywa pominięta w Gmsh"
+    }
+  ]
+}

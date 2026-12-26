@@ -1,0 +1,61 @@
+{
+  "wzorzec": {
+    "P": {
+      "t_start_s": 0.0,
+      "t_pik_s": 0.05,
+      "t_koniec_s": 0.1,
+      "amplituda": 2000.0,
+      "jednostka": "W"
+    },
+    "dp": {
+      "t_start_s": 0.003,
+      "t_pik_s": 0.053,
+      "t_koniec_s": 0.103,
+      "amplituda": 400.0,
+      "jednostka": "Pa"
+    },
+    "okno_s": [
+      0.0,
+      0.12
+    ],
+    "A": {
+      "dt_s": 0.0001,
+      "n": 1501,
+      "t0_lok_s": 0.0,
+      "znacznik_lok_s": 0.02375,
+      "usun_t_s": [
+        0.044,
+        0.056
+      ]
+    },
+    "B": {
+      "dt_s": 0.0004,
+      "n": 401,
+      "t0_lok_s": 3600.0,
+      "znacznik_lok_s": 3600.03,
+      "nan_k": [
+        274,
+        275,
+        276
+      ]
+    }
+  },
+  "oczekiwane": {
+    "E_J": 100.0,
+    "impuls_Pa_s": 20.0,
+    "luka_A_s": [
+      0.04395000000000001,
+      0.05605000000000001
+    ],
+    "luka_B_s": [
+      0.07919999999979992,
+      0.08079999999979992
+    ],
+    "E_pokryte_J": 77.26410000000001,
+    "impuls_pokryty_Pa_s": 19.70559999999744,
+    "P_max_probek_A_luka_W": 1758.0000000000002,
+    "N2_E_interpolacja_J": 98.53590000000001,
+    "N3_E_punktowo_20ms_J": 96.0,
+    "N1_przesuniecie_pik_s": 0.0029999999999999957
+  }
+}

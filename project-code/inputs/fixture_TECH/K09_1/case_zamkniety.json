@@ -1,0 +1,28 @@
+{
+  "case_id": "REF-PAIR-TECH-zamkniety",
+  "family_id": "synthetic-pair-TECH",
+  "role": "TECH",
+  "model": "two rigid adiabatic lumped chambers; same ideal gas",
+  "volumes_m3": [
+    0.1,
+    0.1
+  ],
+  "p_abs_Pa": [
+    120000,
+    100000
+  ],
+  "initial_T_K": [
+    300,
+    300
+  ],
+  "gamma": 1.4,
+  "R_J_kgK": 287.0,
+  "port_area_m2": 0.001,
+  "Cd": 0.8,
+  "initial_action": "port closed",
+  "external_heat_J": 0,
+  "external_mass_kg": 0,
+  "reference": "closed port: zero flow, constant state",
+  "pochodzenie": "agent: kopia REF-PAIR/case.json, zmiana ['initial_action'] (tools/gen_K09_1.py)",
+  "cel": "zamknięty port: zerowy wydatek, test stałości T08"
+}

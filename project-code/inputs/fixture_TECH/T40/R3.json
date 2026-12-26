@@ -1,0 +1,10 @@
+{
+  "charakter": "TECH syntetyczny (K03.3, T40), nie pomiar",
+  "generator": "tools/gen_T40.py",
+  "kanal": "P_W",
+  "jednostka": "W",
+  "zegar": "E",
+  "port": "PORT-LUK-1",
+  "t_znacznik_lok_s": 1.01,
+  "fs_nom_Hz": 1000.0
+}

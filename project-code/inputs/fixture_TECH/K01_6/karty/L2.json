@@ -1,0 +1,49 @@
+{
+  "karta_id": "L2",
+  "pdf": "inputs/fixture_TECH/K01_6/K01_6_rysunki.pdf",
+  "sha256_pdf": "3f038eddababd264b18ebbf98130ad5454e4945450f8e5d26a4e1aca5347d212",
+  "strona": 2,
+  "rysunek": "rys. 2",
+  "obszar_pt": [
+    25.2,
+    50.4,
+    435.6,
+    331.2
+  ],
+  "osie": {
+    "x": {
+      "wielkosc": "czas",
+      "jednostka": "ms"
+    },
+    "lewa": {
+      "wielkosc": "cisnienie",
+      "jednostka": "kPa"
+    }
+  },
+  "krzywe": [
+    {
+      "kanal_id": "SYN6-p",
+      "os": "lewa",
+      "kolor": "#0000ff",
+      "szerokosc_pt": 0.075,
+      "wielkosc": "cisnienie",
+      "typ_cisnienia": "przyrost",
+      "uciecie": "przedzialy",
+      "uciecie_powod": "zapad przy ok. 100 ms wychodzi pod dolną krawędź ramki"
+    }
+  ],
+  "dpi_raster": 1200,
+  "opis": "Karta rysunku syntetycznego K01.6 (TECH, nie pomiar); obszar luźny wokół ramki, ramkę wyznacza narzędzie.",
+  "dpi_powod": "krzywa i ramka linią włoskową 0,075 pt; przy 600 dpi maska krzywej niepełna",
+  "wykluczenia_pt": [
+    {
+      "obszar": [
+        286.7,
+        262.4,
+        371.9,
+        285.5
+      ],
+      "powod": "legenda z próbkami linii (prawy dół)"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"model_ai": "claude-opus-5-5", "sesja": "S-TECH", "zadanie": "X", "tokeny": "brak danych", "czas": "2026-01-01T11:00:06+01:00", "rodzaj": "polecenie_wlasciciela", "wykonawca": "czlowiek_decyzja", "opis": "TECH"}
+{"model_ai": "claude-opus-5-5", "sesja": "S-TECH", "zadanie": "X", "tokeny": "brak danych", "czas": "2026-01-01T11:00:30+01:00", "rodzaj": "proba", "wykonawca": "agent", "opis": "TECH"}
+{"model_ai": "claude-opus-5-5", "sesja": "brak danych", "zadanie": "X", "tokeny": "brak danych", "czas": "2026-01-01T11:04:00+01:00", "rodzaj": "decyzja_wlasciciela", "wykonawca": "czlowiek_decyzja", "opis": "TECH"}
+{"model_ai": "claude-opus-5-5", "sesja": "S-TECH", "zadanie": "X", "tokeny": "brak danych", "czas": "2026-01-01T11:10:00+01:00", "rodzaj": "proba", "wykonawca": "agent", "opis": "TECH"}

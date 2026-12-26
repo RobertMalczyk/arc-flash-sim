@@ -1,0 +1,44 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_Q2_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T22",
+    "przypadek": "SYN-T22-L1",
+    "sensor_id": "Q2",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzrost_od_zaplonu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.45,
+      0.25,
+      0.2
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_Q2_EXP.csv",
+  "sha256": "b63a1c57e708b52d746028a1a915087c9dd0171618b16ea3231006dd5a931d13",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_2.py)",
+  "uwaga": "pik PASS, impuls FAIL (ogon 4 kPa do końca okna), NRMSE PASS; szpilka 20 kPa przed zapłonem"
+}

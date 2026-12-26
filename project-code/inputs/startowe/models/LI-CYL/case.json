@@ -1,0 +1,13 @@
+{
+  "case_id": "LI-CYL",
+  "family_id": "Li2017",
+  "role": "CAL E1 / DEV E2",
+  "source": "https://doi.org/10.3390/en10030294",
+  "section": "4.1, Figure 8; Fig. 9b,c and 11a,b for chosen shots",
+  "diameter_m": 0.7,
+  "length_m": 0.8,
+  "electrode_diameter_m": 0.02,
+  "selected_gap_m": 0.1,
+  "published_approx_volume_m3": 0.311,
+  "model_scope": "cylinder envelope only; axis chosen x. Solid electrodes, roof detail and sensor coordinate pending qualification. No measured channels are bundled. Do not equate ideal cylinder volume with free gas volume."
+}

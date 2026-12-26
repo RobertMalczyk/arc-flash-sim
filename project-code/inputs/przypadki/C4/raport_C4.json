@@ -1,0 +1,1766 @@
+{
+ "schemat": "raport-C4-v1",
+ "autor": "Claude Opus 5.6 (claude-opus-5-6), 2026-12-22, sesja 0174094c; tools/gen_raport_C4.py z raport_C3.json",
+ "macierz": "macierz/Macierz-odbioru.v088-K17.xlsx",
+ "macierz_sha256": "5f7154b8c757197685eac59f08bbc366e1a564f6b534312ba3c87ba2723e34a2",
+ "index": "runs/INDEX.jsonl",
+ "scena": "runs/K14.3c-20261218T190444-f715b530",
+ "scena_poprzednia": "runs/K14.3c-20261218T073925-63272b71",
+ "regresja": {
+  "katalog": "runs/K17-REGRESJA-2",
+  "wylaczone": [
+   "test_k14_4.py",
+   "test_k17_1.py",
+   "test_k17_2.py"
+  ],
+  "dozwolone_pominiecia": [],
+  "min_testow": 1852
+ },
+ "zrodla": {
+  "K072": "runs/K07.2-20261213T211533-0b1d495d/results.json",
+  "K081": "runs/K08.1-20261213T225537-035d5a14/results.json",
+  "K084": "runs/K08.4-20261214T183129-aa3cd982/results.json",
+  "K067": "runs/K06.7-20261211T153318-067f3fc0/results.json",
+  "K134": "runs/K13.4-20261210T075146-22b5ab3a/results.json",
+  "K153b": "runs/K15.3b-20261215T141402-1e058d57/results.json",
+  "K153c": "runs/K15.3c-20261216T074758-02280148/results.json",
+  "K154b": "runs/K15.4b-20261216T142607-d2219541/results.json",
+  "K154b_r": "raporty/K15_4b_raport.md",
+  "K143a": "runs/K14.3a-20261217T134353-8084ebee/results.json",
+  "ZASTRZ": "runs/K14.3c-20261218T190444-f715b530/zastrzezenia.json",
+  "PLANSZE": "runs/K14.3c-20261218T190444-f715b530/plansze/liczby_plansz.json",
+  "CFD": "inputs/przypadki/V3-DEMO/cfd_B3.json",
+  "PORT": "raporty/K15_3b_problem_portu/eH_kierunek.json",
+  "DPORT": "decyzje/D-V3-PORT.md",
+  "NIST": "inputs/S08/NIST.TN.2188.pdf",
+  "PRACA": "runs/K17.1-20261222T053524-48c7f1cd/praca_ai.json",
+  "K171": "runs/K17.1-20261222T053524-48c7f1cd/results.json"
+ },
+ "wielkosci": [
+  {
+   "id": "kp_cal",
+   "grupa": "kalibracja",
+   "nazwa": "kₚ — udział energii łuku przekazany gazowi",
+   "typ": "CAL",
+   "jednostka": "1",
+   "miejsca": 4,
+   "zakres": "Li E1, krzywa obliczona przez autorów, sonda S5; parametr naszego modelu",
+   "zrodlo": "K072",
+   "pole": "wynik.kp_CAL",
+   "wiersz": [
+    "K07",
+    "T21",
+    "Li E1 CAL NUM (K07.2)"
+   ]
+  },
+  {
+   "id": "cal_pik",
+   "grupa": "kalibracja",
+   "nazwa": "Li E1: pik po strojeniu wobec krzywej autorów",
+   "typ": "CAL",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "te same dane co strojenie, nie walidacja",
+   "zrodlo": "K072",
+   "pole": "wynik.e.pik_Pa",
+   "wiersz": [
+    "K07",
+    "T21",
+    "Li E1 CAL NUM (K07.2)"
+   ]
+  },
+  {
+   "id": "cal_imp",
+   "grupa": "kalibracja",
+   "nazwa": "Li E1: impuls po strojeniu wobec krzywej autorów",
+   "typ": "CAL",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "te same dane co strojenie, nie walidacja",
+   "zrodlo": "K072",
+   "pole": "wynik.e.impuls_Pa_s",
+   "wiersz": [
+    "K07",
+    "T21",
+    "Li E1 CAL NUM (K07.2)"
+   ]
+  },
+  {
+   "id": "cal_krz",
+   "grupa": "kalibracja",
+   "nazwa": "Li E1: NRMSE po strojeniu wobec krzywej autorów",
+   "typ": "CAL",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "te same dane co strojenie, nie walidacja",
+   "zrodlo": "K072",
+   "pole": "wynik.e.krzywa",
+   "wiersz": [
+    "K07",
+    "T21",
+    "Li E1 CAL NUM (K07.2)"
+   ]
+  },
+  {
+   "id": "e3_pik",
+   "grupa": "exp",
+   "nazwa": "Tanaka E3: błąd piku Δp",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "inna komora i laboratorium, zamknięta; jedna próba, jawnie, bez powiernika; obliczenie zapisane przed odczytem ciśnienia; zbieżność siatki tej próby niesprawdzona",
+   "zrodlo": "K084",
+   "pole": "wynik.decyzje.pik_Pa.e",
+   "U95": "wynik.decyzje.pik_Pa.U95_por",
+   "limit": "wynik.decyzje.pik_Pa.limit",
+   "werdykt": "wynik.decyzje.pik_Pa.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Tanaka E3 sprawdzian (P11)"
+   ]
+  },
+  {
+   "id": "e3_imp",
+   "grupa": "exp",
+   "nazwa": "Tanaka E3: błąd impulsu",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "inna komora i laboratorium, zamknięta; jedna próba, jawnie, bez powiernika; obliczenie zapisane przed odczytem ciśnienia; zbieżność siatki tej próby niesprawdzona",
+   "zrodlo": "K084",
+   "pole": "wynik.decyzje.impuls_Pa_s.e",
+   "U95": "wynik.decyzje.impuls_Pa_s.U95_por",
+   "limit": "wynik.decyzje.impuls_Pa_s.limit",
+   "werdykt": "wynik.decyzje.impuls_Pa_s.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Tanaka E3 sprawdzian (P11)"
+   ]
+  },
+  {
+   "id": "e3_krz",
+   "grupa": "exp",
+   "nazwa": "Tanaka E3: NRMSE przebiegu",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "inna komora i laboratorium, zamknięta; jedna próba, jawnie, bez powiernika; obliczenie zapisane przed odczytem ciśnienia; zbieżność siatki tej próby niesprawdzona",
+   "zrodlo": "K084",
+   "pole": "wynik.decyzje.krzywa.e",
+   "U95": "wynik.decyzje.krzywa.U95_por",
+   "limit": "wynik.decyzje.krzywa.limit",
+   "werdykt": "wynik.decyzje.krzywa.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Tanaka E3 sprawdzian (P11)"
+   ]
+  },
+  {
+   "id": "li1_pik",
+   "grupa": "exp",
+   "nazwa": "Li E1: błąd piku wobec pomiaru",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "ta sama próba co strojenie, ale krzywa zmierzona",
+   "zrodlo": "K081",
+   "pole": "wynik.strzaly.E1.decyzje.pik_Pa.e",
+   "U95": "wynik.strzaly.E1.decyzje.pik_Pa.U95_por",
+   "limit": "wynik.strzaly.E1.decyzje.pik_Pa.limit",
+   "werdykt": "wynik.strzaly.E1.decyzje.pik_Pa.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Li E1 EXP (K08.1)"
+   ]
+  },
+  {
+   "id": "li1_imp",
+   "grupa": "exp",
+   "nazwa": "Li E1: błąd impulsu wobec pomiaru",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "ta sama próba co strojenie, ale krzywa zmierzona",
+   "zrodlo": "K081",
+   "pole": "wynik.strzaly.E1.decyzje.impuls_Pa_s.e",
+   "U95": "wynik.strzaly.E1.decyzje.impuls_Pa_s.U95_por",
+   "limit": "wynik.strzaly.E1.decyzje.impuls_Pa_s.limit",
+   "werdykt": "wynik.strzaly.E1.decyzje.impuls_Pa_s.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Li E1 EXP (K08.1)"
+   ]
+  },
+  {
+   "id": "li1_krz",
+   "grupa": "exp",
+   "nazwa": "Li E1: NRMSE wobec pomiaru",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "ta sama próba co strojenie, ale krzywa zmierzona",
+   "zrodlo": "K081",
+   "pole": "wynik.strzaly.E1.decyzje.krzywa.e",
+   "U95": "wynik.strzaly.E1.decyzje.krzywa.U95_por",
+   "limit": "wynik.strzaly.E1.decyzje.krzywa.limit",
+   "werdykt": "wynik.strzaly.E1.decyzje.krzywa.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Li E1 EXP (K08.1)"
+   ]
+  },
+  {
+   "id": "li2_pik",
+   "grupa": "exp",
+   "nazwa": "Li E2: błąd piku wobec pomiaru",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "ta sama komora, niższe napięcie; diagnoza, nie niezależny test",
+   "zrodlo": "K081",
+   "pole": "wynik.strzaly.E2.decyzje.pik_Pa.e",
+   "U95": "wynik.strzaly.E2.decyzje.pik_Pa.U95_por",
+   "limit": "wynik.strzaly.E2.decyzje.pik_Pa.limit",
+   "werdykt": "wynik.strzaly.E2.decyzje.pik_Pa.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Li E2 DEV (K08.1)"
+   ]
+  },
+  {
+   "id": "li2_imp",
+   "grupa": "exp",
+   "nazwa": "Li E2: błąd impulsu wobec pomiaru",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "ta sama komora, niższe napięcie; diagnoza, nie niezależny test",
+   "zrodlo": "K081",
+   "pole": "wynik.strzaly.E2.decyzje.impuls_Pa_s.e",
+   "U95": "wynik.strzaly.E2.decyzje.impuls_Pa_s.U95_por",
+   "limit": "wynik.strzaly.E2.decyzje.impuls_Pa_s.limit",
+   "werdykt": "wynik.strzaly.E2.decyzje.impuls_Pa_s.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Li E2 DEV (K08.1)"
+   ]
+  },
+  {
+   "id": "li2_krz",
+   "grupa": "exp",
+   "nazwa": "Li E2: NRMSE wobec pomiaru",
+   "typ": "EXP",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "ta sama komora, niższe napięcie; diagnoza, nie niezależny test",
+   "zrodlo": "K081",
+   "pole": "wynik.strzaly.E2.decyzje.krzywa.e",
+   "U95": "wynik.strzaly.E2.decyzje.krzywa.U95_por",
+   "limit": "wynik.strzaly.E2.decyzje.krzywa.limit",
+   "werdykt": "wynik.strzaly.E2.decyzje.krzywa.werdykt",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Li E2 DEV (K08.1)"
+   ]
+  },
+  {
+   "id": "li_cfd_wz",
+   "grupa": "weryfikacja",
+   "nazwa": "Li E1: średnie ciśnienie CFD wobec wzoru, największy błąd",
+   "typ": "TECH",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 2,
+   "zakres": "zgodność rachunku z wzorem, nie z pomiarem",
+   "zrodlo": "K067",
+   "pole": "kontrole.K5.max_e_wz",
+   "wiersz": [
+    "K06",
+    "T07",
+    "Li E1 CFD z mocy K03.4 (K06.7)"
+   ]
+  },
+  {
+   "id": "plyta",
+   "grupa": "weryfikacja",
+   "nazwa": "Panel wzorcowy: ugięcie środka wobec wzoru płyty",
+   "typ": "TECH",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 3,
+   "zakres": "płyta wzorcowa, nie panel V3; zastępuje brakujące porównanie NUM panelu tylko jako kontrola rachunku",
+   "zrodlo": "K134",
+   "pole": "P.raport_kodu.e_K1",
+   "wiersz": [
+    "K13",
+    "T14",
+    "TECH panel"
+   ]
+  },
+  {
+   "id": "P_MW",
+   "grupa": "v3_wejscie",
+   "nazwa": "V3: moc łuku",
+   "typ": "WYBOR",
+   "jednostka": "MW",
+   "mnoznik": 1e-06,
+   "miejsca": 0,
+   "zakres": "scenariusz zadany, stała moc",
+   "zrodlo": "CFD",
+   "pole": "scenariusz_mocy.P_W"
+  },
+  {
+   "id": "t_luk",
+   "grupa": "v3_wejscie",
+   "nazwa": "V3: czas łuku",
+   "typ": "WYBOR",
+   "jednostka": "ms",
+   "mnoznik": 1000,
+   "miejsca": 0,
+   "zakres": "scenariusz zadany, wybrany ze względu na koszt obliczeń",
+   "zrodlo": "CFD",
+   "pole": "scenariusz_mocy.t_do_s"
+  },
+  {
+   "id": "E_MJ",
+   "grupa": "v3_wejscie",
+   "nazwa": "V3: energia łuku",
+   "typ": "WYBOR",
+   "jednostka": "MJ",
+   "miejsca": 1,
+   "zakres": "moc × czas scenariusza (z plansz filmu)",
+   "zrodlo": "PLANSZE",
+   "pole": "liczby.E_MJ.wartosc"
+  },
+  {
+   "id": "EV",
+   "grupa": "v3_wejscie",
+   "nazwa": "V3: energia na objętość przedziału łuku",
+   "typ": "WYBOR",
+   "jednostka": "kJ/m³",
+   "miejsca": 1,
+   "zakres": "z plansz filmu",
+   "zrodlo": "PLANSZE",
+   "pole": "liczby.EV.wartosc"
+  },
+  {
+   "id": "EV_min",
+   "grupa": "v3_wejscie",
+   "nazwa": "Energia na objętość w próbie Li E1",
+   "typ": "TECH",
+   "jednostka": "kJ/m³",
+   "miejsca": 0,
+   "zakres": "komora zamknięta; pik i kształt wobec pomiaru nierozstrzygnięte",
+   "zrodlo": "CFD",
+   "pole": "zakres_sprawdzony_Bprim.E_na_V_przedzialu_kJ_m3.0"
+  },
+  {
+   "id": "EV_max",
+   "grupa": "v3_wejscie",
+   "nazwa": "Energia na objętość w próbie Tanaka E3",
+   "typ": "TECH",
+   "jednostka": "kJ/m³",
+   "miejsca": 0,
+   "zakres": "komora zamknięta; zgodność z pomiarem wykazana",
+   "zrodlo": "CFD",
+   "pole": "zakres_sprawdzony_Bprim.E_na_V_przedzialu_kJ_m3.1"
+  },
+  {
+   "id": "dp_luk",
+   "grupa": "v3",
+   "nazwa": "V3: szczyt średniego nadciśnienia w przedziale łuku",
+   "typ": "TECH",
+   "jednostka": "kPa",
+   "mnoznik": 0.001,
+   "miejsca": 1,
+   "zakres": "geometria demo, bieg podstawowy, okno pełne",
+   "zrodlo": "K153b",
+   "pole": "kontrole.K6.piki.pik_p_przedzial_luku_Pa.P1",
+   "minus": {
+    "zrodlo": "CFD",
+    "pole": "fluid.initial_p_abs_Pa"
+   },
+   "wiersz": [
+    "K15",
+    "T08",
+    "V3 CFD z otwartą klapą i otoczeniem (K15.3b, B3)"
+   ]
+  },
+  {
+   "id": "dp_wyl",
+   "grupa": "v3",
+   "nazwa": "V3: szczyt średniego nadciśnienia w przedziale wyłącznika",
+   "typ": "TECH",
+   "jednostka": "kPa",
+   "mnoznik": 0.001,
+   "miejsca": 1,
+   "zakres": "geometria demo, bieg podstawowy, okno pełne",
+   "zrodlo": "K153b",
+   "pole": "kontrole.K6.piki.pik_p_przedzial_wylacznika_Pa.P1",
+   "minus": {
+    "zrodlo": "CFD",
+    "pole": "fluid.initial_p_abs_Pa"
+   },
+   "wiersz": [
+    "K15",
+    "T08",
+    "V3 CFD z otwartą klapą i otoczeniem (K15.3b, B3)"
+   ]
+  },
+  {
+   "id": "t_zwol",
+   "grupa": "v3",
+   "nazwa": "V3: chwila zwolnienia klapy",
+   "typ": "TECH",
+   "jednostka": "ms",
+   "mnoznik": 1000,
+   "miejsca": 1,
+   "zakres": "wynika z progu i mocy wybranych przez agenta",
+   "zrodlo": "K153b",
+   "pole": "ocena.P1.zwolnienie.pierwsza_chwila_progu_s",
+   "wiersz": [
+    "K15",
+    "T12",
+    "V3 CFD klapa M11/M12, port na parze płatów (K15.3b, B3)"
+   ]
+  },
+  {
+   "id": "theta",
+   "grupa": "v3",
+   "nazwa": "V3: największy kąt klapy",
+   "typ": "TECH",
+   "jednostka": "rad",
+   "miejsca": 2,
+   "zakres": "ogranicznik ruchu jest wyborem agenta",
+   "zrodlo": "K153b",
+   "pole": "ocena.P1.zwolnienie.max_theta_rad",
+   "wiersz": [
+    "K15",
+    "T12",
+    "V3 CFD klapa M11/M12, port na parze płatów (K15.3b, B3)"
+   ]
+  },
+  {
+   "id": "u_max",
+   "grupa": "v3",
+   "nazwa": "V3: największe ugięcie panelu",
+   "typ": "TECH",
+   "jednostka": "mm",
+   "mnoznik": 1000,
+   "miejsca": 2,
+   "zakres": "tylko szczyt, sztywna rama (dolne oszacowanie), geometria demo",
+   "zrodlo": "K154b",
+   "pole": "kontrole.poziomy.h2.u_max_m",
+   "wiersz": [
+    "K15",
+    "T09",
+    "V3 u_max panelu: siatka FEA i krok czasu (K15.4b, B4)"
+   ]
+  },
+  {
+   "id": "t_u",
+   "grupa": "v3",
+   "nazwa": "V3: chwila największego ugięcia",
+   "typ": "TECH",
+   "jednostka": "ms",
+   "mnoznik": 1000,
+   "miejsca": 0,
+   "zakres": "tylko szczyt, sztywna rama, geometria demo",
+   "zrodlo": "K154b",
+   "pole": "kontrole.poziomy.h2.t_u_max_s",
+   "wiersz": [
+    "K15",
+    "T09",
+    "V3 u_max panelu: siatka FEA i krok czasu (K15.4b, B4)"
+   ]
+  },
+  {
+   "id": "dV",
+   "grupa": "v3",
+   "nazwa": "V3: zmiana objętości przedziału łuku od ugięcia panelu",
+   "typ": "TECH",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 3,
+   "zakres": "tylko panel; uzasadnia brak zwrotnego wpływu na gaz",
+   "zrodlo": "K154b",
+   "pole": "kontrole.H2.e",
+   "wiersz": [
+    "K15",
+    "H2",
+    "V3 ΔV/V przedziału łuku z ugięcia panelu (K15.4b, B4)"
+   ]
+  },
+  {
+   "id": "eps_S3",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: zmiana piku sondy panelu między dwiema najgęstszymi siatkami",
+   "typ": "TECH",
+   "jednostka": "%",
+   "miejsca": 3,
+   "zakres": "rozrzut poziomów, nie granica błędu",
+   "wiersz": [
+    "K15",
+    "T09",
+    "V3 zbieżność sond: siatka i krok czasu, okno 0–50 ms (K15.3c, B3)"
+   ],
+   "z_wiersza": "ε₂₃ ([0-9,]+)% wobec 5%"
+  },
+  {
+   "id": "eps_S1",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: zmiana piku sondy wyłącznika między dwoma najkrótszymi krokami czasu",
+   "typ": "TECH",
+   "jednostka": "%",
+   "miejsca": 3,
+   "zakres": "rozrzut poziomów, nie granica błędu",
+   "wiersz": [
+    "K15",
+    "T09",
+    "V3 zbieżność sond: siatka i krok czasu, okno 0–50 ms (K15.3c, B3)"
+   ],
+   "z_wiersza": "ε₂₃ ([0-9,]+)% wobec 3%"
+  },
+  {
+   "id": "dT_viol",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: ochłodzenie niepodgrzanego gazu w przedziale łuku",
+   "typ": "TECH",
+   "jednostka": "K",
+   "miejsca": 2,
+   "zakres": "miara z serii najniższych wartości przedziału; pojedyncze komórki chłodniejsze; skutek uproszczonej pracy klapy",
+   "zrodlo": "K153b",
+   "pole": "ocena.P1.dT_viol.przedzial_luku.dT_viol_min_K",
+   "wiersz": [
+    "K15",
+    "T08",
+    "V3 CFD z otwartą klapą i otoczeniem (K15.3b, B3)"
+   ]
+  },
+  {
+   "id": "wplyw_klapy",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: wpływ uproszczenia pracy klapy na ciśnienie, największy",
+   "typ": "TECH",
+   "jednostka": "%",
+   "miejsca": 2,
+   "zakres": "przedział łuku, wobec największego nadciśnienia; bieg bez pracy klapy",
+   "zrodlo": "DPORT",
+   "regex": "przedział łuku 1 005 Pa w 86,4 ms = \\*\\*([0-9,]+)%\\*\\*"
+  },
+  {
+   "id": "okno_kl_od",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: okno porównania z biegiem bez pracy klapy, początek",
+   "typ": "TECH",
+   "jednostka": "ms",
+   "miejsca": 0,
+   "zakres": "okno czasu od zapłonu",
+   "zrodlo": "DPORT",
+   "regex": "w oknie ([0-9]+)–100 ms, względem szczytu"
+  },
+  {
+   "id": "okno_kl_do",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: okno porównania z biegiem bez pracy klapy, koniec",
+   "typ": "TECH",
+   "jednostka": "ms",
+   "miejsca": 0,
+   "zakres": "okno czasu od zapłonu",
+   "zrodlo": "DPORT",
+   "regex": "w oknie 30–([0-9]+) ms, względem szczytu"
+  },
+  {
+   "id": "prog_C",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: dopuszczalne ochłodzenie gazu (kryterium projektu)",
+   "typ": "TECH",
+   "jednostka": "K",
+   "miejsca": 0,
+   "zakres": "próg ustalony przed biegiem; wartość bez znaku",
+   "wiersz": [
+    "K15",
+    "T12",
+    "V3 CFD klapa M11/M12, port na parze płatów (K15.3b, B3)"
+   ],
+   "z_wiersza": "\\(próg −([0-9]+) K\\)"
+  },
+  {
+   "id": "okno_T09",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: okno badania zbieżności siatki i kroku czasu",
+   "typ": "TECH",
+   "jednostka": "ms",
+   "mnoznik": 1000,
+   "miejsca": 0,
+   "zakres": "od zapłonu",
+   "zrodlo": "K153c",
+   "pole": "okno_s"
+  },
+  {
+   "id": "u_podatna",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: o ile większe ugięcie środka panelu przy brzegu przesuwnym",
+   "typ": "TECH",
+   "jednostka": "%",
+   "miejsca": 1,
+   "zakres": "obliczenie statyczne na siatce roboczej, obciążenie ze szczytu",
+   "zrodlo": "K154b_r",
+   "regex": "ugięcie środka w szczycie obciążenia jest o ([0-9,]+)% większe"
+  },
+  {
+   "id": "li_rys",
+   "grupa": "ograniczenia",
+   "nazwa": "Li E1: rozbieżność piku między dwoma rysunkami tej samej publikacji",
+   "typ": "ZRODLO",
+   "jednostka": "%",
+   "miejsca": 1,
+   "zakres": "rysunki 14 i 11b; największy składnik niepewności piku",
+   "wiersz": [
+    "K08",
+    "T22",
+    "Li E1 EXP (K08.1)"
+   ],
+   "z_wiersza": "rozbieżność rysunków 14/11b \\(([0-9,]+)%"
+  },
+  {
+   "id": "iloraz_v3",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: stosunek szczytów wyłącznik/łuk",
+   "typ": "TECH",
+   "jednostka": "1",
+   "miejsca": 2,
+   "zakres": "zależy od otworu przegrody wybranego przez agenta (szacunek, bez osobnego biegu)",
+   "iloraz": [
+    "dp_wyl",
+    "dp_luk"
+   ]
+  },
+  {
+   "id": "n19_luk",
+   "grupa": "ograniczenia",
+   "nazwa": "NIST, próba ze s. 79: szczyt w przedziale łuku",
+   "typ": "ZRODLO",
+   "jednostka": "kPa",
+   "miejsca": 1,
+   "zakres": "obudowa o tych samych wymiarach zewnętrznych, odciążenie drzwiami, nie klapą; pomiar z publikacji",
+   "zrodlo": "NIST",
+   "strona": 79,
+   "regex": "primary cable connection compartment is approximately ([0-9.]+) kPa"
+  },
+  {
+   "id": "n19_wyl",
+   "grupa": "ograniczenia",
+   "nazwa": "NIST, próba ze s. 79: szczyt w przedziale wyłącznika",
+   "typ": "ZRODLO",
+   "jednostka": "kPa",
+   "miejsca": 1,
+   "zakres": "obudowa o tych samych wymiarach zewnętrznych, odciążenie drzwiami, nie klapą; pomiar z publikacji",
+   "zrodlo": "NIST",
+   "strona": 79,
+   "regex": "in the breaker compartment is approximately ([0-9.]+) kPa"
+  },
+  {
+   "id": "n22_luk",
+   "grupa": "ograniczenia",
+   "nazwa": "NIST, próba ze s. 117: szczyt w przedziale łuku",
+   "typ": "ZRODLO",
+   "jednostka": "kPa",
+   "miejsca": 1,
+   "zakres": "obudowa o tych samych wymiarach zewnętrznych, odciążenie drzwiami, nie klapą; pomiar z publikacji",
+   "zrodlo": "NIST",
+   "strona": 117,
+   "regex": "primary cable connection compartment is approximately ([0-9.]+) kPa"
+  },
+  {
+   "id": "n22_wyl",
+   "grupa": "ograniczenia",
+   "nazwa": "NIST, próba ze s. 117: szczyt w przedziale wyłącznika",
+   "typ": "ZRODLO",
+   "jednostka": "kPa",
+   "miejsca": 1,
+   "zakres": "obudowa o tych samych wymiarach zewnętrznych, odciążenie drzwiami, nie klapą; pomiar z publikacji",
+   "zrodlo": "NIST",
+   "strona": 117,
+   "regex": "in the breaker compartment is approximately ([0-9.]+) kPa"
+  },
+  {
+   "id": "iloraz_min",
+   "grupa": "ograniczenia",
+   "nazwa": "NIST: stosunek szczytów wyłącznik/łuk, najmniejszy",
+   "typ": "ZRODLO",
+   "jednostka": "1",
+   "miejsca": 2,
+   "zakres": "iloraz dwóch liczb ze s. 79 publikacji",
+   "iloraz": [
+    "n19_wyl",
+    "n19_luk"
+   ]
+  },
+  {
+   "id": "iloraz_max",
+   "grupa": "ograniczenia",
+   "nazwa": "NIST: stosunek szczytów wyłącznik/łuk, największy",
+   "typ": "ZRODLO",
+   "jednostka": "1",
+   "miejsca": 2,
+   "zakres": "iloraz dwóch liczb ze s. 117 publikacji",
+   "iloraz": [
+    "n22_wyl",
+    "n22_luk"
+   ]
+  },
+  {
+   "id": "r_min",
+   "grupa": "ograniczenia",
+   "nazwa": "Energia prób NIST wobec V3: najmniejsza krotność",
+   "typ": "ZRODLO",
+   "jednostka": "×",
+   "miejsca": 0,
+   "w_dol": true,
+   "zakres": "energie z tabel publikacji; w samej publikacji jest też zdanie, że energii nie zmierzono",
+   "zrodlo": "PLANSZE",
+   "pole": "liczby.r_min.wartosc"
+  },
+  {
+   "id": "r_max",
+   "grupa": "ograniczenia",
+   "nazwa": "Energia prób NIST wobec V3: największa krotność",
+   "typ": "ZRODLO",
+   "jednostka": "×",
+   "miejsca": 0,
+   "w_dol": true,
+   "zakres": "energie z tabel publikacji; w samej publikacji jest też zdanie, że energii nie zmierzono",
+   "zrodlo": "PLANSZE",
+   "pole": "liczby.r_max.wartosc"
+  },
+  {
+   "id": "port_dp",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: zawyżenie ciśnienia otoczenia przez regułę portu",
+   "typ": "TECH",
+   "jednostka": "Pa",
+   "miejsca": 1,
+   "zakres": "szacunek z księgi portu, koniec biegu",
+   "zrodlo": "PORT",
+   "pole": "szacunek_dp_otoczenia_Pa"
+  },
+  {
+   "id": "port_wzrost",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: cały wzrost ciśnienia otoczenia",
+   "typ": "TECH",
+   "jednostka": "Pa",
+   "miejsca": 1,
+   "zakres": "koniec biegu",
+   "zrodlo": "PORT",
+   "pole": "wzrost_p_otoczenia_koniec_Pa"
+  },
+  {
+   "id": "port_udzial",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: udział reguły portu we wzroście ciśnienia otoczenia",
+   "typ": "TECH",
+   "jednostka": "%",
+   "mnoznik": 100,
+   "miejsca": 1,
+   "zakres": "koniec biegu",
+   "iloraz": [
+    "port_dp",
+    "port_wzrost"
+   ]
+  },
+  {
+   "id": "port_E",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: nadwyżka energii otoczenia z reguły portu",
+   "typ": "TECH",
+   "jednostka": "kJ",
+   "mnoznik": 0.001,
+   "miejsca": 1,
+   "zakres": "suma po całym biegu",
+   "zrodlo": "PORT",
+   "pole": "nadwyzka_energii_otoczenia_J"
+  },
+  {
+   "id": "T_vol",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: największa średnia objętościowa temperatury w przedziale łuku",
+   "typ": "TECH",
+   "jednostka": "K",
+   "miejsca": 0,
+   "zakres": "to liczba z wykresu filmu; gorący, rzadki gaz ją zawyża",
+   "zrodlo": "ZASTRZ",
+   "pole": "A3.T_vol"
+  },
+  {
+   "id": "T_mass",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: największa średnia masowa temperatury w przedziale łuku",
+   "typ": "TECH",
+   "jednostka": "K",
+   "miejsca": 0,
+   "zakres": "właściwa miara średniego ogrzania gazu",
+   "zrodlo": "ZASTRZ",
+   "pole": "A3.T_mass"
+  },
+  {
+   "id": "T_max",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: największa temperatura w komórce",
+   "typ": "TECH",
+   "jednostka": "K",
+   "miejsca": 0,
+   "zakres": "skutek modelu źródła, nie temperatura łuku",
+   "zrodlo": "ZASTRZ",
+   "pole": "A4.T_max"
+  },
+  {
+   "id": "U_max",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: największa prędkość w polu",
+   "typ": "TECH",
+   "jednostka": "m/s",
+   "miejsca": 0,
+   "zakres": "artefakt w warstwie pod klapą",
+   "zrodlo": "ZASTRZ",
+   "pole": "A1.U_max"
+  },
+  {
+   "id": "U_jet",
+   "grupa": "ograniczenia",
+   "nazwa": "V3: prędkość strumienia nad klapą",
+   "typ": "TECH",
+   "jednostka": "m/s",
+   "miejsca": 0,
+   "zakres": "właściwa miara wypływu",
+   "zrodlo": "ZASTRZ",
+   "pole": "A1.U_jet"
+  },
+  {
+   "id": "h_solver",
+   "grupa": "koszt",
+   "nazwa": "Czas solverów V3",
+   "typ": "KOSZT",
+   "jednostka": "h",
+   "miejsca": 2,
+   "zakres": "wszystkie biegi V3 do biegu sceny",
+   "zrodlo": "K143a",
+   "pole": "d04.po_h"
+  },
+  {
+   "id": "h_solver_gorny",
+   "grupa": "koszt",
+   "nazwa": "Czas solverów V3, górne oszacowanie",
+   "typ": "KOSZT",
+   "jednostka": "h",
+   "miejsca": 2,
+   "zakres": "z górnym oszacowaniem jednego testu",
+   "zrodlo": "K143a",
+   "pole": "d04.po_gorne_h"
+  },
+  {
+   "id": "h_limit",
+   "grupa": "koszt",
+   "nazwa": "Uzgodniony budżet solverów V3",
+   "typ": "KOSZT",
+   "jednostka": "h",
+   "miejsca": 0,
+   "zakres": "decyzja D04",
+   "zrodlo": "K143a",
+   "pole": "d04.limit_h"
+  },
+  {
+   "id": "ai_usd",
+   "grupa": "koszt",
+   "nazwa": "Koszt pracy AI, cały projekt, część o znanej cenie",
+   "typ": "KOSZT",
+   "jednostka": "USD",
+   "miejsca": 0,
+   "zakres": "publiczny cennik API jako jawne założenie, nie rozliczenie dostawcy",
+   "zrodlo": "PRACA",
+   "pole": "koszt.razem_czesc_znana",
+   "w_dol": true
+  },
+  {
+   "id": "ai_h",
+   "grupa": "koszt",
+   "nazwa": "Czas pracy AI, cały projekt",
+   "typ": "KOSZT",
+   "jednostka": "h",
+   "miejsca": 0,
+   "zakres": "czas sesji bez przerw dłuższych niż 10 min",
+   "zrodlo": "PRACA",
+   "pole": "czas.agent_h"
+  },
+  {
+   "id": "ai_raz",
+   "grupa": "koszt",
+   "nazwa": "Przyrosty odebrane za pierwszym razem",
+   "typ": "KOSZT",
+   "jednostka": "1",
+   "miejsca": 0,
+   "zakres": "stan po odbiorze raportu wyników C3",
+   "zrodlo": "PRACA",
+   "pole": "wskazniki.pierwszy_raz.licznik"
+  },
+  {
+   "id": "ai_przyrosty",
+   "grupa": "koszt",
+   "nazwa": "Wszystkie odebrane przyrosty",
+   "typ": "KOSZT",
+   "jednostka": "1",
+   "miejsca": 0,
+   "zakres": "stan po odbiorze raportu wyników C3",
+   "zrodlo": "PRACA",
+   "pole": "wskazniki.pierwszy_raz.mianownik"
+  },
+  {
+   "id": "ai_bledy",
+   "grupa": "koszt",
+   "nazwa": "Wpisy rejestru oznaczone jako błąd AI",
+   "typ": "KOSZT",
+   "jednostka": "1",
+   "miejsca": 0,
+   "zakres": "rejestr pracy AI prowadzony przez agenta; nie musi być pełny",
+   "zrodlo": "PRACA",
+   "pole": "bledy.razem"
+  },
+  {
+   "id": "ai_inne",
+   "grupa": "koszt",
+   "nazwa": "Inne wpisy rejestru, które wprost mówią o błędzie AI",
+   "typ": "KOSZT",
+   "jednostka": "1",
+   "miejsca": 0,
+   "zakres": "dolne oszacowanie z recenzji; bez podziału na wykrywających",
+   "zrodlo": "PRACA",
+   "pole": "bledy.inne_wpisy"
+  },
+  {
+   "id": "ai_bl_test",
+   "grupa": "koszt",
+   "nazwa": "Błędy AI wykryte przez testy i narzędzia",
+   "typ": "KOSZT",
+   "jednostka": "1",
+   "miejsca": 0,
+   "zakres": "rejestr pracy AI prowadzony przez agenta; nie musi być pełny",
+   "zrodlo": "PRACA",
+   "pole": "bledy.wykryl.test"
+  },
+  {
+   "id": "ai_bl_agent",
+   "grupa": "koszt",
+   "nazwa": "Błędy AI wykryte przez samego agenta",
+   "typ": "KOSZT",
+   "jednostka": "1",
+   "miejsca": 0,
+   "zakres": "rejestr pracy AI prowadzony przez agenta; nie musi być pełny",
+   "zrodlo": "PRACA",
+   "pole": "bledy.wykryl.agent"
+  },
+  {
+   "id": "ai_bl_rec",
+   "grupa": "koszt",
+   "nazwa": "Błędy AI wykryte przez osobnego recenzenta AI",
+   "typ": "KOSZT",
+   "jednostka": "1",
+   "miejsca": 0,
+   "zakres": "rejestr pracy AI prowadzony przez agenta; nie musi być pełny",
+   "zrodlo": "PRACA",
+   "pole": "bledy.wykryl.recenzent"
+  },
+  {
+   "id": "ai_bl_czl",
+   "grupa": "koszt",
+   "nazwa": "Błędy AI wykryte przez właściciela",
+   "typ": "KOSZT",
+   "jednostka": "1",
+   "miejsca": 0,
+   "zakres": "rejestr pracy AI prowadzony przez agenta; nie musi być pełny",
+   "zrodlo": "PRACA",
+   "pole": "bledy.wykryl.czlowiek"
+  },
+  {
+   "id": "odtw",
+   "grupa": "koszt",
+   "nazwa": "Największa różnica liczb między dwoma czystymi startami",
+   "typ": "KOSZT",
+   "jednostka": "%",
+   "miejsca": 2,
+   "zakres": "etapy bez solverów, liczby z zapisów przebiegów",
+   "zrodlo": "K171",
+   "pole": "T19.A3.max_roznica",
+   "mnoznik": 100
+  }
+ ],
+ "obowiazujace": {
+  "K02|T18|V1 0D (powtórka w K04.2): prawdziwy solver po starcie": "zastąpiony przez wiersze 102 i 10",
+  "K01|T35|Li E1/E2 kanały (K01.7)": "rozstrzygnięty decyzją D-DIGIT v2/v3",
+  "K08|T35|Tanaka E3 moc (K08.3)": "zastąpiony przez wiersz 149",
+  "K08|T35|Tanaka E3 moc (K08.3b)": "zastąpiony przez wiersz 149"
+ },
+ "fail_obowiazujace": [
+  "K15|T12|V3 CFD klapa M11/M12, port na parze płatów (K15.3b, B3)",
+  "K15|T08|V3 CFD z otwartą klapą i otoczeniem (K15.3b, B3)"
+ ],
+ "fail_przyczyny": {
+  "K01|T35|Li E1/E2 kanały (K01.7)": "dwa rysunki tej samej publikacji nie zgadzają się ze sobą w granicach progu (kryterium C3)",
+  "K08|T35|Tanaka E3 moc (K08.3)": "dwie metody odczytu krzywej różniły się bardziej niż próg (kryterium K5)",
+  "K08|T35|Tanaka E3 moc (K08.3b)": "druga metoda odczytu nie pokryła całej krzywej prądu (kryterium K5)",
+  "K15|T12|V3 CFD klapa M11/M12, port na parze płatów (K15.3b, B3)": "kryteria Katalogu T12 spełnione; zawiodło dodatkowe kryterium projektu (K11): za duże ochłodzenie niepodgrzanego gazu w przedziale łuku, głównie przez uproszczoną pracę klapy",
+  "K15|T08|V3 CFD z otwartą klapą i otoczeniem (K15.3b, B3)": "kryteria Katalogu T08 spełnione; zawiodło to samo dodatkowe kryterium projektu (K11) co w wierszu 158"
+ },
+ "bilans_po": {
+  "PASS": 138,
+  "FAIL": 5,
+  "BLOCKED": 27
+ },
+ "slownik": [
+  [
+   "PASS",
+   "kryterium spełnione i jest dowód"
+  ],
+  [
+   "FAIL",
+   "kryterium przekroczone"
+  ],
+  [
+   "BLOCKED",
+   "nie da się rozstrzygnąć: brak danych, warunku albo decyzji"
+  ],
+  [
+   "±",
+   "niepewność na poziomie 95%; PASS wymaga, żeby błąd razem z niepewnością zmieścił się w progu"
+  ],
+  [
+   "nadciśnienie, Δp",
+   "wzrost ciśnienia ponad ciśnienie początkowe"
+  ],
+  [
+   "pik (szczyt), impuls, kształt",
+   "trzy miary przebiegu ciśnienia: największa wartość, pole pod krzywą i średnia odległość krzywych (NRMSE)"
+  ],
+  [
+   "kₚ",
+   "część energii łuku, która ogrzewa gaz; jedyny parametr dobrany w strojeniu"
+  ],
+  [
+   "CFD",
+   "obliczenia przepływu gazu na siatce"
+  ],
+  [
+   "sonda",
+   "punkt w obliczeniach, w którym zapisuje się ciśnienie"
+  ],
+  [
+   "port",
+   "miejsce wymiany gazu między obudową a otoczeniem w otworze klapy"
+  ],
+  [
+   "powiernik",
+   "niezależna osoba, która trzyma wyniki pomiarów i ocenia; w tym projekcie jej nie ma (decyzja D03)"
+  ],
+  [
+   "V3, E1, E2, E3, NIST",
+   "V3: przypadek pokazowy. E1, E2: próby z publikacji Li. E3: próba z publikacji Tanaki. NIST: raport TN 2188 z prób rozdzielnicy"
+  ]
+ ],
+ "klasy": {
+  "K01|T20|Zakres etapu": {
+   "klasa": "decyzja",
+   "przyczyna": "brak powiernika (D03 v3)",
+   "odblokowanie": "decyzja właściciela o niezależnym powierniku"
+  },
+  "K02|T27|Zakres etapu": {
+   "klasa": "brak_danych",
+   "przyczyna": "brak rozliczenia dostawcy modelu AI",
+   "odblokowanie": "rozliczenie dostawcy i sesja z dziennikiem operatora"
+  },
+  "K07|T20|CAL / DEV": {
+   "klasa": "decyzja",
+   "przyczyna": "brak powiernika (D03 v3)",
+   "odblokowanie": "decyzja właściciela o niezależnym powierniku"
+  },
+  "K08|T22|EXP E3": {
+   "klasa": "decyzja",
+   "przyczyna": "ocena przez powiernika poza zakresem (D03 v3); jawne porównanie z E3 wykonano w wierszu 152",
+   "odblokowanie": "decyzja właściciela o niezależnym powierniku"
+  },
+  "K15|T22|EXP E5": {
+   "klasa": "brak_danych",
+   "przyczyna": "brak pomiaru ciśnienia dla geometrii demo V3; krzywych z publikacji NIST nie da się przypisać do sond",
+   "odblokowanie": "brakujące dane próby NIST (położenie czujników, zegar, wymiary wnętrza, drzwi) oraz V3 policzone od nowa na tej geometrii, z nowym budżetem"
+  },
+  "K15|T24|EXP u resztkowe": {
+   "klasa": "brak_danych",
+   "przyczyna": "brak pomiaru odkształcenia trwałego panelu V3",
+   "odblokowanie": "dane panelu i pomiaru od autorów, V3 na tej geometrii z modelem odkształceń trwałych oraz rozszerzenie modułu oceny o ugięcie"
+  },
+  "K15|T24|EXP u dynamiczne": {
+   "klasa": "brak_danych",
+   "przyczyna": "brak pomiaru ugięcia w czasie",
+   "odblokowanie": "zapis ugięcia w czasie z próby o znanej geometrii, V3 na tej geometrii oraz rozszerzenie modułu oceny o ugięcie"
+  },
+  "K15|T25|NUM ciśnienie": {
+   "klasa": "brak_danych",
+   "przyczyna": "publikacja nie podaje wartości i geometrii potrzebnych do porównania",
+   "odblokowanie": "dane obliczeń od autorów oraz nowe biegi V3 na ich geometrii, z nowym budżetem"
+  },
+  "K15|T25|NUM u panelu": {
+   "klasa": "brak_danych",
+   "przyczyna": "publikacja nie podaje wymiarów i materiału panelu",
+   "odblokowanie": "dane obliczeń od autorów, panel policzony na ich geometrii oraz rozszerzenie modułu oceny o ugięcie"
+  },
+  "K16|T20|Predictive": {
+   "klasa": "decyzja",
+   "przyczyna": "V4 i powiernik poza zakresem (D01 v1, D03 v3)",
+   "odblokowanie": "decyzja właściciela o V4 i powierniku"
+  },
+  "K17|T20|Finał / dwa przebiegi": {
+   "klasa": "decyzja",
+   "przyczyna": "brak powiernika (D03 v3)",
+   "odblokowanie": "decyzja właściciela o niezależnym powierniku"
+  },
+  "K17|T22|HOLD EXP / nowa rodzina": {
+   "klasa": "decyzja",
+   "przyczyna": "brak powiernika i rodziny finałowej (D03 v3)",
+   "odblokowanie": "decyzja właściciela i nowa rodzina danych"
+  },
+  "K17|T25|HOLD NUM / nowa rodzina": {
+   "klasa": "decyzja",
+   "przyczyna": "brak powiernika i rodziny finałowej (D03 v3)",
+   "odblokowanie": "decyzja właściciela i nowa rodzina danych"
+  },
+  "K02|T18|V1 0D (powtórka w K04.2): prawdziwy solver po starcie": {
+   "klasa": "warunek_techniczny",
+   "przyczyna": "wtedy brakowało pary siatek; warunek spełniono później",
+   "odblokowanie": "spełnione w wierszu 102; wiersz zostaje jako historia"
+  },
+  "K08|T22|Li E1 EXP (K08.1)": {
+   "klasa": "brak_danych",
+   "przyczyna": "pik i kształt: przedział niepewności obejmuje próg, głównie przez różnicę dwóch rysunków tej samej publikacji; przy małej niepewności pik byłby FAIL",
+   "odblokowanie": "oryginalne dane pomiaru od autorów"
+  },
+  "K08|T22|Li E2 DEV (K08.1)": {
+   "klasa": "brak_danych",
+   "przyczyna": "pik i kształt: przedział niepewności obejmuje próg (różnica rysunków, odczyt i zegar); niepewność piku jest większa niż sam próg",
+   "odblokowanie": "oryginalne dane pomiaru od autorów"
+  },
+  "K15|T09|V3 zbieżność sond: siatka i krok czasu, okno 0–50 ms (K15.3c, B3)": {
+   "klasa": "decyzja",
+   "przyczyna": "kolejność różnic w dwóch z szesnastu ocen nieuporządkowana; właściciel zrezygnował z czwartego poziomu siatki (D-V3-T09 v1)",
+   "odblokowanie": "czwarty poziom na obu zablokowanych osiach"
+  },
+  "K17|T27|Finał / dwa przebiegi": {
+   "klasa": "brak_danych",
+   "przyczyna": "brak rozliczenia dostawcy modelu AI i dziennika operatora",
+   "odblokowanie": "rozliczenie dostawcy i kontrolowana sesja z dziennikiem operatora"
+  }
+ },
+ "zamkniecia": [
+  {
+   "wiersz": [
+    "K01",
+    "T35",
+    "Zakres etapu"
+   ],
+   "status": "BLOCKED",
+   "klasa": "decyzja",
+   "przyczyna": "część powiernika (kolizje z TEST/HOLD, kopia CAL jako TEST) poza zakresem D03 v3; odczyt krzywych z publikacji wykonany (Li: wiersze 130 i 131, Tanaka: 149); wiersz 130 ma FAIL zgodności dwóch rysunków, rozstrzygnięty decyzją D-DIGIT",
+   "odblokowanie": "decyzja właściciela o niezależnym powierniku",
+   "aktualizacja": true
+  },
+  {
+   "wiersz": [
+    "K07",
+    "T21",
+    "CAL / DEV"
+   ],
+   "status": "PASS",
+   "zakres": "TECH: odzysk znanego kₚ i odmowa wspólnego strojenia; CAL na krzywej obliczonej przez autorów Li (NUM), nie na pomiarze",
+   "dowody": [
+    {
+     "kryterium": "odzysk zadanego kₚ, błąd ≤ 0,01",
+     "wiersz": [
+      "K07",
+      "T21",
+      "TECH syntetyczny (K07.1)"
+     ],
+     "cytat": "|kₚ − 0,42| = 3.30e-04 (limit 0,01"
+    },
+    {
+     "kryterium": "odmowa wspólnego strojenia parametru współliniowego",
+     "wiersz": [
+      "K07",
+      "T21",
+      "TECH syntetyczny (K07.1)"
+     ],
+     "cytat": "rząd 1 → odmowa E_NIEIDENTYFIKOWALNE"
+    },
+    {
+     "kryterium": "kalibracja właściwa etapu",
+     "wiersz": [
+      "K07",
+      "T21",
+      "Li E1 CAL NUM (K07.2)"
+     ],
+     "cytat": "kₚ_CAL = 0,53294 (C005), Brent success"
+    }
+   ]
+  },
+  {
+   "wiersz": [
+    "K07",
+    "T49",
+    "CAL / DEV"
+   ],
+   "status": "PASS",
+   "zakres": "TECH i CAL; zakaz odczytu TEST/HOLD sprawdzony jako odmowa bramki, bez powiernika (D03 v3)",
+   "dowody": [
+    {
+     "kryterium": "≤ 20 biegów, osobne ID kandydatów",
+     "wiersz": [
+      "K07",
+      "T49",
+      "TECH syntetyczny (K07.1)"
+     ],
+     "cytat": "W1: 12 biegów ≤ 20"
+    },
+    {
+     "kryterium": "znany kₚ odzyskany z błędem ≤ 0,01",
+     "wiersz": [
+      "K07",
+      "T49",
+      "Li E1 CAL NUM (K07.2)"
+     ],
+     "cytat": "atrapa: kₚ 0,42 odzyskane (błąd 0)"
+    },
+    {
+     "kryterium": "odmowa wspólnego strojenia z odrębną przyczyną",
+     "wiersz": [
+      "K07",
+      "T21",
+      "TECH syntetyczny (K07.1)"
+     ],
+     "cytat": "rząd 1 → odmowa E_NIEIDENTYFIKOWALNE"
+    },
+    {
+     "kryterium": "0 odczytów TEST/HOLD",
+     "wiersz": [
+      "K07",
+      "T49",
+      "TECH syntetyczny (K07.1)"
+     ],
+     "cytat": "0 odczytów TEST/HOLD"
+    },
+    {
+     "kryterium": "kandydat po FAIL nie wygrywa",
+     "wiersz": [
+      "K07",
+      "T49",
+      "TECH syntetyczny (K07.1)"
+     ],
+     "cytat": "z uszkodzoną serią FAIL (C007–C009), wybrany C011 dopuszczony"
+    },
+    {
+     "kryterium": "niezmienny zapis zamrożenia",
+     "wiersz": [
+      "K07",
+      "T49",
+      "Li E1 CAL NUM (K07.2)"
+     ],
+     "cytat": "drugi zapis E_ZAMROZONY"
+    }
+   ]
+  },
+  {
+   "wiersz": [
+    "K08",
+    "T28",
+    "Zakres etapu"
+   ],
+   "status": "T28",
+   "zakres": "TECH: próbki werdyktów i pełna regresja tej wersji kodu"
+  },
+  {
+   "wiersz": [
+    "K08",
+    "T51",
+    "Zakres etapu"
+   ],
+   "status": "PASS",
+   "zakres": "TECH; porównanie jawne, bez odizolowanego środowiska oceny i powiernika (D03 v3/v4); tablica werdyktów i audyt zapisów sprawdzone na danych syntetycznych etapu K11",
+   "dowody": [
+    {
+     "kryterium": "wynik NUM osobno, bez zmiany statusu EXP",
+     "wiersz": [
+      "K08",
+      "T51",
+      "Li E1/E2 M18 (K08.1)"
+     ],
+     "cytat": "E1 NUM pik PASS (0,474 ± 1,968)"
+    },
+    {
+     "kryterium": "wynik NUM nie zastępuje pomiaru",
+     "wiersz": [
+      "K08",
+      "T51",
+      "Li E1/E2 M18 (K08.1)"
+     ],
+     "cytat": "X9 E_ZAMIENNIK"
+    },
+    {
+     "kryterium": "3/3 werdykty zgodne z tablicą",
+     "wiersz": [
+      "K11",
+      "T51",
+      "TECH syntetyczny (K11.1)"
+     ],
+     "cytat": "Katalog 3/3"
+    },
+    {
+     "kryterium": "0 połączeń niedopasowanych par, dane etapu",
+     "wiersz": [
+      "K08",
+      "T51",
+      "Li E1/E2 M18 (K08.1)"
+     ],
+     "cytat": "0 niezgodnych kluczem"
+    },
+    {
+     "kryterium": "podmiana obserwacji zablokowana",
+     "wiersz": [
+      "K08",
+      "T51",
+      "Li E1/E2 M18 (K08.1)"
+     ],
+     "cytat": "X8 E_NIEZGODNA_OBSERWACJA 4/4"
+    },
+    {
+     "kryterium": "ocena danych z innego laboratorium (E3, jawnie)",
+     "wiersz": [
+      "K08",
+      "T51",
+      "Tanaka E3 M18 (P11)"
+     ],
+     "cytat": "3 pary E3 EXP połączone"
+    },
+    {
+     "kryterium": "0 zapisów do środowiska rozwoju",
+     "wiersz": [
+      "K11",
+      "T51",
+      "TECH syntetyczny (K11.1)"
+     ],
+     "cytat": "Audyt: 3 zapisy, 0 poza przebiegiem"
+    }
+   ]
+  },
+  {
+   "wiersz": [
+    "K08",
+    "T52",
+    "Zakres etapu"
+   ],
+   "status": "T52",
+   "zakres": "TECH; porównania NUM panelu V3 nie ma (wiersz 78 BLOCKED), pokazano kontrolę na płycie wzorcowej (wiersz 120)"
+  },
+  {
+   "wiersz": [
+    "K11",
+    "T22",
+    "EXP V2, odłożone p"
+   ],
+   "status": "BLOCKED",
+   "klasa": "brak_danych",
+   "przyczyna": "w projekcie nie ma pomiaru ciśnienia w komorze z klapą o znanej geometrii i progu; część obliczeniowa w wierszach 123 i 125 (TECH)",
+   "odblokowanie": "zapis ciśnienia z próby z klapą, z wymiarami, progiem i zegarem"
+  },
+  {
+   "wiersz": [
+    "K11",
+    "T23",
+    "EXP pierwsze otwarcie"
+   ],
+   "status": "BLOCKED",
+   "klasa": "brak_danych",
+   "przyczyna": "w projekcie nie ma nagrania ani enkodera ruchu klapy z zegarem próby; część obliczeniowa w wierszu 124 (TECH)",
+   "odblokowanie": "nagranie albo enkoder klapy zsynchronizowany z chwilą zapłonu"
+  },
+  {
+   "wiersz": [
+    "K11",
+    "T51",
+    "Zakres etapu"
+   ],
+   "status": "PASS",
+   "zakres": "TECH na danych syntetycznych, metryka pik Δp; bez odizolowanego środowiska oceny i powiernika (D03 v3); brak referencji EXP V2 (wiersze 57 i 58)",
+   "dowody": [
+    {
+     "kryterium": "podmiana obserwacji zablokowana",
+     "wiersz": [
+      "K11",
+      "T51",
+      "TECH syntetyczny (K11.1)"
+     ],
+     "cytat": "E_NIEZGODNA_OBSERWACJA z polem"
+    },
+    {
+     "kryterium": "3/3 werdykty zgodne z tablicą",
+     "wiersz": [
+      "K11",
+      "T51",
+      "TECH syntetyczny (K11.1)"
+     ],
+     "cytat": "Katalog 3/3"
+    },
+    {
+     "kryterium": "NUM osobno, bez zmiany statusu EXP",
+     "wiersz": [
+      "K11",
+      "T51",
+      "TECH syntetyczny (K11.1)"
+     ],
+     "cytat": "W0 bez NUM: kolumna EXP bez zmian"
+    },
+    {
+     "kryterium": "0 połączeń niedopasowanych par",
+     "wiersz": [
+      "K11",
+      "T51",
+      "TECH syntetyczny (K11.1)"
+     ],
+     "cytat": "0 połączeń niedopasowanych par"
+    },
+    {
+     "kryterium": "0 zapisów do środowiska rozwoju",
+     "wiersz": [
+      "K11",
+      "T51",
+      "TECH syntetyczny (K11.1)"
+     ],
+     "cytat": "Audyt: 3 zapisy, 0 poza przebiegiem"
+    }
+   ]
+  },
+  {
+   "wiersz": [
+    "K14",
+    "T16",
+    "Zakres etapu"
+   ],
+   "status": "PASS",
+   "zakres": "TECH; dwie ramy, pole liniowe i próg położenia sprawdzone na polu syntetycznym V1; w V3 sprawdzono zapis i zgodność z wartością komórki. W V3 środek komórki leży dalej od punktu karty niż próg: dla S1 i S2 o 2,5–2,7 cm, dla S4 o 21,6 cm",
+   "dowody": [
+    {
+     "kryterium": "3 sondy w 2 ramach",
+     "wiersz": [
+      "K06",
+      "T16",
+      "Zakres etapu"
+     ],
+     "cytat": "3 sondy punktowe w 2 ramach"
+    },
+    {
+     "kryterium": "liniowe pole VTK, błąd ≤ 1% rozpiętości",
+     "wiersz": [
+      "K06",
+      "T16",
+      "Zakres etapu"
+     ],
+     "cytat": "limit 1% rozpiętości = 10 Pa"
+    },
+    {
+     "kryterium": "położenie ≤ 0,1 h",
+     "wiersz": [
+      "K06",
+      "T16",
+      "Zakres etapu"
+     ],
+     "cytat": "limit 0,1·h_min = 1,1 mm"
+    },
+    {
+     "kryterium": "V3: zapis każdej sondy i chwili",
+     "wiersz": [
+      "K15",
+      "T16",
+      "V3 sondy S1–S4: położenie i rekordy (K15.3c, B3)"
+     ],
+     "cytat": "rekordy M14 wszystkich 10 000 kroków dla 8 sygnałów"
+    },
+    {
+     "kryterium": "V3: sondy na wspólnym zegarze sceny",
+     "wiersz": [
+      "K14",
+      "T16",
+      "V3 sondy w synchronizacji (K14.2)"
+     ],
+     "cytat": "SONDA_S3_panel OK 100/BRAK 1"
+    }
+   ]
+  },
+  {
+   "wiersz": [
+    "K14",
+    "T28",
+    "Zakres etapu"
+   ],
+   "status": "T28",
+   "zakres": "TECH: próbki werdyktów i pełna regresja tej wersji kodu"
+  },
+  {
+   "wiersz": [
+    "K14",
+    "T47",
+    "Zakres etapu"
+   ],
+   "status": "PASS",
+   "zakres": "TECH V3",
+   "dowody": [
+    {
+     "kryterium": "punkt i średnia pola liniowego ±1 Pa",
+     "wiersz": [
+      "K06",
+      "T47",
+      "Zakres etapu"
+     ],
+     "cytat": "e ≤3·10⁻¹¹ Pa (limit ±1 Pa)"
+    },
+    {
+     "kryterium": "flagi błędnych operatorów",
+     "wiersz": [
+      "K06",
+      "T47",
+      "Zakres etapu"
+     ],
+     "cytat": "średnia 0D jako punkt → E_TYP_OBSERWACJI"
+    },
+    {
+     "kryterium": "100% rekordów V3 z operatorem, czasem i źródłem",
+     "wiersz": [
+      "K15",
+      "T47",
+      "V3 sondy: operator, typ obserwacji i odniesienie ciśnienia (K15.3c, B3)"
+     ],
+     "cytat": "80 501 rekordów z pełnymi polami M14"
+    },
+    {
+     "kryterium": "kąt z przyjętej historii klapy",
+     "wiersz": [
+      "K14",
+      "T47",
+      "V3 operatory sond i kąt z historii M12 w synchronizacji (K14.2)"
+     ],
+     "cytat": "kąt klapy z przyjętej historii M12"
+    }
+   ]
+  },
+  {
+   "wiersz": [
+    "K14",
+    "T52",
+    "Zakres etapu"
+   ],
+   "status": "T52",
+   "zakres": "TECH; porównania NUM panelu V3 nie ma (wiersz 78 BLOCKED), pokazano kontrolę na płycie wzorcowej (wiersz 120)"
+  },
+  {
+   "wiersz": [
+    "K15",
+    "T32",
+    "EXP temperatura gazu"
+   ],
+   "status": "BLOCKED",
+   "klasa": "brak_danych",
+   "przyczyna": "w projekcie nie ma pomiaru temperatury gazu z korekcją odpowiedzi czujnika; część obliczeniowa w wierszu 37 (TECH)",
+   "odblokowanie": "zsynchronizowany czujnik gazu ze znaną odpowiedzią"
+  },
+  {
+   "wiersz": [
+    "K15",
+    "T51",
+    "Zakres etapu"
+   ],
+   "status": "PASS",
+   "zakres": "TECH na danych syntetycznych, tylko pik Δp; bez odizolowanego środowiska oceny i powiernika (D03 v3); luka audytu zapisów z wiersza 168 usunięta w K15.5b; brak referencji V3 (wiersze 74–78)",
+   "dowody": [
+    {
+     "kryterium": "3/3 werdykty zgodne z tablicą",
+     "wiersz": [
+      "K15",
+      "T51",
+      "TECH syntetyczny V3 (K15.5), pik_dp"
+     ],
+     "cytat": "3/3 EXP zgodne z oczekiwaniem"
+    },
+    {
+     "kryterium": "podmiana obserwacji zablokowana",
+     "wiersz": [
+      "K15",
+      "T51",
+      "TECH syntetyczny V3 (K15.5), pik_dp"
+     ],
+     "cytat": "E_NIEZGODNA_OBSERWACJA bez połączenia"
+    },
+    {
+     "kryterium": "NUM osobno, bez zmiany statusu EXP",
+     "wiersz": [
+      "K15",
+      "T51",
+      "TECH syntetyczny V3 (K15.5), pik_dp"
+     ],
+     "cytat": "bez zmiany werdyktów EXP"
+    },
+    {
+     "kryterium": "0 zapisów do środowiska rozwoju",
+     "wiersz": [
+      "K15",
+      "T51",
+      "TECH syntetyczny V3 (K15.5), pik_dp"
+     ],
+     "cytat": "130 zapisów, 0 poza przebiegiem"
+    }
+   ]
+  },
+  {
+   "wiersz": [
+    "K16",
+    "T05",
+    "Predictive"
+   ],
+   "status": "BLOCKED",
+   "klasa": "decyzja",
+   "przyczyna": "V4 (moc z modelu obwodu) poza zakresem D01 v1; brak danych V4",
+   "odblokowanie": "decyzja właściciela o V4 i dane obwodu"
+  },
+  {
+   "wiersz": [
+    "K16",
+    "T22",
+    "EXP p na nowej rodzinie V4"
+   ],
+   "status": "BLOCKED",
+   "klasa": "decyzja",
+   "przyczyna": "V4 (moc z modelu obwodu) poza zakresem D01 v1; brak danych V4",
+   "odblokowanie": "decyzja właściciela o V4 i nowa rodzina pomiarów"
+  },
+  {
+   "wiersz": [
+    "K16",
+    "T26",
+    "EXP transfer energii i mocy"
+   ],
+   "status": "BLOCKED",
+   "klasa": "decyzja",
+   "przyczyna": "V4 (moc z modelu obwodu) poza zakresem D01 v1; brak danych V4",
+   "odblokowanie": "decyzja właściciela o V4 i nowa rodzina pomiarów"
+  },
+  {
+   "wiersz": [
+    "K16",
+    "T40",
+    "Predictive"
+   ],
+   "status": "BLOCKED",
+   "klasa": "decyzja",
+   "przyczyna": "V4 (moc z modelu obwodu) poza zakresem D01 v1; część zadanej mocy w etapie K03 (PASS)",
+   "odblokowanie": "decyzja właściciela o V4"
+  },
+  {
+   "wiersz": [
+    "K16",
+    "T51",
+    "Predictive"
+   ],
+   "status": "BLOCKED",
+   "klasa": "decyzja",
+   "przyczyna": "V4 (moc z modelu obwodu) poza zakresem D01 v1; brak danych V4",
+   "odblokowanie": "decyzja właściciela o V4 i nowa rodzina pomiarów"
+  }
+ ],
+ "tekst": [
+  {
+   "naglowek": "Najważniejsze",
+   "akapity": [
+    "Demonstrator pokazuje, jak łuk w rozdzielnicy podnosi ciśnienie, otwiera klapę odciążającą i ugina panel. Policzono to na laptopie. Celem jest odwzorowanie zjawisk, nie dokładność.",
+    "**Ciśnienie w zamkniętej komorze** porównano z pomiarem z innego laboratorium (Tanaka E3). Błąd piku {e3_pik} ± {e3_pik.U95}, impulsu {e3_imp} ± {e3_imp.U95}, kształtu przebiegu {e3_krz} ± {e3_krz.U95}; próg {e3_pik.limit}. Wyniki: {e3_pik.status}, {e3_imp.status}, {e3_krz.status}. To jedna próba i jedna wielkość. Porównanie jest jawne, bez niezależnego sędziego: agent miał dostęp do publikacji z wynikiem, a obliczenie zapisał przed odczytem krzywej ciśnienia.",
+    "**Przypadek pokazowy V3** (rozdzielnica z klapą i panelem) jest symulacją zadanego scenariusza. Nie ma dla niego pomiaru, więc porównanie ciśnienia z pomiarem ma status {wiersz:K15|T22|EXP E5}. Pracę klapy ujęto w uproszczeniu. Bieg porównawczy bez tej pracy różni się ciśnieniem o najwyżej {wplyw_klapy} największego nadciśnienia (okno {okno_kl_od} – {okno_kl_do}). To wpływ uproszczenia, a nie błąd względem rzeczywistości; tego błędu nie zmierzono."
+   ],
+   "grupy": []
+  },
+  {
+   "naglowek": "Pochodzenie i wiarygodność modelu",
+   "akapity": [
+    "**Krok pierwszy: kalibracja.** Jeden parametr, kₚ = {kp_cal}, dopasowano do krzywej ciśnienia **obliczonej przez autorów** publikacji Li (próba E1). To porównanie z cudzą symulacją (NUM), nie z pomiarem. Po strojeniu błąd piku wynosi {cal_pik}, ale te dane posłużyły do strojenia, więc niczego nie potwierdzają.",
+    "**Krok drugi: porównanie z pomiarami.** Parametru kₚ już nie zmieniano. Z innego laboratorium jest tylko Tanaka E3: pik {e3_pik.status}, impuls {e3_imp.status}, kształt {e3_krz.status}. Przed tym porównaniem, po poznaniu danych o mocy łuku, zmieniono rozmiar strefy łuku i schemat obliczeń. Zbieżności siatki dla tej próby nie sprawdzono, a jej energia jest dużo większa niż przy strojeniu.",
+    "Li E1 to ta sama próba co przy strojeniu, ale porównana z krzywą zmierzoną: impuls {li1_imp.status}, pik {li1_pik.status}, kształt {li1_krz.status}. Błąd piku wynosi {li1_pik} ± {li1_pik.U95}, a próg {li1_pik.limit}. Wyniku nie da się rozstrzygnąć głównie dlatego, że dwa rysunki tej samej publikacji różnią się między sobą o {li_rys}. Sam błąd jest większy niż próg, więc przy dokładniejszych danych pik mógłby nie zaliczyć próby. Li E2 (ta sama komora): impuls {li2_imp.status}, pik {li2_pik.status}, kształt {li2_krz.status}.",
+    "**Krok trzeci: wiarygodność V3.** Energia na objętość ({EV}) leży między dwiema próbami w zamkniętych komorach: Li E1 ({EV_min}) i Tanaka E3 ({EV_max}). Pełną zgodność z pomiarem wykazano tylko dla Tanaki. Fazy po otwarciu klapy nie sprawdzono żadnym pomiarem."
+   ],
+   "grupy": [
+    "kalibracja",
+    "exp",
+    "weryfikacja"
+   ]
+  },
+  {
+   "naglowek": "Wyniki przypadku pokazowego V3",
+   "akapity": [
+    "Scenariusz wybrał agent: moc {P_MW} przez {t_luk}, razem {E_MJ}. Czas dobrano tak, żeby obliczenia zmieściły się na laptopie. Wymiary zewnętrzne obudowy pochodzą z publikacji NIST, a przegrodę, otwór, klapę i panel dobrał agent.",
+    "Klapa zwalnia się w {t_zwol}. Szczyt nadciśnienia wynosi {dp_luk} w przedziale łuku i {dp_wyl} w przedziale wyłącznika. Panel ugina się najwięcej o {u_max} w {t_u}.",
+    "Ciśnienia i ruch klapy pochodzą z biegu o statusie {dp_luk.status}. Progi z planu odbioru dla ruchu klapy i bilansu masy i energii są spełnione. Zawiodło dodatkowe kryterium projektu: gaz w przedziale łuku, którego łuk nie podgrzał, ochłodził się za bardzo ({dT_viol} przy dopuszczalnym −{prog_C}). Główną przyczyną jest uproszczona praca klapy. Właściciel przyjął ten wynik jako uproszczenie z opisem (D-V3-PORT)."
+   ],
+   "grupy": [
+    "v3_wejscie",
+    "v3"
+   ]
+  },
+  {
+   "naglowek": "Ograniczenia V3",
+   "akapity": [
+    "**Rozkład ciśnień nie odpowiada próbom NIST.** Stosunek szczytów wyłącznik/łuk wynosi {iloraz_v3}, a w próbach NIST na obudowie o tych samych wymiarach zewnętrznych od {iloraz_min} do {iloraz_max}. Według prostego szacunku główną przyczyną jest duży otwór w przegrodzie wybrany przez agenta; osobnym biegiem tego nie sprawdzono.",
+    "**Ciśnienie jest łagodniejsze niż w próbach NIST.** Szczyt w przedziale łuku wynosi {dp_luk}, a w dwóch próbach NIST {n19_luk} i {n22_luk}. Ciśnienie narasta wyraźnie wolniej, a krótkiego podciśnienia, które NIST zmierzył, model nie pokazuje. Według szacunków agentów przy większej mocy łuku szczyt byłby wyższy.",
+    "**Energia jest mała.** Próby NIST miały energię od {r_min} do {r_max} większą. To energia podana w tabelach publikacji; w innym miejscu jej autorzy piszą, że energii łuku nie zmierzono. Długiej fazy cieplnej, przepalenia obudowy i spalania aluminium model nie obejmuje; kₚ skalibrowano bez aluminium.",
+    "**Ciepła chmura nad obudową jest częściowo sztuczna.** Reguła wymiany w klapie dodaje otoczeniu {port_E} i podnosi jego ciśnienie szacunkowo o {port_dp}, czyli {port_udzial} całego wzrostu.",
+    "**Trzy liczby z filmu wymagają ostrożności.** Średnia temperatura na wykresie, {T_vol}, to średnia objętościowa; średnia masowa wynosi {T_mass}. Największa temperatura, {T_max}, jest skutkiem modelu źródła, a nie temperaturą łuku. Największa prędkość, {U_max}, to artefakt pod klapą; strumień nad klapą ma {U_jet}.",
+    "**Zbieżność ciśnień w punktach pomiarowych nie jest w pełni wykazana.** Zagęszczanie siatki i skracanie kroku czasu zmienia szczyty mało (o {eps_S3} i {eps_S1}), ale w dwóch z szesnastu ocen zmiany nie maleją z kolejnym poziomem. Sprawdzono pierwsze {okno_T09}; szczyt w przedziale wyłącznika wypada tuż po tym oknie. Właściciel zrezygnował z kolejnego poziomu (D-V3-T09).",
+    "**Ugięcie panelu** dotyczy całkowicie sztywnej ramy i tylko szczytu, więc jest dolnym oszacowaniem. Gdyby brzeg panelu mógł się przesuwać, ugięcie byłoby większe o {u_podatna}, a blacha według szacunku odkształciłaby się trwale. Porównania z obliczeniami innych autorów nie ma, bo publikacja nie podaje danych panelu. Sam sposób liczenia sprawdzono na płycie wzorcowej: różnica {plyta}."
+   ],
+   "grupy": [
+    "ograniczenia"
+   ]
+  },
+  {
+   "naglowek": "Koszt, czas i praca AI",
+   "akapity": [
+    "Solvery V3 pracowały {h_solver} (górne oszacowanie {h_solver_gorny}) przy budżecie {h_limit}. Przekroczenie w górnym oszacowaniu dopuściła decyzja D04 v3. AI pracowała nad całym projektem {ai_h}. Koszt według publicznego cennika to ponad {ai_usd}; rozliczenia dostawcy brak.",
+    "Za pierwszym razem odebrano {ai_raz} z {ai_przyrosty} przyrostów. Jako błędy AI oznaczono w rejestrze {ai_bledy} wpisów: testy i narzędzia wykryły {ai_bl_test}, sam agent {ai_bl_agent}, osobny recenzent AI {ai_bl_rec}, a właściciel {ai_bl_czl}. To nie są wszystkie błędy: co najmniej {ai_inne} innych wpisów też mówi wprost o błędzie AI. Szczegóły są w osobnym raporcie pracy AI.",
+    "**Odtwarzalność.** Etapy bez solverów policzono od nowa w dwóch osobnych startach; największa różnica liczb to {odtw}. Główny bieg przepływu V3 i bieg ugięcia panelu mają po dwa zgodne wykonania. Pozostałych pełnych biegów V3 nie powtarzano."
+   ],
+   "grupy": [
+    "koszt"
+   ]
+  }
+ ]
+}

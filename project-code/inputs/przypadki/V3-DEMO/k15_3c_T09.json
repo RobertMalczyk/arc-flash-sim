@@ -1,0 +1,40 @@
+{
+ "schemat": "T09-V3-v1",
+ "case_id": "V3-DEMO",
+ "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-15; spec. raporty/K15_3c_specyfikacja.md §4",
+ "etykieta": "wybór agenta (spec. K15.3 §3: T09 osiami w budżecie D04 v2)",
+ "wejscia": {
+  "karta_siatek": {"plik": "inputs/przypadki/V3-DEMO/siatki.json", "sha256": "a277d4c9bdb1ecf700d1217112e3b4ef1cc598cd209128e04cd3557324405a9a"},
+  "karta_klapy": {"plik": "inputs/przypadki/V3-DEMO/klapa_B3.json", "sha256": "b606c00997cdbb7382cdb3951466a2861beccec2dbf8a63f9fd8c893b28ef001"},
+  "K15_3b": {"run_id": "K15.3b-20261215T141402-1e058d57", "results_sha256": "38642b904bb82d185f159d8efa36e34cc088540c7f55ec888f8fbad4fe822255",
+             "bieg_B": "P1", "polkrok_B": "P2"}
+ },
+ "okno_s": 0.05,
+ "okno_robocze_s": 0.01,
+ "zapis_pol_co_s": 0.01,
+ "polkrok": {"start": "największa chwila zapisu stanu biegu bazowego ≤ okno/2; t_s ≤ t_zw − 0,005 s, gdy zwolnienie w oknie", "odstep_od_zwolnienia_s": 0.005},
+ "zgodna_siatka_otworu": {"master": "otwor_przegrody_wyl", "slave": "otwor_przegrody_luk", "przeksztalcenie": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]},
+ "siatki": {
+  "h0113": {"id": "CFD_h0113", "h_obudowa_m": 0.11313708498984762, "h_otoczenie_m": 0.7071067811865476},
+  "h008": {"id": "CFD_h008", "h_obudowa_m": 0.08, "h_otoczenie_m": 0.5},
+  "h0057": {"id": "CFD_h0057", "h_obudowa_m": 0.056568542494923796, "h_otoczenie_m": 0.35355339059327373}
+ },
+ "biegi": {
+  "H1": {"siatka": "h0113", "dt_s": 1e-05, "kroki_odcinka": 20},
+  "H3": {"siatka": "h0057", "dt_s": 1e-05, "kroki_odcinka": 20},
+  "T1": {"siatka": "h008", "dt_s": 2e-05, "kroki_odcinka": 20},
+  "T3": {"siatka": "h008", "dt_s": 5e-06, "kroki_odcinka": 20},
+  "H1p": {"bazowy": "H1", "kroki_odcinka": 10},
+  "H3p": {"bazowy": "H3", "kroki_odcinka": 10}
+ },
+ "B": {"siatka": "h008", "dt_s": 1e-05, "kroki_odcinka": 20},
+ "osie": {"h": ["H1", "B", "H3"], "czas": ["T1", "B", "T3"]},
+ "polkroki": [["H1", "H1p"], ["H3", "H3p"], ["T1", "B"], ["B", "T3"]],
+ "sygnaly_T09": ["S1_wyl", "S2_luk", "S3_panel", "PANEL"],
+ "sygnaly_informacyjne": ["S4_otoczenie", "CH_LUK", "CH_WYL", "CH_OT"],
+ "pochodzenie": {
+  "siatki": {"etykieta": "wybór agenta", "uzasadnienie": "h obudowy i otoczenia ×√2 i ÷√2 wobec CFD_h008 (spec. K15.3 §4); literały float jak w rozpoznaniu DEV (Gmsh czuły na ostatni bit)", "wplyw": "r = 1,362 i 1,400 z liczby komórek"},
+  "os_czasu": {"etykieta": "wybór agenta", "uzasadnienie": "poziom produkcyjny P1 w środku osi; Δt i Δt_c razem (20 kroków na odcinek) — całkowity błąd czasu układu sprzężonego", "wplyw": "odstępstwo od K15.3 §4 (5 i 2,5 µs): koszt 1,36 h zamiast 2,6–3,3 h"},
+  "okno": {"etykieta": "wybór agenta z danych P1 przed biegami T09", "uzasadnienie": "kryterium C z poprawką pracy klapy na P1 spełnione do 50 ms (komórki −0,51 K); pierwsze przekroczenie w serii 55,86 ms; siatka gęstsza przyspiesza (52,01 ms)", "wplyw": "szczyty S1 (51,17 ms) i p̄ wyłącznika (52,36 ms) poza oknem — metryką max w oknie"}
+ }
+}

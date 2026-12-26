@@ -1,0 +1,63 @@
+{
+  "schemat": "karta-0D-v1",
+  "case_id": "LI-CYL-0D-E1",
+  "family_id": "Li2017",
+  "role": "E1 (6 kV, CAL) — 0D Replay z mocy K03.4; krok P5 planu v6; bez kalibracji",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), sesja adefadad, 2026-12-11; spec. raporty/K04_4_specyfikacja.md",
+  "etykieta": "jawne, bez powiernika (D03 v3/v4)",
+  "geometria": {
+    "typ": "walec",
+    "os": "x",
+    "diameter_m": 0.7,
+    "length_m": 0.8,
+    "zrodlo": {"plik": "inputs/startowe/models/LI-CYL/case.json", "sha256": "cbc313aa114e564cb8dcbbd6fb29e30fffb11719bdb9fce3f121c07e67ee78de", "klucze": "diameter_m, length_m"}
+  },
+  "objetosc": {
+    "V_m3": 0.30787608005179967,
+    "rodzaj": "eksport_geometrii",
+    "zrodlo": {"run_id": "K01-20261206T183942-d21c9731", "plik": "runs/K01-20261206T183942-d21c9731/results.json",
+               "sha256": "988a9d6b68c0e5bccdd61115e0466bd2b02b58d236cb914a8ec7d37f4bdb1806", "klucz": "readback_A_step.V_m3",
+               "opis": "eksport STEP → OCC (K01.1 C1), obwiednia walca bez elektrod; wariant publikacji 0,311 m³ osobno"}
+  },
+  "fluid": {
+    "model": "ideal_gas",
+    "nazwa": "powietrze",
+    "gamma": 1.4,
+    "R_J_kgK": 287.0,
+    "initial_p_abs_Pa": 101325.0,
+    "initial_T_K": 293.15,
+    "pochodzenie": {
+      "nazwa": {"cytat": {"strona": 8, "tekst": "The gas in the closed container is air with ambient pressure."},
+                "plik": "zrodla/karty_prob/LI2017.json", "sha256": "6c78e0a9374c2aadd00a41a0a055ce0a5760b75699f14d78c533173918c981fe"},
+      "gamma": {"etykieta": "publikacja nie podaje", "zalozenie": "powietrze suche, gaz doskonały o stałym γ (jak karty REF-BOX i REF-PAIR); M09 ma stałe γ"},
+      "R_J_kgK": {"etykieta": "publikacja nie podaje", "zalozenie": "jak karty REF-BOX i REF-PAIR; M05 (K05.4) daje 287,1017 J/(kg·K), +0,035%; Δp od R nie zależy"},
+      "initial_p_abs_Pa": {"etykieta": "publikacja nie podaje", "zalozenie": "„air with ambient pressure” (s. 8) bez wartości; przyjęta atmosfera wzorcowa ISO 2533 na poziomie morza; Δp od p₀ nie zależy (kontrola K10)"},
+      "initial_T_K": {"etykieta": "publikacja nie podaje", "zalozenie": "20 °C, temperatura pomieszczenia; Δp od T₀ nie zależy (kontrola K10)"}
+    }
+  },
+  "otoczenie": {
+    "p_abs_Pa": 101325.0,
+    "pochodzenie": {"etykieta": "publikacja nie podaje", "zalozenie": "p_otoczenia = p₀: gaz w zbiorniku pod ciśnieniem otoczenia (s. 8)",
+                    "cytat": {"strona": 8, "tekst": "The gas in the closed container is air with ambient pressure."}}
+  },
+  "boundary": "closed_rigid_adiabatic",
+  "source": {
+    "rekord_M07": {
+      "tryb": "Replay",
+      "csv": "runs/K03.4-20261211T131144-877b81b9/wejscie_P5/P_LI-E1.csv",
+      "sha256_csv": "568a91696a182ed3c836f5d0cbd86562203743068dfc1c778915b62f0c4feb74",
+      "json": "runs/K03.4-20261211T131144-877b81b9/wejscie_P5/P_LI-E1.json",
+      "sha256_json": "34eccc592496f38a8d35dd4b7cab7d7fdee3d348448fd529132de8c5b7541fce",
+      "port": "LI2017/E1/luk",
+      "okno_s": [0.0, 0.06628],
+      "zgodny_z": {"json": "runs/K03.4-20261211T131144-877b81b9/moc_LI-E1.json",
+                   "sha256_json": "682aa1400deafa8c70a66585f16594af3ed19487f8de992449833b710c9c6358",
+                   "csv": "runs/K03.4-20261211T131144-877b81b9/moc_LI-E1.csv",
+                   "sha256_csv": "408a7284eec93d6290f7afdd9c3d1e8a61459c7006ce880adb5be4ddcf133d62"},
+      "uwaga": "energia dolna: cięciwa w przedziale ucięcia szpilki zapłonu (K03.4); −5,87% wobec 27 488 J z tekstu Li s. 12"
+    },
+    "kp": 0.5,
+    "kp_pochodzenie": "start M01 (środek [0, 1], plan R1.8); nie strojony — CAL to P7",
+    "region": "whole_volume"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "opis": "K05.1 / T41 — wzorzec liczony ręcznie (raporty/K05_1_specyfikacja.md). Czytany wyłącznie przez testy.",
+  "P_luk_W": 1000.0,
+  "okno_s": [0.0, 0.1],
+  "kp": 0.5,
+  "E_luk_J": 100.0,
+  "Q_gaz_W": 500.0,
+  "Q_gaz_J": 50.0,
+  "P_straty_W": 500.0,
+  "E_straty_J": 50.0,
+  "V_strefy_m3": 0.25,
+  "q_v_W_m3": 2000.0,
+  "V_domeny_m3": 0.5,
+  "strefa": {"nazwa": "strefa_luku", "x_m": [0.25, 0.75], "y_m": [0.0, 1.0], "z_m": [0.0, 0.5]},
+  "walec": {"srodek_xy_m": [0.5, 0.5], "z_m": [0.0, 0.5], "promien_m": 0.3989422804014327, "V_nominalna_m3": 0.25},
+  "gaz": {"gamma": 1.4, "R_J_kgK": 287.0, "p0_Pa": 100000.0, "T0_K": 300.0},
+  "dE_ref_J": {"0.025": 12.5, "0.05": 25.0, "0.075": 37.5, "0.1": 50.0},
+  "zerod": {"m0_kg": 0.5807200929152149, "dp_Pa": 40.0, "dU_J": 50.0, "dT_K": 0.12},
+  "limit_P_E": 0.005,
+  "kody_odmow": {"D1": "E_PUSTA_STREFA", "D2": "E_PUSTA_STREFA", "D3": "E_JEDNOSTKA", "D4": "E_OBJETOSC", "D5_brak": "E_PARAMETR", "D5_1,5": "E_PARAMETR"},
+  "X1_P_W": 2000.0,
+  "X2_udzial_komorek": 0.9
+}

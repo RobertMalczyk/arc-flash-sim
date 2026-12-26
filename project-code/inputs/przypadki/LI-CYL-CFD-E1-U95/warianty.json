@@ -1,0 +1,53 @@
+{
+  "schemat": "karta-CFD-warianty-v1",
+  "case_id": "LI-CYL-CFD-E1-U95",
+  "family_id": "Li2017",
+  "role": "E1 (6 kV, CAL) — warianty CFD do T09 i budżetu niepewności modelu sondy (krok P6b planu v8); bez kalibracji, bez krzywych Li",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), sesja d8fce00a, 2026-12-11; spec. raporty/K06_8_specyfikacja.md",
+  "etykieta": "jawne, bez powiernika (D03 v3/v4)",
+  "karta_bazowa": {
+    "plik": "inputs/przypadki/LI-CYL-CFD-E1/case.json",
+    "sha256": "6cb1db02a05386ac398027a1e6948f75732d3d04eaa7e87d90416f80355ad0c3",
+    "run_id": "K06.7-20261211T153318-067f3fc0",
+    "uwaga": "wszystko poza polami wariantu (h, Δt, bok strefy, zapis pól, sondy obszaru) czytane z karty bazowej i z karty 0D, którą ona wskazuje"
+  },
+  "sonda_oceniana": {
+    "sensor_id": "S5",
+    "pochodzenie": "S5 karty bazowej = czujnik dp Li („installed on the inner wall”, s. 8; rys. 8 schematycznie przy łuku)"
+  },
+  "zapis_pol_co_s": 0.01,
+  "biegi": [
+    {"id": "B", "h_m": 0.04, "dt_s": 1e-05, "bok_m": 0.27, "rola": "bazowy = konfiguracja K06.7 (h, Δt, strefa)"},
+    {"id": "h2", "h_m": 0.0285714285714286, "dt_s": 1e-05, "bok_m": 0.27, "rola": "oś h: h₁/1,4"},
+    {"id": "h3", "h_m": 0.0204081632653061, "dt_s": 1e-05, "bok_m": 0.27, "rola": "oś h: h₁/1,4²"},
+    {"id": "dt2", "h_m": 0.04, "dt_s": 5e-06, "bok_m": 0.27, "rola": "oś Δt: Δt₁/2"},
+    {"id": "dt3", "h_m": 0.04, "dt_s": 2.5e-06, "bok_m": 0.27, "rola": "oś Δt: Δt₁/4"},
+    {"id": "a030", "h_m": 0.04, "dt_s": 1e-05, "bok_m": 0.30, "rola": "drugi rozmiar strefy źródła (A02)"}
+  ],
+  "osie_T09": {"h": ["B", "h2", "h3"], "dt": ["B", "dt2", "dt3"]},
+  "strefa_wariant": {
+    "bok_m": 0.30,
+    "pochodzenie": {"etykieta": "publikacja nie podaje",
+                    "zalozenie": "następny bok z ciągu boki_m karty bazowej po 0,27 m (przegląd 7, R7.3: mniejszy bok wychodzi poza kartę gazu 2000 K); środek jak w karcie bazowej"}
+  },
+  "obszar_czujnika": {
+    "sciana": "plaszcz",
+    "x_m": [0.30, 0.35, 0.40, 0.45, 0.50],
+    "kat_deg": [0, 45, 90, 135, 180, 225, 270, 315],
+    "kat_definicja": "punkt = (x, R·cos θ, R·sin θ) w ramie Li; θ = 0 → +y, 90° → +z (pokrywa), 180° → −y (S5), 270° → −z",
+    "pokrywa": {"szerokosc_m": 0.29, "kat_srodka_deg": 90,
+                "cytat": {"strona": 8, "tekst": "The pressure relief cover with a size of 29 cm × 29 cm located at the top of the container"},
+                "wykluczenie": "punkty z |θ − 90°| ≤ asin(½·szerokość/R) — pod pokrywą (pokrywa niemodelowana)"},
+    "pochodzenie": {"etykieta": "publikacja nie podaje",
+                    "zalozenie": "publikacja: czujnik dp „installed on the inner wall of the container (dp), as shown in Figure 8” (s. 8); rys. 8 pokazuje dp schematycznie przy łuku, bez współrzędnych. Obszar przyjęty przez agenta: płaszcz w pasie ±0,10 m wokół płaszczyzny łuku (x = 0,4 m), pełny obwód poza pokrywą (wybór zachowawczy: rysunek sugeruje stronę −y poniżej osi, ale bez skali)"}
+  },
+  "U95_modelu": {
+    "metoda": "Monte Carlo",
+    "n_probek": 1000000,
+    "ziarno": 20261211,
+    "generator": "numpy.random.default_rng (PCG64)",
+    "rozklad": "jednostajny na [−c_i; +c_i] dla każdego składnika",
+    "korelacje": "0 — składniki wyznaczane przy zmianie jednej wielkości naraz; interakcja tylko jako obserwacja",
+    "kwantyl": 0.95
+  }
+}

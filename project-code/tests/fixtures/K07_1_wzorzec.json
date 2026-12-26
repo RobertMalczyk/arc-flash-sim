@@ -1,0 +1,37 @@
+{
+  "opis": "K07.1 wzorce (tools/wzorce_K07_1.py, bez importu arcflash)",
+  "gamma": 1.4,
+  "V_m3": 0.1,
+  "P_W": 1000.0,
+  "p0_Pa": 100000.0,
+  "N": 150,
+  "sigma_Pa": 2.0,
+  "seed": 20261209,
+  "nachylenie_Pa_na_kp_s": 3999.9999999999986,
+  "cal_syn": {
+    "kp_prawdziwe": 0.42,
+    "kp_LS": 0.41967026156224674,
+    "J_start_0_5": 264.6846246408884,
+    "J_kp_LS": 3.1169487770926065,
+    "J_granica_1_0": 13654.637275519413,
+    "J_prawdziwe": 3.1213560558468183,
+    "dp_0_1s_bez_szumu_Pa": 167.99999999999994
+  },
+  "cal_G": {
+    "kp_prawdziwe": 1.2,
+    "kp_LS": 1.1996702615622488,
+    "J_start_0_5": 19846.61342260349,
+    "J_kp_LS": 3.116948777090568,
+    "J_granica_1_0": 1619.1794068155637,
+    "J_prawdziwe": 3.1213560558468183,
+    "dp_0_1s_bez_szumu_Pa": 479.99999999999983
+  },
+  "czulosc": {
+    "cos_kp_p0": 0.8013353571006735,
+    "sigma2_do_sigma1_kp_p0": 0.3320955098559558,
+    "cos_kp_fP": 1.0,
+    "sigma2_do_sigma1_kp_fP": 0.0
+  },
+  "t_min_s": 5.4433105395181744e-05,
+  "t_max_s": 0.1
+}

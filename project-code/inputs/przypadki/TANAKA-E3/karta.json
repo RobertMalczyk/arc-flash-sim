@@ -1,0 +1,81 @@
+{
+  "schemat": "karta-E3-v1",
+  "case_id": "TANAKA-E3",
+  "family_id": "Tanaka",
+  "role": "E3 — porównanie jawne z drugim laboratorium po zamrożeniu (D03 v4, dawniej TEST); krok P9 planu v12; bez strojenia",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-14; spec. raporty/K08_2_specyfikacja.md",
+  "etykieta": "jawne, bez powiernika; agent widział dane wejściowe i referencję w tej samej publikacji",
+  "zrodlo": {"wyciag": "zrodla/Tanaka2008_wyciag.json", "pdf": "inputs/S07/ieejpes-128-12-1561.pdf",
+             "sha256_pdf": "ac94110904d05551e179b81b46aea214afcea7ce0228d649b53c813029252f74"},
+  "zamrozenie": {"manifest": "runs/ZAMROZENIE-E3-20261214T065508-035d5a14/zamrozenie_E3.json",
+                 "hash": "e58d01282e02a6226b1161532912abd6a8e1f5096be33f8ca83675dd5c9f7ea4"},
+  "rama": {
+    "id": "rama_E3", "jednostki": "m", "uklad": "prawoskretny",
+    "opis": "początek w przecięciu osi walców; x = oś walca czujnika (1,1 m), czujnik na kołnierzu x_max; z = oś walca elektrod (1,0 m)",
+    "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "publikacja nie podaje układu współrzędnych; orientacja względem grawitacji bez znaczenia (CFD bez grawitacji)",
+                    "wplyw": "0 na V i odległości; tylko zapis współrzędnych"}
+  },
+  "geometria": {
+    "ksztalt": {"wartosc": "dwa_walce_skrzyzowane", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "tab1_ksztalt"}},
+    "walec_czujnika": {
+      "L_m": {"wartosc": 1.1, "klucz_wyciagu": "L_walec_czujnika_m", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "rys1_wymiary"}},
+      "D_m": {"wartosc": 0.5, "klucz_wyciagu": "D_m", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "tab1_srednice"}},
+      "os": {"wartosc": [1.0, 0.0, 0.0], "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "definicja ramy", "wplyw": "0"}}
+    },
+    "walec_elektrod": {
+      "L_m": {"wartosc": 1.0, "klucz_wyciagu": "L_walec_elektrod_m", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "rys1_wymiary"}},
+      "D_m": {"wartosc": 0.5, "klucz_wyciagu": "D_m", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "tab1_srednice"}},
+      "os": {"wartosc": [0.0, 0.0, 1.0], "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "definicja ramy", "wplyw": "0"}}
+    },
+    "przypisanie_dlugosci": {"wartosc": "czujnik na walcu 1,1 m, elektrody na walcu 1,0 m",
+                             "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "rys1_czujnik"}},
+    "przeciecie_osi": {"wartosc": "osie prostopadłe, przecinają się w środkach długości obu walców",
+                       "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "rys. 1 jest symetryczny (przekątne przerywane przecinają się w środku); tabela 1 podaje 'Crossed cylinders' bez przesunięcia",
+                                       "wplyw": "V bez zmian, dopóki przekrój jest pełny (0); odległość czujnik–łuk = L₁/2 = 0,55 m zależy od położenia przecięcia wzdłuż walca 1,1 m"}},
+    "wymiar_wewnetrzny": {"wartosc": "wymiary z tabeli 1 traktowane jako wewnętrzne, ścianki pominięte",
+                          "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "publikacja nie podaje grubości ścianek SUS304 ani rodzaju wymiaru (jak Li K01)",
+                                          "wplyw": "przy wymiarach zewnętrznych i ściance 5 mm V maleje o 4,62% (0,3138 m³); 0,32 m³ z publikacji leży między wariantami (K7 w results)"}},
+    "pominiete": {"wartosc": "pręty elektrod Ø 20 mm, przepusty, kołnierze i czujnik nie są modelowane (obwiednia)",
+                  "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "długości prętów w komorze i kształtu przepustów publikacja nie podaje; obwiednia jak Li",
+                                  "wplyw": "pręty na całej długości walca elektrod poza przerwą: −0,091% V (R-E3-3: < 1%)"}}
+  },
+  "V_pub_m3": {"wartosc": 0.32, "klucz_wyciagu": "V_okolo_m3", "rola": "wielkość porównawcza, nie wejście modelu",
+               "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "tab1_V"}},
+  "czujnik": {
+    "kolnierz": {"wartosc": "kolnierz_x_max", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "czujnik_polozenie"}},
+    "punkt_m": {"wartosc": [0.55, 0.0, 0.0], "pochodzenie": {"etykieta": "wybór agenta",
+                "uzasadnienie": "środek kołnierza ('フランジ中央部') na osi walca 1,1 m; koniec +x zgodnie z prawą stroną rys. 1",
+                "wplyw": "wybór końca: 0 przy symetrii względem przecięcia; położenie w obrębie kołnierza → składnik położenia (R-E3-6, punkty R wokół środka kołnierza)"}},
+    "typ": {"wartosc": "tensometryczny przetwornik ciśnienia, zakres 200 kPa", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "czujnik_typ"}},
+    "zakres_Pa": {"wartosc": 200000.0, "klucz_wyciagu": "czujnik_zakres_Pa", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "czujnik_typ"}},
+    "typ_cisnienia": {"wartosc": "przyrost (ΔPRE, od ciśnienia przed łukiem)", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "czujnik_typ"}},
+    "pasmo_probkowanie": {"wartosc": null, "pochodzenie": {"etykieta": "publikacja nie podaje", "zalozenie": "brak wartości; składnik zegara a bez członu 1/f_s, tylko Δx_kol (R-E3-9)",
+                          "wplyw": "półszerokość zegara a i rozdzielczość czasowa referencji (P10/P11)"}}
+  },
+  "elektrody": {
+    "material": {"wartosc": "Cu", "klucz_wyciagu": "elektroda_material_E3", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "strzal_rys2"}},
+    "D_m": {"wartosc": 0.02, "klucz_wyciagu": "elektroda_D_m", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "tab1_elektrody"}},
+    "przerwa_m": {"wartosc": 0.05, "klucz_wyciagu": "przerwa_m", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "tab1_elektrody"}},
+    "os": {"wartosc": "oś walca 1,0 m (z)", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "konstrukcja"}},
+    "srodek_przerwy_m": {"wartosc": [0.0, 0.0, 0.0], "pochodzenie": {"etykieta": "wybór agenta",
+                         "uzasadnienie": "rys. 1: przerwa między prętami w miejscu przecięcia przekątnych; publikacja nie podaje liczby",
+                         "wplyw": "środek strefy źródła (R-E3-4); przesunięcie wzdłuż z zmienia czas dojścia fali do czujnika o ok. Δz/340 m/s"}}
+  },
+  "gaz": {"wartosc": "powietrze", "klucz_wyciagu": "gaz", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "tab1_gaz"}},
+  "gamma": {"wartosc": 1.4, "pochodzenie": {"etykieta": "publikacja nie podaje", "zalozenie": "karta gazu Li (powietrze suche, gaz doskonały, R-E3-13)", "wplyw": "jak Li; ten sam model gazu co CAL"}},
+  "R_J_kgK": {"wartosc": 287.0, "pochodzenie": {"etykieta": "publikacja nie podaje", "zalozenie": "karta gazu Li (R-E3-13)", "wplyw": "Δp od R nie zależy (0D)"}},
+  "p0_Pa": {"wartosc": 101325.0, "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "publikacja: ciśnienie atmosferyczne bez liczby (cytat p0); atmosfera wzorcowa ISO 2533 jak Li",
+            "wplyw": "Δp izochoryczne od p₀ nie zależy; ±3% p₀ zmienia T strefy w szacunku R-E3-4 pomijalnie", "cytat": "p0"}},
+  "T0_K": {"wartosc": 293.15, "pochodzenie": {"etykieta": "publikacja nie podaje", "zalozenie": "20 °C jak Li (R-E3-13)", "wplyw": "Δp izochoryczne od T₀ nie zależy; szacunek T strefy przesuwa się o ΔT₀"}},
+  "strzal": {
+    "material": {"wartosc": "Cu", "klucz_wyciagu": "elektroda_material_E3", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "strzal_rys2"}},
+    "I_rms_A": {"wartosc": 12500.0, "klucz_wyciagu": "I_rms_A_E3", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "strzal_rys2"}},
+    "czas_luku_s": {"wartosc": 0.1, "klucz_wyciagu": "czas_luku_s", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "luk"}},
+    "zero_czasu": {"wartosc": "początek przepływu prądu (通電開始時点)", "uwaga": "wspólna oś czasu wszystkich przebiegów rys. 2", "klucz_wyciagu": "zero_czasu", "pochodzenie": {"etykieta": "publikacja podaje", "cytat": "strzal_rys2"}},
+    "moc": {"wartosc": null, "pochodzenie": {"etykieta": "publikacja nie podaje", "zalozenie": "liczbowo nie; krzywa PWR i ENG rys. 2 → digitalizacja w P10 (R-E3-7)", "wplyw": "wejście modelu; P10"}}
+  },
+  "strefa": {"regula": "R-E3-4 (raporty/K08_2_zamrozenie_E3.md): sześcian o środku w środku przerwy, najmniejszy bok z ciągu z szacunkiem T ≤ 2000 K i mieszczący się w domenie; wartość w P10 z rekordem mocy",
+             "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "reguła zamrożona przed pobraniem", "wplyw": "lokalne pola i sonda; ryzyko BLOCKED reguły (spec. §2)"}},
+  "warunek_kp": {"regula": "R-E3-14: Cu, powietrze, p₀ ∈ [0,5; 2]·101325 Pa", "pola": ["elektrody.material", "gaz", "p0_Pa"],
+                 "pochodzenie": {"etykieta": "wybór agenta", "uzasadnienie": "R2.10 planu", "wplyw": "status, nie zmienia reguł"}}
+}

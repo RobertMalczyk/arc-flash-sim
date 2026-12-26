@@ -1,0 +1,45 @@
+{
+  "karta_id": "X1",
+  "pdf": "inputs/fixture_TECH/K01_5/K01_5_rysunki.pdf",
+  "sha256_pdf": "52020532799bd52540aa3aa28b9fb98a3093c3bd36292e491dd8900921620ffd",
+  "strona": 2,
+  "rysunek": "rys. 2a",
+  "obszar_pt": [
+    10.8,
+    43.2,
+    493.2,
+    309.6
+  ],
+  "osie": {
+    "x": {
+      "wielkosc": "czas",
+      "jednostka": "ms"
+    },
+    "lewa": {
+      "wielkosc": "prad",
+      "jednostka": "kA"
+    },
+    "prawa": {
+      "wielkosc": "napiecie",
+      "jednostka": "V"
+    }
+  },
+  "krzywe": [
+    {
+      "kanal_id": "SYN-X1-i",
+      "os": "lewa",
+      "kolor": "#0000ff",
+      "szerokosc_pt": 1.0,
+      "wielkosc": "prad"
+    },
+    {
+      "kanal_id": "SYN-X1-u",
+      "os": "prawa",
+      "kolor": "#008000",
+      "szerokosc_pt": 1.0,
+      "wielkosc": "napiecie"
+    }
+  ],
+  "dpi_raster": 600,
+  "opis": "Karta rysunku syntetycznego K01.5 (TECH, nie pomiar); obszar luźny wokół ramki, ramkę wyznacza narzędzie."
+}

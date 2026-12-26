@@ -1,0 +1,112 @@
+{
+  "schemat": "M18-prognoza-v1",
+  "rodzina": "SYN-T22R",
+  "przypadek": "SYN-T22R-L1",
+  "opis": "TECH: syntetyczna prognoza p_abs(t) sond V1–V4 (siatka 0,1 ms; V2 1 ms), odcinkowo liniowa, jawna; nie wynik modelu",
+  "obserwacje": [
+    {
+      "obs_id": "V1",
+      "klucz": {
+        "rodzina": "SYN-T22R",
+        "przypadek": "SYN-T22R-L1",
+        "sensor_id": "V1",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzgledne_p_ref",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_ref(t)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.25,
+          0.25,
+          0.2
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "V1.csv",
+      "sha256": "2eaadf0458907326d0185373eb3d4a49e688ffafe749f7dda58b2ea63947ce7b"
+    },
+    {
+      "obs_id": "V2",
+      "klucz": {
+        "rodzina": "SYN-T22R",
+        "przypadek": "SYN-T22R-L1",
+        "sensor_id": "V2",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzgledne_p_ref",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_ref(t)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.45,
+          0.25,
+          0.2
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "V2.csv",
+      "sha256": "47e8e2df4599ab497bed4b382087b682f82f703865f92e62518d8c4c2af7903c"
+    },
+    {
+      "obs_id": "V3",
+      "klucz": {
+        "rodzina": "SYN-T22R",
+        "przypadek": "SYN-T22R-L1",
+        "sensor_id": "V3",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzgledne_p_ref",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_ref(t)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.25,
+          0.05,
+          0.35
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "V3.csv",
+      "sha256": "471680bf4d93e51f50278df53ba81509c89e490201abbe3aca4c0af1c9d7408b"
+    },
+    {
+      "obs_id": "V4",
+      "klucz": {
+        "rodzina": "SYN-T22R",
+        "przypadek": "SYN-T22R-L1",
+        "sensor_id": "V4",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzrost_od_zaplonu",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_abs(t_zaplonu)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.1,
+          0.4,
+          0.1
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "V4.csv",
+      "sha256": "8061994da7bf877634034dabdd744f5010c9fee86b200aa6b99a252c2bad49a8"
+    }
+  ]
+}

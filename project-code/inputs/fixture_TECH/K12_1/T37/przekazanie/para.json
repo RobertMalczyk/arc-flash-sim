@@ -1,0 +1,77 @@
+{
+  "para": {
+    "nazwa": "panel_x_max",
+    "CFD": "panel_x_max",
+    "FEA": "panel_x_max"
+  },
+  "CFD": {
+    "mesh_id": "T37-REF-BOX:T37_CFD:6168c472b424f166",
+    "encja": {
+      "rodzaj": "patch",
+      "typ": "wall",
+      "n_scian": 120,
+      "n_wezlow": 75,
+      "pole_m2": 0.2,
+      "wektor_pola_m2": [
+        0.20000000000000004,
+        0.0,
+        0.0
+      ],
+      "obwiednia_m": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.4
+      ],
+      "normalna_zadana": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mesh_id": "T37-REF-BOX:T37_CFD:6168c472b424f166",
+      "pole_geo_m2": 0.2
+    }
+  },
+  "FEA": {
+    "mesh_id": "T37-REF-BOX:T37_FEA:9a0467ea38ab999b",
+    "encja": {
+      "rodzaj": "ELSET+NSET",
+      "n_elementow": 80,
+      "n_wezlow": 99,
+      "nset_n": 99,
+      "nset_rowny_wezlom": true,
+      "typy": [
+        "S4"
+      ],
+      "pole_m2": 0.2,
+      "wektor_pola_m2": [
+        0.20000000000000012,
+        0.0,
+        0.0
+      ],
+      "obwiednia_m": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.4
+      ],
+      "normalna_zadana": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mesh_id": "T37-REF-BOX:T37_FEA:9a0467ea38ab999b",
+      "pole_geo_m2": 0.2
+    }
+  },
+  "rama": {
+    "id": "REF-BOX",
+    "jednostki": "m",
+    "uklad": "prawoskretny"
+  },
+  "uwaga": "przyjęte do mapowania obciążeń (M12, K12)"
+}

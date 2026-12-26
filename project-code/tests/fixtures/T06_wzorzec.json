@@ -1,0 +1,24 @@
+{
+  "opis": "K05.2 / T06 — wzorzec liczony ręcznie (raporty/K05_2_specyfikacja.md). Czytany wyłącznie przez testy.",
+  "P_luk_W": 1000.0,
+  "okno_s": [0.0, 0.1],
+  "kp": 0.5,
+  "Q_gaz_W": 500.0,
+  "Q_gaz_J": 50.0,
+  "V_domeny_m3": 0.5,
+  "przypadki": {
+    "V010_hex": {"V_strefy_m3": 0.1, "q_v_W_m3": 5000.0, "x_m": [0.4, 0.6]},
+    "V010_tet": {"V_strefy_m3": 0.1, "q_v_W_m3": 5000.0, "x_m": [0.4, 0.6]},
+    "V030_hex": {"V_strefy_m3": 0.3, "q_v_W_m3": 1666.6666666666667, "x_m": [0.2, 0.8]},
+    "V030_tet": {"V_strefy_m3": 0.3, "q_v_W_m3": 1666.6666666666667, "x_m": [0.2, 0.8]}
+  },
+  "y_m": [0.0, 1.0],
+  "z_m": [0.0, 0.5],
+  "stosunek_q_v_010_030": 3.0,
+  "gaz": {"gamma": 1.4, "R_J_kgK": 287.0},
+  "dE_ref_J": {"0.025": 12.5, "0.05": 25.0, "0.075": 37.5, "0.1": 50.0},
+  "limit_P_E": 0.005,
+  "tol_bramki": 1e-9,
+  "kody_odmow": {"D1": "E_MOC", "D2": "E_MOC"},
+  "N_P_W": {"N1a": 50.0, "N1b": 150.0, "N2": 1500.0, "N3": 50000.0}
+}

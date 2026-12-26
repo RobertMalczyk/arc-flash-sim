@@ -1,0 +1,12 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    location    "0";
+    object      U;
+}
+
+dimensions      [0 1 -1 0 0 0 0];
+internalField   uniform (0 0 0);
+boundaryField { kolnierz_x_max { type noSlip; } kolnierz_x_min { type noSlip; } kolnierz_z_max { type noSlip; } kolnierz_z_min { type noSlip; } plaszcz { type noSlip; } }

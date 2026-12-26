@@ -1,0 +1,12 @@
+{
+ "opis": "K13.1 (T14) wspornik sprężysty — karta TECH agenta (wybór geometrii, siatki i obciążenia; raporty/K13_1_specyfikacja.md)",
+ "rola": "TECH (wzorzec analityczny, nie dane panelu)",
+ "case_id": "K13.1-WSPORNIK",
+ "geometria": {"L_m": 1.0, "b_m": 0.03, "h_m": 0.02, "uwagi": "oś x, utwierdzenie x = 0, koniec x = L; przekrój y ∈ [−b/2; b/2], z ∈ [−h/2; h/2]"},
+ "siatka": {"typ": "C3D8I", "n_x": 40, "n_y": 2, "n_z": 2, "gradacja_x": 1.2, "uwagi": "x_i = L·(i/n_x)^gradacja_x"},
+ "material": {"karta": "inputs/fixture_TECH/T38/stal.json", "nazwa_ccx": "STAL_TECH", "z_plastycznoscia": false},
+ "podpory": {"nset": "UTWIERDZENIE", "dof": [1, 2, 3]},
+ "obciazenie": {"F_N": 100.0, "dof": 3, "znak": -1, "nset": "KONIEC", "t_s": 1.0, "rozklad": "równo na węzły NSET"},
+ "odczyt": {"nset": "PUNKT", "skladowa": "u_z", "dof": 3, "male_u_L": 0.01},
+ "drgania": {"n_postaci": 4}
+}

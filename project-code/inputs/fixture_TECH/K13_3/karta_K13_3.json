@@ -1,0 +1,37 @@
+{
+ "opis": "K13.3 (T46) pręt z pełnym cyklem T15 w dwóch fazach z restartem CCX, dynamika bezpośrednia — karta TECH agenta (raporty/K13_3_specyfikacja.md)",
+ "rola": "TECH (wzorzec analityczny T15 + odczyt niezależny eksportu FRD → VTU/PVD, nie dane panelu)",
+ "case_id": "K13.3-PRET",
+ "jednostki": {"dlugosc": "m", "sila": "N", "naprezenie": "Pa", "czas": "s", "masa": "kg"},
+ "geometria": {"L_m": 0.2, "b_m": 0.010, "h_m": 0.012, "uwagi": "jak K13.2: oś x, podparcie x = 0, koniec x = L"},
+ "siatka": {"typ": "C3D8", "n_x": 8, "n_y": 1, "n_z": 1, "gradacja_x": 1.2, "uwagi": "x_i = L·(i/n_x)^gradacja_x (jak K13.2)"},
+ "material": {"karta": "inputs/fixture_TECH/K13_2/stal_idealna.json", "nazwa_ccx": "STAL_TECH"},
+ "podparcie": [
+  {"nset": "PODSTAWA", "dof": [1]},
+  {"nset": "O", "dof": [2, 3]},
+  {"nset": "OY", "dof": [3]},
+  {"nset": "OZ", "dof": [2]}
+ ],
+ "czas": {"t0": "początek rampy obciążenia (TECH: brak zapłonu)", "dt_s": 1e-05, "zapis_co": 5,
+          "uwagi": "*DYNAMIC, DIRECT ze stałym Δt; ok. 16 przyrostów na okres pierwszej postaci osiowej T1 = 4L/c ≈ 1,58e-4 s"},
+ "fazy": [
+  {"faza": 1, "kroki": [
+    {"krok": "obciazanie", "sterowanie": "przemieszczenie", "nset": "KONIEC", "dof": 1, "u_m": 9.2e-4, "czas_s": 0.002, "rampa": "kosinus"},
+    {"krok": "cofniecie", "sterowanie": "przemieszczenie", "cofniecie_ulamek_eps_y": 0.1, "czas_s": 0.0005, "rampa": "kosinus",
+     "uwagi": "sprężyste cofnięcie o 0,1·(σy/E)·L przed zwolnieniem (K13.2 uzupełnienie 1)"}
+  ]},
+  {"faza": 2, "restart": true, "kroki": [
+    {"krok": "zwolnienie", "sterowanie": "sila_z_reakcji", "nset": "KONIEC", "czas_s": 0.006, "czas_rampy_s": 0.002, "rampa": "kosinus",
+     "limit_przyrostow": 100000, "uwagi": "więz końca → *CLOAD = RF węzłów KONIEC z końca fazy 1 × amplituda 1 → 0; potem bez obciążenia (uspokojenie)"}
+  ]}
+ ],
+ "stan_koncowy": {"okno_s": 0.001, "min_klatek": 10, "tol_rozrzut_skali_eps": 0.005, "tol_F_skali": 0.01,
+                  "uwagi": "progi ustalone w specyfikacji przed kodem"},
+ "odczyt": {"nset": "PUNKT", "skladowa": "u_x", "dof": 1},
+ "pola": [
+  {"frd": "DISP", "skladowe": 3},
+  {"frd": "VELO", "skladowe": 3},
+  {"frd": "STRESS", "skladowe": 6},
+  {"frd": "PE", "skladowe": 1, "uwagi": "CCX 2.22 zapisuje w .frd skalar PEEQ (ostrzeżenie w logu), nie tensor PE"}
+ ]
+}

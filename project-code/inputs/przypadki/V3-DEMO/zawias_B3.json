@@ -1,0 +1,25 @@
+{
+  "opis": "Karta zawiasu V3 (M11, K15.3b): klapa dachowa przedziału łuku b × L = 0,6 × 0,5 m, płyta stalowa 3 mm, oś na krawędzi przedniej (+x), otwarcie +z",
+  "rola": "TECH V3 (pokaz techniczny, D01 v2)",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-14; spec. raporty/K15_3b_specyfikacja.md §2",
+  "J_kgm2": 0.58875,
+  "b_m": 0.6,
+  "L_m": 0.5,
+  "A_panelu_m2": 0.3,
+  "r_c_m": 0.25,
+  "prog": {"wartosc": 10000.0, "jednostka": "Pa", "odniesienie": "roznica_stron"},
+  "theta_max_rad": 1.2,
+  "zwolniony_na_starcie": false,
+  "theta0_rad": 0.0,
+  "omega0_rad_s": 0.0,
+  "tarcie_Nm": 0.0,
+  "sprezyna_Nm_rad": 0.0,
+  "ciezar_Nm": 0.0,
+  "pochodzenie": {
+    "b_m, L_m": {"etykieta": "wybór agenta (karta demo, pole klapa)"},
+    "J_kgm2": {"etykieta": "wybór agenta", "uzasadnienie": "płyta stalowa 0,6 × 0,5 × 0,003 m, ρ 7850 kg/m³ (materiał panelu karty demo): m = 7,065 kg, J = m·L²/3 względem krawędzi", "wplyw": "czas otwarcia ∝ √J (2,5 mm: J 0,4906, czas ×0,913)"},
+    "prog": {"etykieta": "wybór agenta", "uzasadnienie": "wartość karty TECH K10.1/K10.2 (pętla M11/M12 zweryfikowana T12, skala reszty r_p = próg); z karty (0D zamkniętej obudowy, nie z CFD K15.3a) próg przy ok. 39,6 ms, w połowie łuku 80 ms", "wplyw": "zmiana progu o x% przesuwa zwolnienie o ok. x%"},
+    "theta_max_rad": {"etykieta": "wybór agenta", "uzasadnienie": "ogranicznik przed pionem jak K10.2; powyżej nasycenia A_geo 0,5628 rad", "wplyw": "tylko chwila kontaktu i θ(t); A na ograniczniku = A_max"},
+    "ciezar_Nm": {"etykieta": "zakres M11 (0)", "wplyw": "pominięty moment ciężaru m·g·L/2 = 17,3 N·m = 2,3% momentu przy progu (750 N·m)"}
+  }
+}

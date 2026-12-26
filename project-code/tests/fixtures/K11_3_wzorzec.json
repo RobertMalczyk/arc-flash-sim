@@ -1,0 +1,151 @@
+{
+  "prog_kata_deg": 2.0,
+  "U95_ms": 0.5,
+  "limit": {
+    "min_ms": 2.0,
+    "okresy": 2
+  },
+  "okno_ms": [
+    0,
+    100
+  ],
+  "t_zaplonu_s": 0.01,
+  "EXP": {
+    "O1": {
+      "t_pred_ms": 6.0,
+      "t_ref_ms": 7.1,
+      "h_pred_ms": 0.1,
+      "h_ref_ms": 0.5,
+      "limit_ms": 2.0,
+      "dt_ms": -1.1,
+      "e_ms": 1.1,
+      "przedzial_ms": [
+        0.6,
+        1.6
+      ],
+      "werdykt": "PASS",
+      "kod": null
+    },
+    "O2": {
+      "t_pred_ms": 6.0,
+      "t_ref_ms": 11.1,
+      "h_pred_ms": 0.1,
+      "h_ref_ms": 0.5,
+      "limit_ms": 2.0,
+      "dt_ms": -5.1,
+      "e_ms": 5.1,
+      "przedzial_ms": [
+        4.6,
+        5.6
+      ],
+      "werdykt": "FAIL",
+      "kod": null
+    },
+    "O3": {
+      "t_pred_ms": 7.0,
+      "t_ref_ms": 10.833333333333334,
+      "h_pred_ms": 0.1,
+      "h_ref_ms": 2.5,
+      "limit_ms": 5.0,
+      "dt_ms": -3.8333333333333335,
+      "e_ms": 3.8333333333333335,
+      "przedzial_ms": [
+        3.3333333333333335,
+        4.333333333333333
+      ],
+      "werdykt": "PASS",
+      "kod": null
+    },
+    "O4": {
+      "t_pred_ms": 10.5,
+      "t_ref_ms": 8.666666666666666,
+      "h_pred_ms": 0.1,
+      "h_ref_ms": 0.4,
+      "limit_ms": 2.0,
+      "dt_ms": 1.8333333333333333,
+      "e_ms": 1.8333333333333333,
+      "przedzial_ms": [
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "werdykt": "BLOCKED",
+      "kod": "E_PRZEDZIAL"
+    },
+    "O5": {
+      "t_pred_ms": 6.0,
+      "t_ref_ms": 5.666666666666667,
+      "h_pred_ms": 0.1,
+      "h_ref_ms": 0.5,
+      "limit_ms": 2.0,
+      "dt_ms": 0.3333333333333333,
+      "e_ms": 0.3333333333333333,
+      "przedzial_ms": [
+        -0.16666666666666666,
+        0.8333333333333334
+      ],
+      "werdykt": "PASS",
+      "kod": null
+    },
+    "O6": {
+      "t_pred_ms": null,
+      "t_ref_ms": 7.1,
+      "h_pred_ms": null,
+      "h_ref_ms": 0.5,
+      "limit_ms": null,
+      "dt_ms": null,
+      "e_ms": null,
+      "werdykt": "BLOCKED",
+      "kod": "E_BRAK_PRZEKROCZENIA",
+      "strona": "prognoza"
+    },
+    "O7": {
+      "t_pred_ms": 6.0,
+      "t_ref_ms": null,
+      "h_pred_ms": 0.1,
+      "h_ref_ms": null,
+      "limit_ms": null,
+      "dt_ms": null,
+      "e_ms": null,
+      "werdykt": "BLOCKED",
+      "kod": "E_BRAK_PRZEKROCZENIA",
+      "strona": "referencja"
+    }
+  },
+  "kontrole": {
+    "O3_pierwsza_probka": {
+      "e_ms": 5.5,
+      "werdykt": "BLOCKED"
+    },
+    "O3_limit_2ms": "FAIL",
+    "O4_okres_max_w_oknie": {
+      "h_ms": 1.5,
+      "limit_ms": 3.0,
+      "werdykt": "PASS"
+    },
+    "O5_ostatnie": {
+      "t_ref_ms": 16.0,
+      "e_ms": 10.0,
+      "werdykt": "FAIL"
+    },
+    "O1_od_poczatku_serii": {
+      "t_ref_ms": -5.5,
+      "e_ms": 11.5,
+      "werdykt": "FAIL"
+    },
+    "O7_bez_konca_okna": {
+      "t_ref_ms": 105.0,
+      "e_ms": 99.0,
+      "werdykt": "FAIL"
+    }
+  },
+  "S": {
+    "P1": {
+      "T22": "FAIL",
+      "impuls_e_pp": 22.33009708737864
+    },
+    "O1": {
+      "T23": "PASS"
+    }
+  },
+  "zrodlo": "Katalog T23, plan „Uwolnienie klapy (T23)”, D02 v1, raporty/K11_3_specyfikacja.md (wybory 1–8, wierzchołki, siatki, tabela ręczna)"
+}

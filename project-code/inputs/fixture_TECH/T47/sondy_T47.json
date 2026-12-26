@@ -1,0 +1,237 @@
+{
+ "case_id": "T47-SONDY",
+ "role": "TECH",
+ "revision": 1,
+ "uwaga": "karta TECH agenta (K06.4: T16 + T47, sondy wirtualne M14); pole liniowe VTK syntetyczne (tools/gen_T47.py), sondy CFD i 0D z zapisanych przebiegów K06.3 i K04.2 (tylko odczyt); raporty/K06_4_specyfikacja.md",
+ "rama_siatki": "siatka",
+ "ramy": {
+  "siatka": {
+   "origin_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osie": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "vessel_local": {
+   "origin_m": [
+    0.5,
+    0.1,
+    0.05
+   ],
+   "osie": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "rama_panelu": {
+   "origin_m": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "osie": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "nosniki": {
+  "pole_vtk": {
+   "rodzaj": "vtk_pvd",
+   "zrodlo": "inputs/fixture_TECH/T47/pole_liniowe",
+   "pvd": "pole.pvd",
+   "pole": "p",
+   "wielkosc": "p",
+   "jednostka": "Pa",
+   "typ_cisnienia": "absolutne",
+   "chwile_s": [
+    0.0,
+    0.001,
+    0.002
+   ],
+   "t_zaplonu_s": 0.0,
+   "opis": "pole CFD (syntetyczne TECH, VTK XML, wartości w węzłach)",
+   "platy": {
+    "plat_y0": {
+     "os": "y",
+     "wartosc_m": 0.0,
+     "normalna": [
+      0.0,
+      -1.0,
+      0.0
+     ]
+    },
+    "panel_x_max": {
+     "os": "x",
+     "wartosc_m": 1.0,
+     "normalna": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "probes_K063": {
+   "rodzaj": "openfoam_probes",
+   "zrodlo": "runs/K06.3-20261207T180745-9e0b99d2/cfd/plus/case",
+   "pole": "p",
+   "wielkosc": "p",
+   "jednostka": "Pa",
+   "typ_cisnienia": "absolutne",
+   "opis": "OpenFOAM v2312 probes (interpolationScheme cell), K06.3 bieg plus"
+  },
+  "zerod_K042": {
+   "rodzaj": "zerod_serie",
+   "zrodlo": "runs/K04.2-20261207T081719-99e19082/biegi/REF-BOX-0D-20261207T081720832369-d45b465b-6a64/0D",
+   "plik": "serie_gaz.csv",
+   "wielkosc": "p_abs_Pa",
+   "jednostka": "Pa",
+   "typ_cisnienia": "absolutne",
+   "opis": "M09 0D REF-BOX, K04.2 bieg główny"
+  },
+  "historia_M12": {
+   "rodzaj": "historia_M12",
+   "zrodlo": null,
+   "opis": "przyjęta historia kąta M12 (V2); w V1 brak"
+  }
+ },
+ "sondy": [
+  {
+   "sensor_id": "P-01",
+   "typ_obserwacji": "wartosc_lokalna",
+   "nosnik": "pole_vtk",
+   "frame_id": "vessel_local",
+   "xyz_m": [
+    -0.25,
+    -0.015,
+    -0.015
+   ],
+   "typ_cisnienia": "absolutne"
+  },
+  {
+   "sensor_id": "P-02",
+   "typ_obserwacji": "wartosc_lokalna",
+   "nosnik": "pole_vtk",
+   "frame_id": "vessel_local",
+   "xyz_m": [
+    0.12,
+    0.03,
+    0.02
+   ],
+   "typ_cisnienia": "przyrost"
+  },
+  {
+   "sensor_id": "P-03",
+   "typ_obserwacji": "wartosc_lokalna",
+   "nosnik": "pole_vtk",
+   "frame_id": "rama_panelu",
+   "xyz_m": [
+    0.115,
+    0.163,
+    0.022
+   ],
+   "typ_cisnienia": "absolutne"
+  },
+  {
+   "sensor_id": "WALL-01",
+   "typ_obserwacji": "srednia_powierzchniowa",
+   "nosnik": "pole_vtk",
+   "plat": "plat_y0",
+   "typ_cisnienia": "absolutne"
+  },
+  {
+   "sensor_id": "WALL-02",
+   "typ_obserwacji": "srednia_powierzchniowa",
+   "nosnik": "pole_vtk",
+   "plat": "panel_x_max",
+   "typ_cisnienia": "absolutne"
+  },
+  {
+   "sensor_id": "ANG-01",
+   "typ_obserwacji": "kat_zawiasu",
+   "nosnik": "historia_M12",
+   "wielkosc": "theta",
+   "jednostka": "rad",
+   "chwile_s": [
+    0.0,
+    0.001,
+    0.002
+   ]
+  },
+  {
+   "sensor_id": "CH-01",
+   "typ_obserwacji": "srednia_komory",
+   "nosnik": "zerod_K042",
+   "region": "gaz",
+   "typ_cisnienia": "absolutne"
+  },
+  {
+   "sensor_id": "S_A",
+   "typ_obserwacji": "wartosc_lokalna",
+   "nosnik": "probes_K063",
+   "frame_id": "siatka",
+   "xyz_m": [
+    1.505,
+    0.005,
+    0.005
+   ],
+   "typ_cisnienia": "absolutne"
+  },
+  {
+   "sensor_id": "S_B",
+   "typ_obserwacji": "wartosc_lokalna",
+   "nosnik": "probes_K063",
+   "frame_id": "siatka",
+   "xyz_m": [
+    2.505,
+    0.005,
+    0.005
+   ],
+   "typ_cisnienia": "absolutne"
+  }
+ ]
+}

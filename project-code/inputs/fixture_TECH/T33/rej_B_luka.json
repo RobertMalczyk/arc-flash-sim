@@ -1,0 +1,11 @@
+{
+  "charakter": "TECH syntetyczny (K03.1, T33), nie pomiar",
+  "generator": "tools/gen_T33.py",
+  "rejestrator": "REJ-B",
+  "zegar": "B",
+  "kanal": "dp_Pa",
+  "jednostka": "Pa",
+  "port": "SONDA-TECH-1",
+  "t_znacznik_lok_s": 3600.03,
+  "fs_nom_Hz": 2500.0
+}

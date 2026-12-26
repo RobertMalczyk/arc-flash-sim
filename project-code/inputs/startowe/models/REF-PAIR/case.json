@@ -1,0 +1,26 @@
+{
+  "case_id": "REF-PAIR",
+  "family_id": "synthetic-pair",
+  "role": "TECH",
+  "model": "two rigid adiabatic lumped chambers; same ideal gas",
+  "volumes_m3": [
+    0.1,
+    0.1
+  ],
+  "p_abs_Pa": [
+    120000,
+    100000
+  ],
+  "initial_T_K": [
+    300,
+    300
+  ],
+  "gamma": 1.4,
+  "R_J_kgK": 287.0,
+  "port_area_m2": 0.001,
+  "Cd": 0.8,
+  "initial_action": "open port at t=0",
+  "external_heat_J": 0,
+  "external_mass_kg": 0,
+  "reference": "long-time equilibrium only; no reference transient"
+}

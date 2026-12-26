@@ -1,0 +1,41 @@
+{
+ "material": "stal_S2_TECH",
+ "rola": "TECH (karta syntetyczna, nie dane panelu)",
+ "rodzaj": "stal_izotropowa",
+ "zakres_T_K": [
+  273.15,
+  373.15
+ ],
+ "E": {
+  "wartosc": 200
+ },
+ "nu": {
+  "wartosc": 0.3,
+  "jednostka": "-"
+ },
+ "rho": {
+  "wartosc": 7850,
+  "jednostka": "kg/m3"
+ },
+ "krzywa_plastyczna": {
+  "kolumny": [
+   "sigma",
+   "eps_pl"
+  ],
+  "jednostka_sigma": "MPa",
+  "punkty": [
+   [
+    250,
+    0.0
+   ],
+   [
+    300,
+    0.05
+   ]
+  ]
+ },
+ "pochodzenie": {
+  "E, nu": "Katalog T38 (E 200 GPa, ν 0,3)",
+  "rho, krzywa, zakres_T": "wybór agenta, karta syntetyczna TECH (σy 250 MPa, wzmocnienie liniowe H 1 GPa)"
+ }
+}

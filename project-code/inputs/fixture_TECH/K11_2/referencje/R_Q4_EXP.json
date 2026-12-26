@@ -1,0 +1,44 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_Q4_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T22",
+    "przypadek": "SYN-T22-L1",
+    "sensor_id": "Q4",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzrost_od_zaplonu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_Q4_EXP.csv",
+  "sha256": "1fd17fbb25f412243169e6d2ddee51c1720ddfd140a665b7092c02cf660244f2",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_2.py)",
+  "uwaga": "podciśnienie, zero między próbkami: impuls BLOCKED"
+}

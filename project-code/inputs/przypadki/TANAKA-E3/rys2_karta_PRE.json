@@ -1,0 +1,27 @@
+{
+  "schemat": "karta-rys-raster-PRE-v1",
+  "rysunek": "Tanaka 2008, rys. 2 (Fig. 2 Example of measurement waveforms), strzał Cu 12,5 kA — panel szósty ΔPRE",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-14, sesja e5e66d4b; spec. raporty/K08_4_specyfikacja.md §5",
+  "etykieta": "jawne, bez powiernika (D03 v4); karta zbudowana po wpisie predykcja_zamrozona (K08.4, 2026-12-14T17:38:31+01:00), wyłącznie z geometrii osi, etykiet i napisów",
+  "karta_osi_x": {"plik": "inputs/przypadki/TANAKA-E3/rys2_karta.json", "sha256": "868dbb93c437117b1993b28541760161644502d43a2f99e6067902fc0a3f6dd3"},
+  "panel": {
+    "kanal_id": "TANAKA-E3-dPRE",
+    "rola": "referencja",
+    "wielkosc": "cisnienie",
+    "jednostka": "kPa",
+    "etykieta_osi": "ΔPRE [kPa]",
+    "wiersze_px": [998, 1150],
+    "kolumny_px": [165, 870],
+    "szerokosc_linii_px": 5,
+    "etykiety_y": [
+      {"wartosc": 150.0, "wiersz_px": 1026.5},
+      {"wartosc": 100.0, "wiersz_px": 1065.5},
+      {"wartosc": 50.0, "wiersz_px": 1104.5},
+      {"wartosc": 0.0, "wiersz_px": 1143.5}
+    ],
+    "strefy_px": [{"opis": "napis Pressure-rise", "obszar": [251, 1012, 476, 1043]}],
+    "uciecie": "przedzialy",
+    "uciecie_pochodzenie": "v2 (17:4x, po przebiegu roboczym O z odmową E_POZA_RAMKA ścieżki A): panel ΔPRE kończy się na dolnej ramce rysunku (wiersze 1151–1152); ślad tuż po zapłonie (kolumny 303–316) i kreska osi czasu przy zerze (293–297, zlana ze śladem) dochodzą do ramki — wartości poniżej ramki są ucięte. Deklaracja istniejącego mechanizmu metody (digit_raster R4, K01.6: kolumny ucięte ± szerokość linii wyłączone ze ścieżki A jako luka). v1 (wpis 17:40:22) miała uciecie = null — przeoczenie agenta przy budowie karty.",
+    "pochodzenie": "panel 6 rys. 2 (ΔPRE = przyrost od ciśnienia przed łukiem). Pomiar skryptem (scratchpad k084/karta_PRE/pomiar.py) na obrazie xref 5: oś Y w kolumnach 132–134, wiersze 996–1152; dolna ramka rysunku w wierszach 1151–1152 (poza panelem: wiersz końcowy 1150); wiersz początkowy 998 (pod osią Y, nad pierwszą etykietą 1014). Etykiety 150/100/50/0: środek grupy wierszy tekstu w kolumnach 60–128 (tytuł osi ΔPRE [kPa] w kolumnach 14–47 wyłączony); podziałki w kolumnach 140–155 w wierszach 1026–1027, 1065–1066, 1104–1105 (zero zlane ze śladem 1142–1146). Kolumny jak pozostałe panele karty K08.3 (wspólna oś czasu). Grubość śladu przed t = 0: mediana 5 px (kolumny 170–285). Napis Pressure-rise: obwiednia składowych [254, 1015, 473, 1040] + 3 px."
+  }
+}

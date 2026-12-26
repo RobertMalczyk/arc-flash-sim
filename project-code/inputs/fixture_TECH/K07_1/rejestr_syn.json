@@ -1,0 +1,33 @@
+{
+  "wersja": 1,
+  "opis": "Rejestr syntetyczny K07.1 (TECH): dane wygenerowane tools/wzorce_K07_1.py, nie pomiar.",
+  "role_dozwolone_dla_budujacego": [
+    "CAL",
+    "DEV"
+  ],
+  "role_tylko_powiernik": [
+    "TEST",
+    "HOLD"
+  ],
+  "rodziny": [
+    {
+      "family_id": "SYN-K07.1",
+      "rodzic": null,
+      "publikacje": [],
+      "eksperymenty": [
+        {
+          "exp_id": "SYN-CAL-1",
+          "rola": "CAL",
+          "plik": "cal_syn.csv"
+        },
+        {
+          "exp_id": "SYN-CAL-G",
+          "rola": "CAL",
+          "plik": "cal_G.csv"
+        }
+      ],
+      "ujawnienie": "syntetyczna, znana agentowi budującemu",
+      "uwagi": "TECH"
+    }
+  ]
+}

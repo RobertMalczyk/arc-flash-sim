@@ -1,0 +1,76 @@
+{
+  "charakter": "TECH syntetyczny (K04.1, T03/T39), nie pomiar",
+  "wartosci": {
+    "ATM": {
+      "wartosc": 100,
+      "jednostka": "kPa",
+      "typ": "absolutne",
+      "zrodlo": "otoczenie 100 kPa abs (Katalog T39)"
+    },
+    "K1_p0": {
+      "wartosc": 160,
+      "jednostka": "kPa",
+      "typ": "absolutne",
+      "t_s": 0.0,
+      "zrodlo": "p₀ komory 160 kPa abs (Katalog T39)"
+    },
+    "K1_p": {
+      "wartosc": 175,
+      "jednostka": "kPa",
+      "typ": "absolutne",
+      "t_s": 0.05,
+      "zrodlo": "p(t) komory 175 kPa abs (Katalog T39)"
+    },
+    "K2_p": {
+      "wartosc": 165,
+      "jednostka": "kPa",
+      "typ": "absolutne",
+      "t_s": 0.05,
+      "zrodlo": "sąsiednia komora 165 kPa abs (Katalog T39)"
+    }
+  },
+  "temperatury": {},
+  "regiony": {
+    "otoczenie": {
+      "p": "ATM"
+    },
+    "K1": {
+      "p": "K1_p",
+      "p0": "K1_p0",
+      "otoczenie": "otoczenie"
+    },
+    "K2": {
+      "p": "K2_p"
+    }
+  },
+  "sciany": {
+    "S12": {
+      "plus": "K1",
+      "minus": "K2",
+      "normalna": [
+        1,
+        0,
+        0
+      ]
+    },
+    "S21": {
+      "plus": "K2",
+      "minus": "K1",
+      "normalna": [
+        -1,
+        0,
+        0
+      ]
+    }
+  },
+  "progi": {
+    "PROG_K1": {
+      "wartosc": 70,
+      "jednostka": "kPa",
+      "typ": "wzgledem_otoczenia",
+      "odniesienie": "ATM",
+      "zrodlo": "próg klapy TECH",
+      "region": "K1"
+    }
+  }
+}

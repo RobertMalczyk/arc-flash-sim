@@ -1,0 +1,20 @@
+{
+ "id": "WIZ-01.2",
+ "uwaga": "wykresy TECH max T i max Δp(t) z kursorem chwili klatki, z danych CFD przebiegu odebranego (D-WIZ01 v2 A); kryteria raporty/WIZ01_2_specyfikacja.md; zakresy osi to zakres wyświetlania, nie kryterium",
+ "zrodlo": {"run_id": "K06.2-20261207T171917-67aaa76f", "bieg": "h3_dt3", "case_rel": "cfd/h3_dt3/case",
+            "karta_mocy_rel": "karta_mocy/power_puls.csv", "karta_rel": "karta_mocy/case.json",
+            "opis_biegu": "tet, 30 335 kom., Δt 6,25 µs"},
+ "kursor": {"klatka_run_id": "WIZ-01.1-20261208T080849-f0baed35"},
+ "t_zaplonu_s": 0.0,
+ "wykresy": [
+  {"id": "T", "sensor_id": "MAX_T", "pole": "T", "typ_cisnienia": null, "dzielnik": 1.0, "jednostka": "K",
+   "skala_y": [299.5, 306.5], "tytul_osi": "max T (K)", "etykieta": "max T w zapisie", "barwa": [0.12, 0.25, 0.60]},
+  {"id": "dp", "sensor_id": "MAX_DP", "pole": "p", "typ_cisnienia": "przyrost", "dzielnik": 1000.0, "jednostka": "kPa",
+   "skala_y": [-0.02, 0.40], "tytul_osi": "max Δp = p − p0 (kPa)", "etykieta": "max Δp w zapisie", "barwa": [0.12, 0.25, 0.60]}
+ ],
+ "os_t_ms": [-0.2, 10.2],
+ "barwa_kursora": [0.85, 0.10, 0.10],
+ "marker": {"styl": 4, "rozmiar": 12},
+ "rozdzielczosc": [1920, 600],
+ "pvbatch": "/opt/paraview-6.2.1/bin/pvbatch"
+}

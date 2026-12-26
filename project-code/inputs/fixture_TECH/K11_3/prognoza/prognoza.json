@@ -1,0 +1,197 @@
+{
+  "schemat": "M18-prognoza-v1",
+  "rodzina": "SYN-T23",
+  "przypadek": "SYN-T23-L1",
+  "opis": "TECH: syntetyczna prognoza kąta klapy θ(t) [rad] O1–O7 (siatka 0,1 ms), odcinkowo liniowa, jawna; nie wynik modelu",
+  "obserwacje": [
+    {
+      "obs_id": "O1",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "KLAPA-O1",
+        "wielkosc": "theta",
+        "typ_cisnienia": "nie_dotyczy",
+        "typ_obserwacji": "kat_zawiasu",
+        "odniesienie": "pozycja_zamknieta",
+        "jednostka": "rad",
+        "frame_id": "KLAPA",
+        "xyz_rama_m": [
+          0.5,
+          0.25,
+          0.4
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ],
+        "prog_kata_deg": 2.0
+      },
+      "plik": "O1.csv",
+      "sha256": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1"
+    },
+    {
+      "obs_id": "O2",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "KLAPA-O2",
+        "wielkosc": "theta",
+        "typ_cisnienia": "nie_dotyczy",
+        "typ_obserwacji": "kat_zawiasu",
+        "odniesienie": "pozycja_zamknieta",
+        "jednostka": "rad",
+        "frame_id": "KLAPA",
+        "xyz_rama_m": [
+          0.5,
+          0.25,
+          0.4
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ],
+        "prog_kata_deg": 2.0
+      },
+      "plik": "O2.csv",
+      "sha256": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1"
+    },
+    {
+      "obs_id": "O3",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "KLAPA-O3",
+        "wielkosc": "theta",
+        "typ_cisnienia": "nie_dotyczy",
+        "typ_obserwacji": "kat_zawiasu",
+        "odniesienie": "pozycja_zamknieta",
+        "jednostka": "rad",
+        "frame_id": "KLAPA",
+        "xyz_rama_m": [
+          0.5,
+          0.25,
+          0.4
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ],
+        "prog_kata_deg": 2.0
+      },
+      "plik": "O3.csv",
+      "sha256": "7ed1fe7978d422a84dd2272f2d9e40dc99acf296671e1b6b322b22c28abd786f"
+    },
+    {
+      "obs_id": "O4",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "KLAPA-O4",
+        "wielkosc": "theta",
+        "typ_cisnienia": "nie_dotyczy",
+        "typ_obserwacji": "kat_zawiasu",
+        "odniesienie": "pozycja_zamknieta",
+        "jednostka": "rad",
+        "frame_id": "KLAPA",
+        "xyz_rama_m": [
+          0.5,
+          0.25,
+          0.4
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ],
+        "prog_kata_deg": 2.0
+      },
+      "plik": "O4.csv",
+      "sha256": "37749d34426788f9cb1a30db0634ef68ae77300dbbdb16c777ad4c1b960fae30"
+    },
+    {
+      "obs_id": "O5",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "KLAPA-O5",
+        "wielkosc": "theta",
+        "typ_cisnienia": "nie_dotyczy",
+        "typ_obserwacji": "kat_zawiasu",
+        "odniesienie": "pozycja_zamknieta",
+        "jednostka": "rad",
+        "frame_id": "KLAPA",
+        "xyz_rama_m": [
+          0.5,
+          0.25,
+          0.4
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ],
+        "prog_kata_deg": 2.0
+      },
+      "plik": "O5.csv",
+      "sha256": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1"
+    },
+    {
+      "obs_id": "O6",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "KLAPA-O6",
+        "wielkosc": "theta",
+        "typ_cisnienia": "nie_dotyczy",
+        "typ_obserwacji": "kat_zawiasu",
+        "odniesienie": "pozycja_zamknieta",
+        "jednostka": "rad",
+        "frame_id": "KLAPA",
+        "xyz_rama_m": [
+          0.5,
+          0.25,
+          0.4
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ],
+        "prog_kata_deg": 2.0
+      },
+      "plik": "O6.csv",
+      "sha256": "c3c69a9cc86c28f41f6f43b5e063e81cfa96c0c01863b75ba888a2719612f0d2"
+    },
+    {
+      "obs_id": "O7",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "KLAPA-O7",
+        "wielkosc": "theta",
+        "typ_cisnienia": "nie_dotyczy",
+        "typ_obserwacji": "kat_zawiasu",
+        "odniesienie": "pozycja_zamknieta",
+        "jednostka": "rad",
+        "frame_id": "KLAPA",
+        "xyz_rama_m": [
+          0.5,
+          0.25,
+          0.4
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ],
+        "prog_kata_deg": 2.0
+      },
+      "plik": "O7.csv",
+      "sha256": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1"
+    }
+  ]
+}

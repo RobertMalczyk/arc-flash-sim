@@ -1,0 +1,236 @@
+{
+  "limit_pp": 15.0,
+  "U95_pp": 2.0,
+  "skala_min": {
+    "pik_dp": 1000,
+    "impuls_dp": 20,
+    "nrmse": 1000
+  },
+  "okno_ms": [
+    0,
+    100
+  ],
+  "t_zaplonu_s": 0.01,
+  "EXP": {
+    "Q1": {
+      "pik_dp": {
+        "wart_pred": 42000.0,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 2000.0,
+        "e_pp_bez_skali": 5.0,
+        "e_pp": 5.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "impuls_dp": {
+        "wart_pred": 1260.0,
+        "wart_ref": 1200.0,
+        "mianownik": 1200.0,
+        "blad_bezwzgl": 60.0,
+        "e_pp_bez_skali": 5.0,
+        "e_pp": 5.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 894.4271909999159,
+        "e_pp_bez_skali": 2.23606797749979,
+        "e_pp": 2.23606797749979,
+        "werdykt": "PASS",
+        "kod": null
+      }
+    },
+    "Q2": {
+      "pik_dp": {
+        "wart_pred": 40000.0,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 0.0,
+        "e_pp_bez_skali": 0.0,
+        "e_pp": 0.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "impuls_dp": {
+        "wart_pred": 800.0,
+        "wart_ref": 1030.0,
+        "mianownik": 1030.0,
+        "blad_bezwzgl": -230.0,
+        "e_pp_bez_skali": 22.33009708737864,
+        "e_pp": 22.33009708737864,
+        "werdykt": "FAIL",
+        "kod": null
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 3011.090610836324,
+        "e_pp_bez_skali": 7.52772652709081,
+        "e_pp": 7.52772652709081,
+        "werdykt": "PASS",
+        "kod": null
+      }
+    },
+    "Q3": {
+      "pik_dp": {
+        "wart_pred": 40000.0,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 0.0,
+        "e_pp_bez_skali": 0.0,
+        "e_pp": 0.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "impuls_dp": {
+        "wart_pred": 800.0,
+        "wart_ref": 800.0,
+        "mianownik": 800.0,
+        "blad_bezwzgl": 0.0,
+        "e_pp_bez_skali": 0.0,
+        "e_pp": 0.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 9050.966799187809,
+        "e_pp_bez_skali": 22.627416997969522,
+        "e_pp": 22.627416997969522,
+        "werdykt": "FAIL",
+        "kod": null
+      }
+    },
+    "Q4": {
+      "pik_dp": {
+        "wart_pred": 40000.0,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 0.0,
+        "e_pp_bez_skali": 0.0,
+        "e_pp": 0.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "impuls_dp": {
+        "wart_pred": 1233.3333333333333,
+        "wart_ref": 1066.6666666666667,
+        "mianownik": 1066.6666666666667,
+        "blad_bezwzgl": 166.66666666666666,
+        "e_pp_bez_skali": 15.625,
+        "e_pp": 15.625,
+        "werdykt": "BLOCKED",
+        "kod": "E_PRZEDZIAL"
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 48000.0,
+        "mianownik": 48000.0,
+        "blad_bezwzgl": 4092.2691341927484,
+        "e_pp_bez_skali": 8.525560696234892,
+        "e_pp": 8.525560696234892,
+        "werdykt": "PASS",
+        "kod": null
+      }
+    },
+    "Q5": {
+      "pik_dp": {
+        "wart_pred": 90.0,
+        "wart_ref": 60.0,
+        "mianownik": 60.0,
+        "blad_bezwzgl": 30.0,
+        "e_pp_bez_skali": 50.0,
+        "e_pp": null,
+        "werdykt": "BLOCKED",
+        "kod": "E_SKALA"
+      },
+      "impuls_dp": {
+        "wart_pred": 2.7,
+        "wart_ref": 1.8,
+        "mianownik": 1.8,
+        "blad_bezwzgl": 0.9,
+        "e_pp_bez_skali": 50.0,
+        "e_pp": null,
+        "werdykt": "BLOCKED",
+        "kod": "E_SKALA"
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 60.0,
+        "mianownik": 60.0,
+        "blad_bezwzgl": 13.416407864998739,
+        "e_pp_bez_skali": 22.360679774997898,
+        "e_pp": null,
+        "werdykt": "BLOCKED",
+        "kod": "E_SKALA"
+      }
+    }
+  },
+  "NUM": {
+    "Q1": {
+      "pik_dp": {
+        "wart_pred": 42000.0,
+        "wart_ref": 40384.61538461538,
+        "mianownik": 40384.61538461538,
+        "blad_bezwzgl": 1615.3846153846155,
+        "e_pp_bez_skali": 4.0,
+        "e_pp": 4.0,
+        "werdykt": "PASS",
+        "kod": null
+      }
+    }
+  },
+  "lacznie": {
+    "Q1": {
+      "werdykt": "PASS",
+      "kod": null
+    },
+    "Q2": {
+      "werdykt": "FAIL",
+      "kod": null
+    },
+    "Q3": {
+      "werdykt": "FAIL",
+      "kod": null
+    },
+    "Q4": {
+      "werdykt": "BLOCKED",
+      "kod": "E_PRZEDZIAL"
+    },
+    "Q5": {
+      "werdykt": "BLOCKED",
+      "kod": "E_SKALA"
+    }
+  },
+  "kontrole": {
+    "Q4_impuls_bez_obciecia_e_pp": 16.666666666666668,
+    "Q4_impuls_bez_obciecia_Pas": [
+      1120.0,
+      960.0
+    ],
+    "Q4_nrmse_mianownik_max_e_pp": 10.230672835481872,
+    "Q5_bez_skali_e_pp": {
+      "pik_dp": 50.0,
+      "impuls_dp": 50.0,
+      "nrmse": 22.360679774997898
+    },
+    "reka": {
+      "Q1/pik_dp": 5.0,
+      "Q1/impuls_dp": 5.0,
+      "Q1/nrmse": 2.236068,
+      "Q2/impuls_dp": 22.330097,
+      "Q2/nrmse": 7.527727,
+      "Q3/nrmse": 22.627417,
+      "Q4/impuls_dp": 15.625,
+      "Q4/nrmse": 8.525561
+    }
+  },
+  "zrodlo": "Katalog T22, plan s. 9–10, D02 v1, raporty/K11_2_specyfikacja.md (wierzchołki, wybory 1–7, tabela ręczna)"
+}

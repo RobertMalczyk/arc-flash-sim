@@ -1,0 +1,38 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_O2_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T23",
+    "przypadek": "SYN-T23-L1",
+    "sensor_id": "KLAPA-O2",
+    "wielkosc": "theta",
+    "typ_cisnienia": "nie_dotyczy",
+    "typ_obserwacji": "kat_zawiasu",
+    "odniesienie": "pozycja_zamknieta",
+    "jednostka": "rad",
+    "frame_id": "KLAPA",
+    "xyz_rama_m": [
+      0.5,
+      0.25,
+      0.4
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ],
+    "prog_kata_deg": 2.0
+  },
+  "metryki": {
+    "t_otw": {
+      "U95_ms": 0.5
+    }
+  },
+  "definicja_ruchu": "kąt od pozycji zamkniętej; pierwsze przekroczenie progu interpolantu liniowego próbek",
+  "rejestracja": "kamera 2 kHz",
+  "plik": "R_O2_EXP.csv",
+  "sha256": "32d5c971b362c2fa88aae3c4f0a7d89efea021e7a604a732b0a6b538263ab4f7",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_3.py)",
+  "uwaga": "FAIL (Δt 5,1 ms)"
+}

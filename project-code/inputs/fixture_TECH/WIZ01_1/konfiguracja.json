@@ -1,0 +1,20 @@
+{
+ "id": "WIZ-01.1",
+ "uwaga": "klatka statyczna TECH z danych CFD przebiegu odebranego (D-WIZ01 v2 A); kryteria raporty/WIZ01_1_specyfikacja.md; skale barw to zakres wyświetlania (cały bieg h3_dt3 0–10 ms), nie kryterium",
+ "zrodlo": {"run_id": "K06.2-20261207T171917-67aaa76f", "bieg": "h3_dt3", "case_rel": "cfd/h3_dt3/case",
+            "karta_mocy_rel": "karta_mocy/power_puls.csv", "karta_rel": "karta_mocy/case.json",
+            "opis_biegu": "tet, 30 335 kom., Δt 6,25 µs"},
+ "chwila_s": 0.001,
+ "strefa": "strefa_luku",
+ "przekroj": {"origin_m": [0.25, 0.25, 0.2], "normal": [0.0, 1.0, 0.0], "opis": "y = 0,25 m"},
+ "widoki": [
+  {"id": "T", "tablica": "T", "skala": [300.0, 306.0], "jednostka": "K", "tytul_skali": "T (K)", "format": "{:.1f}"},
+  {"id": "dp", "tablica": "dp_kPa", "skala": [0.0, 0.4], "jednostka": "kPa", "tytul_skali": "Δp = p − p0 (kPa)", "format": "{:.2f}"}
+ ],
+ "paleta": "Viridis",
+ "poziomy": 256,
+ "rozdzielczosc": [1920, 1080],
+ "kamera": {"focal": [0.25, 0.25, 0.18], "position": [0.25, -2.0, 0.18], "viewup": [0.0, 0.0, 1.0], "parallel_scale": 0.37},
+ "n_punktow_kontrolnych": 60,
+ "pvbatch": "/opt/paraview-6.2.1/bin/pvbatch"
+}

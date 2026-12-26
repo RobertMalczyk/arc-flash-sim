@@ -1,0 +1,17 @@
+{
+  "id": "S07",
+  "opis": "S. Tanaka, T. Miyagi, T. Ohtaka, M. Iwata, T. Amakawa, Y. Goda (2008). アークによる密閉容器内圧力上昇に及ぼす電極材質の影響 (Influence of Electrode Material on Pressure-rise due to Arc in a Closed Chamber). IEEJ Trans. Power and Energy 128(12), 1561-1568",
+  "plik": "inputs/S07/ieejpes-128-12-1561.pdf",
+  "sha256": "ac94110904d05551e179b81b46aea214afcea7ce0228d649b53c813029252f74",
+  "rozmiar_B": 1274368,
+  "url": "https://www.jstage.jst.go.jp/article/ieejpes/128/12/128_12_1561/_pdf",
+  "strona_artykulu": "https://www.jstage.jst.go.jp/article/ieejpes/128/12/128_12_1561/_article/-char/ja",
+  "wydawca": "IEEJ (J-STAGE), swobodnie dostępny PDF, HTTP 200 application/pdf",
+  "pobrano": {"start": "2026-12-14T06:55:41+01:00", "koniec": "2026-12-14T06:55:59+01:00", "zrodlo_czasu": "date -Iseconds przed i po curl"},
+  "zamrozenie": {"wpis_praca_ai": "2026-12-14T06:55:19+01:00", "rodzaj": "zamrozenie_przed_E3",
+                 "manifest": "runs/ZAMROZENIE-E3-20261214T065508-035d5a14/zamrozenie_E3.json",
+                 "sha256_manifestu": "a45aaa4af03b5e1719f772dfe501b39dfcbe545fc32d940a6e6aa5315dd5b7f6"},
+  "jezyk": "japoński (streszczenie angielskie); wersja angielska: Electrical Engineering in Japan 174(4) 9-18 (2011), DOI 10.1002/eej.21071, niepobrana",
+  "etykieta": "jawne, bez powiernika; agent widział dane wejściowe i referencję w tej samej publikacji (D03 v4)",
+  "kopia": "plik skopiowany bajtowo (cp) z katalogu pobrania w scratchpad; SHA-256 kopii = SHA-256 pobrania"
+}

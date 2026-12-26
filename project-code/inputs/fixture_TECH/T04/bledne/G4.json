@@ -1,0 +1,46 @@
+{
+ "material": "gaz_G4_TECH",
+ "rodzaj": "gaz_doskonaly_mieszanina",
+ "M_g_mol": 28.96,
+ "R_J_kgK": 287.10160973756905,
+ "zakres_T_K": [
+  300.0,
+  500.0
+ ],
+ "tablica": {
+  "T": {
+   "jednostka": "K",
+   "wartosci": [
+    300.0,
+    400.0,
+    500.0
+   ]
+  },
+  "cp": {
+   "jednostka": "kJ/(kg K)",
+   "wartosci": [
+    1.005,
+    1.014,
+    1.03
+   ]
+  },
+  "h": {
+   "jednostka": "J/kg",
+   "wartosci": [
+    1700.0,
+    102000.0,
+    204000.0
+   ]
+  }
+ },
+ "transport": {
+  "mu": {
+   "wartosc": 1.8e-05,
+   "jednostka": "Pa s"
+  },
+  "Pr": {
+   "wartosc": 0.7,
+   "jednostka": "-"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "zrodlo": "rachunek ręczny (K05.3, raporty/K05_3_specyfikacja.md); tylko warstwa testów",
+  "T02": {
+    "r_m": 0.25, "L_m": 0.5, "os_xy_m": [0.3, 0.3],
+    "V_m3": 0.09817477042468103,
+    "A_dno_m2": 0.19634954084936207,
+    "A_pokrywa_m2": 0.19634954084936207,
+    "A_sciana_boczna_m2": 0.7853981633974483,
+    "limit_V": 0.01, "limit_A": 0.01,
+    "siatki": ["T02_h050", "T02_h035", "T02_h025"],
+    "grupy_scian": {"dno": [0, 0, -1], "pokrywa": [0, 0, 1], "sciana_boczna": "promieniowa"},
+    "grupa_objetosci": "gaz",
+    "GD_kody": ["E_BRAK_ENCJI", "E_SIEROTA"]
+  },
+  "T37": {
+    "A_panel_m2": 0.2, "normalna": [1, 0, 0], "x_panel_m": 0.5,
+    "V_strefy_m3": 0.02, "V_domeny_m3": 0.1,
+    "FEA_n_elementow": 80, "FEA_n_wezlow": 99,
+    "limit_A": 0.01,
+    "encje_CFD": ["strefa_luku", "gaz_poza_strefa", "panel_x_max", "sciany"],
+    "D_kody": {"D1": ["E_BRAK_ENCJI"], "D2": ["E_MESH_ID"], "D3": ["E_MESH_ID"], "D4": ["E_BRAK_ENCJI", "E_SIEROTA"],
+               "D5": ["E_SIEROTA"], "D6": ["E_ORIENTACJA"], "D7": ["E_POLE"]},
+    "P_kody": {"P1": ["E_TAGI_ROZLACZNE"], "P2": ["E_TAGI_ROZLACZNE"]},
+    "W_kod": "E_PUSTA_STREFA"
+  },
+  "T18": {"U6_kod": "E_TAGI_ROZLACZNE", "U6_status": "BLOCKED", "wymagane": 8}
+}

@@ -1,0 +1,23 @@
+{
+  "generator": "tools/gen_K11_1.py",
+  "pliki": {
+    "prognoza/P1.csv": "0d5127062d39b2f5536206a308efff85a7d56a6e20e163f621617b56d1579121",
+    "prognoza/P2.csv": "f032ccf5538686b01cc4e31834f78e457b8e91ea4c2ffbf0380a18067972aba7",
+    "prognoza/P3.csv": "5624d49759b0e485d2982a9527e5c6c3ba949722b48943a960d0e0e74e285f01",
+    "prognoza/P4.csv": "be8ba359f87c1ea55709c378854738d8c4176743fc7841aa52b82898a4590542",
+    "prognoza/prognoza.json": "bf06a29ac33883ebe68a5e0b3bb1e19a874fd9b1e48eb7040758cb2425d182d7",
+    "prognoza/freeze.json": "7494fe1c6ce9ffcf2820518767481a324485b88a4daf8fd857fa541bf6ae9ce3",
+    "referencje/R_P1_EXP.csv": "224466ad006dba9ee55c741a8ae92266622b7af08dcaa24e3b4a3af68d564574",
+    "referencje/R_P1_EXP.json": "466f7052dd806dc95e017ea3576ad2030de839bbcde6eb0511ecbc837cfcb446",
+    "referencje/R_P1_WABIK.csv": "a809b628002b9d8290a2dcda6ec7a18a5a7577b7268d9886fc5e35a1787241b9",
+    "referencje/R_P1_WABIK.json": "f3edf4c9265519764d27b0092900e5dfd90d97cb26954908d19db987c9b2e1fd",
+    "referencje/R_P2_EXP.csv": "6ee4c2a858356fc59f223cc7402575662f38ad7b5d5aec3a7ad3a24fe6804740",
+    "referencje/R_P2_EXP.json": "8756e718c9292051bd8de6af456754b14be2aa912b5860efe29c5ce6bbc4b87d",
+    "referencje/R_P3_EXP.csv": "83d9c00441bf6db8d0f002caec574334be56422319e296e0a54b766d1b332a57",
+    "referencje/R_P3_EXP.json": "3092f29e1b3813a11975b8df2540272b0a74bc8c583e65481387b0b9f8f87e1b",
+    "referencje/R_P3_NUM.csv": "f5ff39cb3bf071d0bd4d293807c6702c60bd1d2677a2d02a0cce8cd1cca84cde",
+    "referencje/R_P3_NUM.json": "05afbbb3a040831a3ee7e69249602c55588dc582becb61dcedd89b73a4aae272",
+    "referencje/R_P4_NUM.csv": "189359cd38f1f68a92c596e7e785576743827031534ff574db81787bcfbe05ec",
+    "referencje/R_P4_NUM.json": "f5ae7c293e0565f3ad91f99895d4b36bc452797bfbf8326cd0010646a7ad8d7f"
+  }
+}

@@ -1,0 +1,13 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      p;
+}
+// K05.1 M10 arcflash/cfd.py — plik wygenerowany
+
+dimensions      [1 -1 -2 0 0 0 0];
+internalField   uniform 100000.0;
+boundaryField { panel_x_max { type zeroGradient; } sciany { type zeroGradient; } }

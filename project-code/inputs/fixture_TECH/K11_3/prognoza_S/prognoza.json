@@ -1,0 +1,61 @@
+{
+  "schemat": "M18-prognoza-v1",
+  "rodzina": "SYN-T23",
+  "przypadek": "SYN-T23-L1",
+  "opis": "TECH: pakiet S: ciśnienie P1 (Δp jak Q2 K11.2) i kąt O1; statusy T22 i T23 osobno",
+  "obserwacje": [
+    {
+      "obs_id": "P1",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "P1",
+        "wielkosc": "p",
+        "typ_cisnienia": "wzrost_od_zaplonu",
+        "typ_obserwacji": "wartosc_lokalna",
+        "odniesienie": "p_abs(t_zaplonu)",
+        "jednostka": "Pa",
+        "frame_id": "REF-BOX",
+        "xyz_rama_m": [
+          0.45,
+          0.25,
+          0.2
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ]
+      },
+      "plik": "P1.csv",
+      "sha256": "50c5111d2bf299caefddccf564ad92b97ee842afd776b76cec3979480abac477"
+    },
+    {
+      "obs_id": "O1",
+      "klucz": {
+        "rodzina": "SYN-T23",
+        "przypadek": "SYN-T23-L1",
+        "sensor_id": "KLAPA-O1",
+        "wielkosc": "theta",
+        "typ_cisnienia": "nie_dotyczy",
+        "typ_obserwacji": "kat_zawiasu",
+        "odniesienie": "pozycja_zamknieta",
+        "jednostka": "rad",
+        "frame_id": "KLAPA",
+        "xyz_rama_m": [
+          0.5,
+          0.25,
+          0.4
+        ],
+        "t_zaplonu_s": 0.01,
+        "okno_s": [
+          0.0,
+          0.1
+        ],
+        "prog_kata_deg": 2.0
+      },
+      "plik": "O1.csv",
+      "sha256": "15c70dd194ca16be84b14da10cc34576908af3e3778a82607184574afe9fc2b1"
+    }
+  ]
+}

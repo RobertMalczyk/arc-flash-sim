@@ -1,0 +1,64 @@
+{
+ "case_id": "K09_2-D",
+ "role": "TECH",
+ "cel": "zamknięty port: φ = 0, stałość",
+ "uwaga": "karta TECH agenta (K09.2): geometria, siatka, krok i okno dobrane przez agenta; gaz i stan z karty_gazu",
+ "karta_gazu": "inputs/fixture_TECH/K09_1/case_zamkniety.json",
+ "komory": [
+  {
+   "id": "komora_1",
+   "origin_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dims_m": [
+    0.5,
+    0.5,
+    0.4
+   ],
+   "gradacja_x": 0.5
+  },
+  {
+   "id": "komora_2",
+   "origin_m": [
+    0.6,
+    0.0,
+    0.0
+   ],
+   "dims_m": [
+    0.5,
+    0.5,
+    0.4
+   ],
+   "gradacja_x": 2.0
+  }
+ ],
+ "port": {
+  "id": "port_12",
+  "platy": {
+   "komora_1": "port_1",
+   "komora_2": "port_2"
+  },
+  "bok_m": 0.1,
+  "srodek_yz_m": [
+   0.25,
+   0.2
+  ]
+ },
+ "siatka": {
+  "h_m": 0.05,
+  "n_x": 10
+ },
+ "cfd": {
+  "dt_s": 5e-05,
+  "kroki_odcinka": 5,
+  "zapis_pol_co_s": 0.005,
+  "n_outer": 10,
+  "okno_s": [
+   0.0,
+   0.02
+  ]
+ },
+ "solver": "rhoPimpleFoam (OpenFOAM v2312), szablon inputs/fixture_TECH/T41/szablon, R_u = cfd.RU_SOLVERA"
+}

@@ -1,0 +1,33 @@
+{
+  "schemat": "M18-referencja-v1",
+  "ref_id": "R_P2_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T51",
+    "przypadek": "SYN-T51-L1",
+    "sensor_id": "P2",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzrost_od_zaplonu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.45,
+      0.25,
+      0.2
+    ],
+    "t_zaplonu_s": 0.0,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryka": "pik_dp",
+  "U95_pp": 2.0,
+  "skala_min_Pa": 1000.0,
+  "plik": "R_P2_EXP.csv",
+  "sha256": "6ee4c2a858356fc59f223cc7402575662f38ad7b5d5aec3a7ad3a24fe6804740",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_1.py)",
+  "uwaga": "Katalog T51: błąd 20% (niedoszacowanie); punkt 1,3·A po oknie"
+}

@@ -1,0 +1,63 @@
+{
+ "opis": "K13.4 karta TECH (agent): panel x_max REF-BOX jako płyta stalowa 3 mm w CCX; obciążenie z pola ściennego K06.1 łańcuchem K12.3 (M04 → M10 → M06 → M12 → M13) na siatce konstrukcyjnej FEA_S; raporty/K13_4_specyfikacja.md",
+ "karta_wlasciciela": "inputs/startowe/models/REF-BOX/case.json",
+ "karta_K12_3": "inputs/fixture_TECH/K12_3/karta_K12_3.json",
+ "karta_stali": "inputs/fixture_TECH/T38/stal.json",
+ "material_ccx": "STAL_TECH",
+ "siatka_konstrukcji": {
+  "case_id": "K13.4-PANEL",
+  "id": "FEA_S_S4_40x32",
+  "typ": "S4",
+  "n_y": 40,
+  "n_z": 32,
+  "wezly_od": 300001,
+  "elementy_od": 700001,
+  "uzasadnienie": "rozpoznanie DEV zbieżności (spec. K13.4): S4 40×32 −0,09% u, −0,02% f₁ wobec płyty SS; FEA_B 10×8 −33% / +21%"
+ },
+ "podpory": {
+  "rodzaj": "brzeg",
+  "dof": [
+   1,
+   2,
+   3
+  ],
+  "opis": "brzeg płata (topologia), DOF 1–3 = swobodne podparcie powłoki CCX"
+ },
+ "punkt": {
+  "opis": "środek panelu z wymiarów karty REF-BOX",
+  "skladowa": "u_x"
+ },
+ "czestosc": {
+  "n_postaci": 4
+ },
+ "pola": [
+  {
+   "frd": "DISP",
+   "skladowe": 3
+  },
+  {
+   "frd": "STRESS",
+   "skladowe": 6
+  }
+ ],
+ "jednostki": {
+  "dlugosc": "m",
+  "sila": "N",
+  "naprezenie": "Pa",
+  "czas": "s",
+  "masa": "kg"
+ },
+ "czas": {
+  "t0": "zapłon (znacznik tabeli źródła K06.1 = 0 s)",
+  "rodzaj": "statyka liniowa w krokach: koniec kroku k = t_k siatki FEA"
+ },
+ "pochodzenie_K12_3": {
+  "przebieg": "runs/K12.3-20261209T124046-e56ebb1c",
+  "przypadek": "P_B",
+  "sha256": {
+   "sily.csv": "ad59fc08e54521ee57e4369d297c26e606045ed731bb39ebfaecb07bfc28eaa6",
+   "obciazenie_amp.inp": "d1230e3a3d956434e841b088588237b4f9e5e15a69de3bdc16999c1ef914f99a",
+   "obciazenie_cload.inp": "dc3c84cb999fa41e166d9e9f857670942a0abce82d4cab45cc6314ee5cf2db65"
+  }
+ }
+}

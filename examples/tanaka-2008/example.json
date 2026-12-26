@@ -1,0 +1,11 @@
+{
+  "name": "Tanaka et al. 2008, crossed cylinders",
+  "role": "test on new data",
+  "kp": 0.5329397750805427,
+  "zone_volume_m3": 0.04287499999999998,
+  "end_time_s": 0.1401,
+  "compare_until_s": 0.1401,
+  "chamber_volume_m3": 0.329,
+  "reference": "reference/sensor.csv",
+  "reference_kind": "measurement"
+}

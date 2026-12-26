@@ -1,0 +1,14 @@
+{
+  "id": "S08",
+  "opis": "G. Taylor, A.D. Putorti Jr., C. LaFleur i in. (2021). Report on High Energy Arcing Fault Experiments: Experimental Results from Medium Voltage Electrical Enclosures. NIST TN 2188 (RIL 2021-10, SAND2021-12049 R)",
+  "doi": "10.6028/NIST.TN.2188",
+  "plik": "inputs/S08/NIST.TN.2188.pdf",
+  "sha256": "a7f04b4ddead132c3bd58f8d9ecb7feecb9fc2896a51b146b4dfb2bbc93fefae",
+  "rozmiar_B": 86574651,
+  "strony_pdf": 286,
+  "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2188.pdf",
+  "wydawca": "NIST (nvlpubs.nist.gov), publikacja rządowa swobodnie dostępna, HTTP 200 application/pdf",
+  "pobrano": {"start": "2026-12-14T10:58:00+01:00", "koniec": "2026-12-14T10:58:30+01:00", "zrodlo_czasu": "date -Iseconds przed i po curl"},
+  "etykieta": "jawne, bez powiernika (D03 v4); E5 = próba 2-19 (plan s. 3)",
+  "kopia": "plik skopiowany bajtowo (cp) z katalogu pobrania w scratchpad; SHA-256 kopii = SHA-256 pobrania"
+}

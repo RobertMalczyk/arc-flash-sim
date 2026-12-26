@@ -1,0 +1,11 @@
+{
+  "techniczny": true,
+  "zrodlo": "zapisany ręcznie z raporty/K02_4_specyfikacja.md, niezależnie od arcflash/monitor.py",
+  "liczniki": {"tokeny": 200, "tokeny_wej": 140, "tokeny_wyj": 60, "zdarzenia_unikalne": 4, "duplikaty_usuniete": 1,
+               "interwencje": 1, "minuty_czlowieka": 5, "core_h": 2, "czas_ai_s": 75},
+  "koszty_XTS": {
+    "M1": {"tokeny": 1.32, "cpu": 1.00, "razem": 2.32},
+    "M2": {"tokeny": 1.32, "cpu": "nieustalony", "razem": "nieustalony", "razem_czesc_znana": 1.32},
+    "M3": {"tokeny": 1.32, "cpu": 0.0, "razem": 1.32}
+  }
+}

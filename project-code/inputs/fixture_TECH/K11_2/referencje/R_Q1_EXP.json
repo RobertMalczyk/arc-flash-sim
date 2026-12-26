@@ -1,0 +1,44 @@
+{
+  "schemat": "M18-referencja-v2",
+  "ref_id": "R_Q1_EXP",
+  "etykieta": "EXP",
+  "klucz": {
+    "rodzina": "SYN-T22",
+    "przypadek": "SYN-T22-L1",
+    "sensor_id": "Q1",
+    "wielkosc": "p",
+    "typ_cisnienia": "wzrost_od_zaplonu",
+    "typ_obserwacji": "wartosc_lokalna",
+    "odniesienie": "p_abs(t_zaplonu)",
+    "jednostka": "Pa",
+    "frame_id": "REF-BOX",
+    "xyz_rama_m": [
+      0.25,
+      0.25,
+      0.2
+    ],
+    "t_zaplonu_s": 0.01,
+    "okno_s": [
+      0.0,
+      0.1
+    ]
+  },
+  "metryki": {
+    "pik_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    },
+    "impuls_dp": {
+      "U95_pp": 2.0,
+      "skala_min": 20.0
+    },
+    "nrmse": {
+      "U95_pp": 2.0,
+      "skala_min": 1000.0
+    }
+  },
+  "plik": "R_Q1_EXP.csv",
+  "sha256": "b83422fbb5c65bfb7976aa5e45afa4bd5c7e03ebc755bfba0f7122bf26acc216",
+  "zrodlo": "syntetyczna TECH, jawna (tools/gen_K11_2.py)",
+  "uwaga": "wszystkie metryki PASS; dryf −500 Pa przed zapłonem; szpilka 52 kPa po oknie"
+}

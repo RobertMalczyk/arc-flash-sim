@@ -1,0 +1,314 @@
+{
+  "limit_pp": 15.0,
+  "U95_pp": 2.0,
+  "skala_min": {
+    "pik_dp": 1000,
+    "impuls_dp": 20,
+    "nrmse": 1000
+  },
+  "okno_ms": [
+    0,
+    100
+  ],
+  "t_zaplonu_s": 0.01,
+  "PB_Pa": 99300.0,
+  "EXP": {
+    "V1": {
+      "pik_dp": {
+        "wart_pred": 42000.0,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 2000.0,
+        "e_pp_bez_skali": 5.0,
+        "e_pp": 5.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "impuls_dp": {
+        "wart_pred": 1260.0,
+        "wart_ref": 1200.0,
+        "mianownik": 1200.0,
+        "blad_bezwzgl": 60.0,
+        "e_pp_bez_skali": 5.0,
+        "e_pp": 5.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 894.4271909999159,
+        "e_pp_bez_skali": 2.23606797749979,
+        "e_pp": 2.23606797749979,
+        "werdykt": "PASS",
+        "kod": null
+      }
+    },
+    "V2": {
+      "pik_dp": {
+        "wart_pred": 50950.0,
+        "wart_ref": 49000.0,
+        "mianownik": 49000.0,
+        "blad_bezwzgl": 1950.0,
+        "e_pp_bez_skali": 3.979591836734694,
+        "e_pp": 3.979591836734694,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "impuls_dp": {
+        "wart_pred": 843.0,
+        "wart_ref": 803.0,
+        "mianownik": 803.0,
+        "blad_bezwzgl": 40.0,
+        "e_pp_bez_skali": 4.981320049813201,
+        "e_pp": 4.981320049813201,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 49000.0,
+        "mianownik": 49000.0,
+        "blad_bezwzgl": 730.2967433402215,
+        "e_pp_bez_skali": 1.4904015170208602,
+        "e_pp": 1.4904015170208602,
+        "werdykt": "PASS",
+        "kod": null
+      }
+    },
+    "V3": {
+      "pik_dp": {
+        "wart_pred": 40000.0,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 0.0,
+        "e_pp_bez_skali": 0.0,
+        "e_pp": 0.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "impuls_dp": {
+        "wart_pred": 1142.857142857143,
+        "wart_ref": 1200.0,
+        "mianownik": 1200.0,
+        "blad_bezwzgl": -57.142857142857146,
+        "e_pp_bez_skali": 4.761904761904762,
+        "e_pp": 4.761904761904762,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 9237.604307034011,
+        "e_pp_bez_skali": 23.094010767585026,
+        "e_pp": 23.094010767585026,
+        "werdykt": "FAIL",
+        "kod": null
+      }
+    },
+    "V4": {
+      "pik_dp": {
+        "wart_pred": 42000.0,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 2000.0,
+        "e_pp_bez_skali": 5.0,
+        "e_pp": 5.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "impuls_dp": {
+        "wart_pred": 1260.0,
+        "wart_ref": 1200.0,
+        "mianownik": 1200.0,
+        "blad_bezwzgl": 60.0,
+        "e_pp_bez_skali": 5.0,
+        "e_pp": 5.0,
+        "werdykt": "PASS",
+        "kod": null
+      },
+      "nrmse": {
+        "wart_pred": null,
+        "wart_ref": 40000.0,
+        "mianownik": 40000.0,
+        "blad_bezwzgl": 894.4271909999159,
+        "e_pp_bez_skali": 2.23606797749979,
+        "e_pp": 2.23606797749979,
+        "werdykt": "PASS",
+        "kod": null
+      }
+    }
+  },
+  "NUM": {
+    "V1": {
+      "pik_dp": {
+        "wart_pred": 42000.0,
+        "wart_ref": 40384.61538461538,
+        "mianownik": 40384.61538461538,
+        "blad_bezwzgl": 1615.3846153846155,
+        "e_pp_bez_skali": 4.0,
+        "e_pp": 4.0,
+        "werdykt": "PASS",
+        "kod": null
+      }
+    }
+  },
+  "lacznie": {
+    "V1": {
+      "werdykt": "PASS",
+      "kod": null
+    },
+    "V2": {
+      "werdykt": "PASS",
+      "kod": null
+    },
+    "V3": {
+      "werdykt": "FAIL",
+      "kod": null
+    },
+    "V4": {
+      "werdykt": "PASS",
+      "kod": null
+    }
+  },
+  "kontrole": {
+    "V1_wzrost": {
+      "pik_dp": {
+        "e_pp": 5.0,
+        "werdykt": "PASS"
+      },
+      "impuls_dp": {
+        "e_pp": 32.5,
+        "werdykt": "FAIL"
+      },
+      "nrmse": {
+        "e_pp": 11.096170510586074,
+        "werdykt": "PASS"
+      },
+      "lacznie": "FAIL"
+    },
+    "V3_wzrost_obie": {
+      "pik_dp": {
+        "e_pp": 0.0,
+        "werdykt": "PASS"
+      },
+      "impuls_dp": {
+        "e_pp": 34.78260869565217,
+        "werdykt": "FAIL"
+      },
+      "nrmse": {
+        "e_pp": 23.094010767585026,
+        "werdykt": "FAIL"
+      },
+      "lacznie": "FAIL"
+    },
+    "V1_pref_stale_tz": {
+      "pik_dp": {
+        "e_pp": 5.0,
+        "werdykt": "PASS"
+      },
+      "impuls_dp": {
+        "e_pp": 32.5,
+        "werdykt": "FAIL"
+      },
+      "nrmse": {
+        "e_pp": 11.096170510586074,
+        "werdykt": "PASS"
+      },
+      "lacznie": "FAIL"
+    },
+    "V3_pref_stale_tz": {
+      "pik_dp": {
+        "e_pp": 0.0,
+        "werdykt": "PASS"
+      },
+      "impuls_dp": {
+        "e_pp": 34.78260869565217,
+        "werdykt": "FAIL"
+      },
+      "nrmse": {
+        "e_pp": 23.094010767585026,
+        "werdykt": "FAIL"
+      },
+      "lacznie": "FAIL"
+    },
+    "V2_bez_sumy_siatek": {
+      "pik_dp": {
+        "e_pp": 14.285714285714286,
+        "werdykt": "BLOCKED"
+      },
+      "impuls_dp": {
+        "e_pp": 4.60772104607721,
+        "werdykt": "PASS"
+      },
+      "nrmse": {
+        "e_pp": 1.6021816307974248,
+        "werdykt": "PASS"
+      },
+      "lacznie": "BLOCKED"
+    },
+    "V3_ref_bez_odjecia": {
+      "pik_dp": {
+        "e_pp": 71.28499641062456,
+        "werdykt": "FAIL"
+      },
+      "impuls_dp": {
+        "e_pp": 90.29008374802767,
+        "werdykt": "FAIL"
+      },
+      "nrmse": {
+        "e_pp": 282.22224546150386,
+        "werdykt": "FAIL"
+      },
+      "lacznie": "FAIL"
+    },
+    "V3_pref_z_prognozy": {
+      "pik_dp": {
+        "e_pp": 0.0,
+        "werdykt": "PASS"
+      },
+      "impuls_dp": {
+        "e_pp": 0.0,
+        "werdykt": "PASS"
+      },
+      "nrmse": {
+        "e_pp": 0.0,
+        "werdykt": "PASS"
+      },
+      "lacznie": "PASS"
+    },
+    "V1_znak_odwrotny": {
+      "pik_dp": {
+        "e_pp": 100.0,
+        "werdykt": "FAIL"
+      },
+      "impuls_dp": {
+        "e_pp": 100.0,
+        "werdykt": "FAIL"
+      },
+      "nrmse": {
+        "e_pp": 91.67878707749138,
+        "werdykt": "FAIL"
+      },
+      "lacznie": "FAIL"
+    },
+    "reka": {
+      "V1/pik_dp": 5.0,
+      "V1/impuls_dp": 5.0,
+      "V1/nrmse": 2.236068,
+      "V2/pik_dp": 3.979592,
+      "V2/impuls_dp": 4.98132,
+      "V2/nrmse": 1.490402,
+      "V3/pik_dp": 0.0,
+      "V3/impuls_dp": 4.761905,
+      "V3/nrmse": 23.094011,
+      "V4/pik_dp": 5.0,
+      "V4/impuls_dp": 5.0,
+      "V4/nrmse": 2.236068
+    }
+  },
+  "zrodlo": "Katalog T22, plan s. 9–10, D02 v1, raporty/K11_4_specyfikacja.md (wierzchołki, wybory 1–6, tabela ręczna)"
+}

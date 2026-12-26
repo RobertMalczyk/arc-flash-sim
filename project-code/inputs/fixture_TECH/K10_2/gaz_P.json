@@ -1,0 +1,27 @@
+{
+ "case_id": "K10_2-P-gaz",
+ "family_id": "synthetic-pair-TECH",
+ "role": "TECH",
+ "model": "two rigid adiabatic lumped chambers; same ideal gas",
+ "volumes_m3": [
+  0.1,
+  0.1
+ ],
+ "p_abs_Pa": [
+  100000.0,
+  100000.0
+ ],
+ "initial_T_K": [
+  300.0,
+  300.0
+ ],
+ "gamma": 1.4,
+ "R_J_kgK": 287.0,
+ "port_area_m2": 0.010000000000000002,
+ "Cd": 0.8,
+ "initial_action": "open port at t=0",
+ "external_heat_J": 0,
+ "external_mass_kg": 0,
+ "reference": "no reference transient (TECH)",
+ "pochodzenie": "agent: wartości z inputs/fixture_TECH/K10_1/case_P.json; port_area_m2 = A_max = b·L klapy (w biegu A = A_geo(θ) z M11); źródło Q̇(t) w karcie TECH case_P.json (tools/gen_K10_2.py)"
+}

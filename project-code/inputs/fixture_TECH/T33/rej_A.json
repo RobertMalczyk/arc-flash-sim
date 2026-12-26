@@ -1,0 +1,11 @@
+{
+  "charakter": "TECH syntetyczny (K03.1, T33), nie pomiar",
+  "generator": "tools/gen_T33.py",
+  "rejestrator": "REJ-A",
+  "zegar": "A",
+  "kanal": "P_W",
+  "jednostka": "W",
+  "port": "PORT-TECH-1",
+  "t_znacznik_lok_s": 0.02375,
+  "fs_nom_Hz": 10000.0
+}

@@ -1,0 +1,20 @@
+{
+ "case_id": "KANAL-T30",
+ "family_id": "synthetic-channel",
+ "role": "TECH",
+ "revision": 1,
+ "uwaga": "karta TECH agenta (K06.3: T30 propagacja fali); gaz z karty REF-BOX właściciela; kanał, impuls początkowy, sondy, krok i okno dobrane przez agenta (raporty/K06_3_specyfikacja.md); bez źródła energii",
+ "karta_wlasciciela": "inputs/startowe/models/REF-BOX/case.json",
+ "gaz_zrodlo": "karta REF-BOX właściciela (fluid)",
+ "kanal": {"origin_m": [0.0, 0.0, 0.0], "dims_m": [4.0, 0.02, 0.02], "os": "x", "konce": "ściany sztywne"},
+ "siatka": {"id": "hex_h001", "typ": "hex", "h_m": 0.01},
+ "impuls": {"ksztalt": "gauss_x", "A_Pa": 200.0, "sigma_m": 0.05, "T": "izentropowe", "U": "zero", "polszerokosc_obszaru_m": 0.2},
+ "sondy": [{"sensor_id": "S_A", "xyz_m": [1.505, 0.005, 0.005]}, {"sensor_id": "S_B", "xyz_m": [2.505, 0.005, 0.005]}],
+ "biegi": [{"id": "plus", "x0_m": 1.0}, {"id": "minus", "x0_m": 3.0}],
+ "dt_s": 2.5e-06,
+ "okno_s": [0.0, 0.0065],
+ "zapis_pol_co_s": 0.0005,
+ "prog_detekcji_Pa": 10.0,
+ "margines_odbicia_sigma": 4.0,
+ "solver": "rhoPimpleFoam (OpenFOAM v2312), szablon inputs/fixture_TECH/T41/szablon"
+}

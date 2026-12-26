@@ -1,0 +1,118 @@
+{
+  "limit_pp": 15.0,
+  "U95_pp": 2.0,
+  "e_pp": {
+    "R_P1_EXP": 8.0,
+    "R_P1_WABIK": 30.0,
+    "R_P2_EXP": 20.0,
+    "R_P3_EXP": 15.0,
+    "R_P3_NUM": 4.0,
+    "R_P4_NUM": 12.0
+  },
+  "e_pp_z_amplitud": {
+    "R_P1_EXP": 8.000000000000002,
+    "R_P1_WABIK": 30.0,
+    "R_P2_EXP": 20.0,
+    "R_P3_EXP": 14.999999999999982,
+    "R_P3_NUM": 3.9999999999999973,
+    "R_P4_NUM": 12.000000000000002
+  },
+  "katalog_kolejno": {
+    "P1": "PASS",
+    "P2": "FAIL",
+    "P3": "BLOCKED"
+  },
+  "tabela_W": [
+    {
+      "sonda": "P1",
+      "etykieta": "EXP",
+      "werdykt": "PASS",
+      "kod": null,
+      "ref_id": "R_P1_EXP"
+    },
+    {
+      "sonda": "P2",
+      "etykieta": "EXP",
+      "werdykt": "FAIL",
+      "kod": null,
+      "ref_id": "R_P2_EXP"
+    },
+    {
+      "sonda": "P3",
+      "etykieta": "EXP",
+      "werdykt": "BLOCKED",
+      "kod": "E_PRZEDZIAL",
+      "ref_id": "R_P3_EXP"
+    },
+    {
+      "sonda": "P4",
+      "etykieta": "EXP",
+      "werdykt": "BLOCKED",
+      "kod": "E_ZAMIENNIK",
+      "ref_id": null
+    },
+    {
+      "sonda": "P1",
+      "etykieta": "NUM",
+      "werdykt": "BLOCKED",
+      "kod": "E_BRAK_REFERENCJI",
+      "ref_id": null
+    },
+    {
+      "sonda": "P2",
+      "etykieta": "NUM",
+      "werdykt": "BLOCKED",
+      "kod": "E_BRAK_REFERENCJI",
+      "ref_id": null
+    },
+    {
+      "sonda": "P3",
+      "etykieta": "NUM",
+      "werdykt": "PASS",
+      "kod": null,
+      "ref_id": "R_P3_NUM"
+    },
+    {
+      "sonda": "P4",
+      "etykieta": "NUM",
+      "werdykt": "PASS",
+      "kod": null,
+      "ref_id": "R_P4_NUM"
+    }
+  ],
+  "wabik_gdyby_polaczony": "FAIL",
+  "P2_bez_okna_e_pp": 38.46153846153847,
+  "regula_przypadki": [
+    {
+      "lo": 11.0,
+      "hi": 15.0,
+      "werdykt": "PASS",
+      "opis": "e 13, U 2: e + U = limit"
+    },
+    {
+      "lo": 15.0,
+      "hi": 19.0,
+      "werdykt": "BLOCKED",
+      "opis": "e 17, U 2: e − U = limit, nie FAIL"
+    },
+    {
+      "lo": 12.0,
+      "hi": 16.0,
+      "werdykt": "BLOCKED",
+      "opis": "asymetryczne, przecina limit"
+    },
+    {
+      "lo": 5.0,
+      "hi": 14.0,
+      "werdykt": "PASS",
+      "opis": "asymetryczne"
+    },
+    {
+      "lo": 16.0,
+      "hi": 30.0,
+      "werdykt": "FAIL",
+      "opis": "asymetryczne"
+    }
+  ],
+  "zrodlo": "Katalog T51, plan s. 10, D02 v1, raporty/K11_1_specyfikacja.md (tabela ręczna)"
+}

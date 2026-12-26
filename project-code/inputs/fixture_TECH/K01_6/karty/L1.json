@@ -1,0 +1,47 @@
+{
+  "karta_id": "L1",
+  "pdf": "inputs/fixture_TECH/K01_6/K01_6_rysunki.pdf",
+  "sha256_pdf": "3f038eddababd264b18ebbf98130ad5454e4945450f8e5d26a4e1aca5347d212",
+  "strona": 1,
+  "rysunek": "rys. 1",
+  "obszar_pt": [
+    25.2,
+    93.6,
+    392.4,
+    316.8
+  ],
+  "osie": {
+    "x": {
+      "wielkosc": "czas",
+      "jednostka": "ms"
+    },
+    "lewa": {
+      "wielkosc": "prad",
+      "jednostka": "kA"
+    },
+    "prawa": {
+      "wielkosc": "napiecie",
+      "jednostka": "V"
+    }
+  },
+  "krzywe": [
+    {
+      "kanal_id": "SYN6-i",
+      "os": "lewa",
+      "kolor": "#0000ff",
+      "szerokosc_pt": 0.95,
+      "wielkosc": "prad"
+    },
+    {
+      "kanal_id": "SYN6-u",
+      "os": "prawa",
+      "kolor": "#007f00",
+      "szerokosc_pt": 0.95,
+      "wielkosc": "napiecie",
+      "uciecie": "przedzialy",
+      "uciecie_powod": "szpilka napięcia przy zapłonie urywa się płasko na górnej krawędzi ramki"
+    }
+  ],
+  "dpi_raster": 600,
+  "opis": "Karta rysunku syntetycznego K01.6 (TECH, nie pomiar); obszar luźny wokół ramki, ramkę wyznacza narzędzie."
+}

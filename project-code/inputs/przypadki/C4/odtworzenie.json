@@ -1,0 +1,23 @@
+{
+ "opis": "Konfiguracja K17.1 (C4). Nazwy katalogów ustalone przed startami; istniejący katalog powoduje odmowę narzędzia.",
+ "starty": ["runs/K17-START-3", "runs/K17-START-4"],
+ "lista_startow": "inputs/przypadki/C4/starty.json",
+ "klasyfikacja": "inputs/przypadki/C4/klasyfikacja.json",
+ "tabela_sesji": "raporty/K17_1_sesje/tabela_sesji.json",
+ "taryfy": ["zrodla/taryfy/API-claude-opus-5-5-v1.json", "zrodla/taryfy/API-claude-opus-5-6-v1.json", "zrodla/taryfy/API-claude-fable-5-2-v1.json"],
+ "rejestr": "rejestr/praca_ai.jsonl",
+ "scena_ponowna": "runs/K17-FILM-1",
+ "scena": "runs/K14.3c-20261218T190444-f715b530",
+ "regresje": ["runs/K17-REGRESJA-1", "runs/K17-REGRESJA-2"],
+ "regresja": {"wylaczone": ["test_k14_4.py", "test_k17_1.py", "test_k17_2.py"], "dozwolone_pominiecia": [], "min_testow": 1852},
+ "sesje_bez_transkryptu": ["brak danych (nowa sesja po /clear, 2026-12-06)"],
+ "wskazniki": "raporty/K14_4_raport.md",
+ "wskazniki_przyrost": "K14.4",
+ "dlugi": [
+  ["K08.1, kontrola K9", "Kontrola porównuje dwa znaczniki czasu, a zegar Windows ma dokładność ok. 1 ms. Przy powtórzeniu mogłaby fałszywie dać FAIL testu szczelności (T51). Obliczone liczby od niej nie zależą, a w odebranym przebiegu kontrola przeszła."],
+  ["K08.3, mutacja Z10", "Jedna celowo wprowadzona usterka kodu digitalizacji nie jest wykrywana przez testy tego etapu."],
+  ["K14.3b, dowiązania plików", "Polecenie `ln -s` bez opcji -T może przy powtórzeniu utworzyć pętlę katalogów. Nowsze moduły jej nie tworzą."],
+  ["K14.4, kontrola K19", "Kontrola istnieje, ale nie ma własnego przypadku błędnego ani mutacji."],
+  ["K14.3a, czas biegu", "Powtórzony bieg przepływu trwał 1,80 raza dłużej niż pierwszy. Przyczyny nie ustalono, bo obciążenia komputera nie mierzono. Pola wynikowe w 11 wspólnych chwilach są identyczne."]
+ ]
+}

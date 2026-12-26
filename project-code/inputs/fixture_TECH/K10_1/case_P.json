@@ -1,0 +1,13 @@
+{
+  "case_id": "K10.1-P",
+  "role": "TECH",
+  "opis": "Dwie komory REF-PAIR (0,1 / 0,1 m³), 100 / 100 kPa, 300 K; impuls Q̇ = 90 kW w komorze 1 na [0; 0,05) s; klapa zawias_P.json między komorami; Cd 0,8 w M12",
+  "volumes_m3": [0.1, 0.1],
+  "p_abs_Pa": [100000.0, 100000.0],
+  "initial_T_K": [300.0, 300.0],
+  "gamma": 1.4,
+  "R_J_kgK": 287.0,
+  "Cd": 0.8,
+  "zrodlo": {"region": "komora_1", "Q_W": 90000.0, "okno_s": [0.0, 0.05]},
+  "karta_zawiasu": "zawias_P.json"
+}

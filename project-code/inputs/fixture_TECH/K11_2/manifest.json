@@ -1,0 +1,31 @@
+{
+  "generator": "tools/gen_K11_2.py",
+  "pliki": {
+    "prognoza/Q1.csv": "8061994da7bf877634034dabdd744f5010c9fee86b200aa6b99a252c2bad49a8",
+    "prognoza/Q2.csv": "50c5111d2bf299caefddccf564ad92b97ee842afd776b76cec3979480abac477",
+    "prognoza/Q3.csv": "d47109425327db0515e72176b3f4e2d7fd0d9301531e1d4ff629009da882c3fa",
+    "prognoza/Q4.csv": "c3d407bde8e5d0b92573f8d41e5b3ab6bb0056c7dce7ab81379dd0841a970298",
+    "prognoza/Q5.csv": "30d4d1508c09d60798188bef66ae1d756ce8a00779899c52cfee1fd5f917a209",
+    "prognoza/prognoza.json": "5fc847d9955f8aaf995a18d0fb8bbe6c0553f4244e0df59953f892d183876ea5",
+    "prognoza/freeze.json": "feb71a471f97658c744cabe9dd2b04d6b5afa671362fe561a9762f483be2125b",
+    "prognoza_X4/Q1.csv": "cd1c1fafb67b480dd44175f25668c28fadcab76efd377a656cba1ca3c35a2ef4",
+    "prognoza_X4/Q2.csv": "50c5111d2bf299caefddccf564ad92b97ee842afd776b76cec3979480abac477",
+    "prognoza_X4/Q3.csv": "d47109425327db0515e72176b3f4e2d7fd0d9301531e1d4ff629009da882c3fa",
+    "prognoza_X4/Q4.csv": "c3d407bde8e5d0b92573f8d41e5b3ab6bb0056c7dce7ab81379dd0841a970298",
+    "prognoza_X4/Q5.csv": "30d4d1508c09d60798188bef66ae1d756ce8a00779899c52cfee1fd5f917a209",
+    "prognoza_X4/prognoza.json": "23f9919682bceeb1303a97410612826b66e0bbfd1c1ab881310e69df2a9fb16a",
+    "prognoza_X4/freeze.json": "51e0aedcfcae774401d370237a286d6e3a8042f949b7e9747aeac07d4892de32",
+    "referencje/R_Q1_EXP.csv": "b83422fbb5c65bfb7976aa5e45afa4bd5c7e03ebc755bfba0f7122bf26acc216",
+    "referencje/R_Q1_EXP.json": "3542c6225447fc07e116de01f9e6dea53edd4665ac8df9c4895f21a451f9acb7",
+    "referencje/R_Q2_EXP.csv": "b63a1c57e708b52d746028a1a915087c9dd0171618b16ea3231006dd5a931d13",
+    "referencje/R_Q2_EXP.json": "c45a4b62532329e54cd4994cdb322d9d40387506b1eb55d0bf1c8ec6c9f27093",
+    "referencje/R_Q3_EXP.csv": "4c056c4d2d1798383549b1037ccf15b3d00bafe657d8c1b49f6328915a36b96a",
+    "referencje/R_Q3_EXP.json": "457bbf8a9b745c3a7077fcb8f88b96ca100cf44aa772a40afe7685688452632d",
+    "referencje/R_Q4_EXP.csv": "1fd17fbb25f412243169e6d2ddee51c1720ddfd140a665b7092c02cf660244f2",
+    "referencje/R_Q4_EXP.json": "3da9251de19b0090a83c717122f513f986754a1501aac4c3486f217f9874d786",
+    "referencje/R_Q5_EXP.csv": "38709a35cce8bec2da5a75af91b5a5fc4e8f8bb9d850a2777786b2114126a4df",
+    "referencje/R_Q5_EXP.json": "de7f6fd4c476f23e6c362cf08a904a483d4fe66097f4318773ad37de921f4a16",
+    "referencje/R_Q1_NUM.csv": "d2d995d47aadd0f48c78d3561dbd1a8cac3f6cc0ad84659688dc710a6cb7a879",
+    "referencje/R_Q1_NUM.json": "de8d2591a2898c70608a9ee533e1c8932c0821cbc9d44c8a58dd38c620eac310"
+  }
+}

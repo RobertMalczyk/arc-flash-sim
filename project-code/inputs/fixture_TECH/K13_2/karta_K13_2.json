@@ -1,0 +1,20 @@
+{
+ "opis": "K13.2 (T15) pręt idealnie sprężysto-plastyczny, pełen cykl — karta TECH agenta (wybór geometrii, siatki i cyklu; raporty/K13_2_specyfikacja.md)",
+ "rola": "TECH (wzorzec analityczny, nie dane panelu)",
+ "case_id": "K13.2-PRET",
+ "geometria": {"L_m": 0.2, "b_m": 0.010, "h_m": 0.012, "uwagi": "oś x, podparcie x = 0, koniec x = L; przekrój y ∈ [0; b], z ∈ [0; h]"},
+ "siatka": {"typ": "C3D8", "n_x": 8, "n_y": 1, "n_z": 1, "gradacja_x": 1.2, "uwagi": "x_i = L·(i/n_x)^gradacja_x"},
+ "material": {"karta": "inputs/fixture_TECH/K13_2/stal_idealna.json", "nazwa_ccx": "STAL_TECH"},
+ "podparcie": [
+  {"nset": "PODSTAWA", "dof": [1]},
+  {"nset": "O", "dof": [2, 3]},
+  {"nset": "OY", "dof": [3]},
+  {"nset": "OZ", "dof": [2]}
+ ],
+ "cykl": [
+  {"faza": "obciazenie", "sterowanie": "przemieszczenie", "nset": "KONIEC", "dof": 1, "u_m": 9.2e-4, "przyrost": 0.1},
+  {"faza": "odciazenie", "sterowanie": "zwolnienie", "przyrost": 0.25, "cofniecie_ulamek_eps_y": 0.1, "uwagi": "przed zwolnieniem sprężyste cofnięcie przemieszczeniem o 0,1·(σy/E)·L (uzupełnienie 1 specyfikacji)"}
+ ],
+ "odczyt": {"nset": "PUNKT", "skladowa": "u_x", "dof": 1},
+ "granica": {"u_m": 1.9e-4, "uwagi": "przypadek G: ten sam cykl z u_max poniżej σy·L/E"}
+}

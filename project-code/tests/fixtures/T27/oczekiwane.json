@@ -1,0 +1,62 @@
+{
+  "techniczny": true,
+  "zrodlo": "zapisane ręcznie przed kodem arcflash/audyt.py; uzupełnione 2026-12-06 22:36 o wpis wieloblokowy (10:06:30) przed poprawką kodu",
+  "B": {
+    "wiadomosci_czlowieka": [
+      "2026-01-01T10:00:05+00:00",
+      "2026-01-01T10:05:00+00:00",
+      "2026-01-01T10:06:30+00:00"
+    ],
+    "polecenia_lokalne": 1,
+    "wywolania": 3,
+    "linie_assistant": 4,
+    "tokeny_dedup": {
+      "input": 6,
+      "output": 350,
+      "cache_creation": 1100,
+      "cache_read": 4000,
+      "razem": 5456
+    },
+    "tokeny_naiwne": {
+      "input": 8,
+      "output": 450,
+      "cache_creation": 2100,
+      "cache_read": 4500,
+      "razem": 7058
+    },
+    "czas_ai_s": 75.0,
+    "przerwy_czlowieka_s_gorna_granica": 310.0,
+    "poczatek": "2026-01-01T10:00:00+00:00",
+    "koniec": "2026-01-01T10:07:00+00:00",
+    "modele": {
+      "claude-opus-5-5": 2,
+      "claude-sonnet-5-5": 1
+    }
+  },
+  "D1": {
+    "zgodne": 1,
+    "n": 1,
+    "wpisy_A_bez_sesji": 1
+  },
+  "D2": {
+    "pokryte": 1,
+    "n": 3,
+    "niepokryte": [
+      "2026-01-01T10:05:00+00:00",
+      "2026-01-01T10:06:30+00:00"
+    ],
+    "tylko_przez_przypisanie_czasem": 0
+  },
+  "D3": {
+    "z_tokenami": 0,
+    "n": 4
+  },
+  "D4": {
+    "w_przedziale": 3,
+    "n": 4
+  },
+  "D5": {
+    "zgodne": 2,
+    "n": 3
+  }
+}

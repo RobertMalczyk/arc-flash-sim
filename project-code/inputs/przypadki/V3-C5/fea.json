@@ -1,0 +1,28 @@
+{
+ "schemat": "FEA-C5-v1",
+ "case_id": "V3-C5",
+ "autor": "Claude Opus 5.6 (claude-opus-5-6), 2026-12-22; spec. raporty/K15_6c_specyfikacja.md",
+ "etykieta": "wariant scenariusza, nie walidacja; NIST = rodzina znana",
+ "uwaga": "Pola jak w karcie panelu V3 (fea_B4.json); przebiegi wejściowe podaje się w poleceniu, a ich SHA zapisuje wynik.",
+ "siatki": {
+  "FEA_B": {"n": [28, 40], "rola": "siatka przekazania z K15.6a"},
+  "FEA_S": {"id": "FEA_panel_40x56", "n": [40, 56], "rola": "siatka obliczeniowa panelu"}
+ },
+ "element": "S4",
+ "zbior": "panel_y_max",
+ "podpory": {"rodzaj": "brzeg", "dof": [1, 2, 3, 4, 5, 6]},
+ "material_ccx": "STAL_DEMO",
+ "plastycznosc": {"model": "idealna", "Re_Pa": 235000000.0, "zrodlo": "karta.json panel.material.Re_Pa (jak V3)"},
+ "punkt_m": [0.4572, 2.0193, 1.143],
+ "punkty_kontrolne_m": [[0.4572, 2.0193, 1.143], [0.1072, 2.0193, 1.143], [0.8072, 2.0193, 1.143], [0.4572, 2.0193, 0.643], [0.4572, 2.0193, 1.643]],
+ "obciazenie": {"kolumna": "p_panel_Pa", "region_gazu": "przedzial_luku", "region_drugi": "otoczenie", "dp_ref_Pa": 10000.0, "punkt_zero": true, "nazwa_amplitudy": "DP"},
+ "T45": {"przesuniecie_O_m": [0.1, 0.0, 0.0]},
+ "T13": {"g_x_Pa_m": 6000.0, "g_z_Pa_m": 10000.0, "trojkat_t_s": [0.0, 0.005, 0.01], "chwile_R1_ulamek_okna": [0.1, 0.2, 0.44, 0.6, 1.0]},
+ "dynamika": {"dt_s": 0.0001, "alpha_hht": -0.05, "nlgeom": true, "tlumienie": null, "zapis_sceny_co_przyrostow": 10},
+ "czestosc": {"n_postaci": 4},
+ "H2": {"przedzial": "przedzial_luku", "prog_dV_V": 0.01},
+ "X3": {"inc": 30},
+ "srednia_koncowa_s": [0.08, 0.1],
+ "prog_PEEQ_pola": 0.0001,
+ "timeout_ccx_s": 7200
+}

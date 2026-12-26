@@ -1,0 +1,28 @@
+{
+  "case_id": "REF-PAIR-TECH-wyplyw_krytyczny",
+  "family_id": "synthetic-pair-TECH",
+  "role": "TECH",
+  "model": "two rigid adiabatic lumped chambers; same ideal gas",
+  "volumes_m3": [
+    0.1,
+    100.0
+  ],
+  "p_abs_Pa": [
+    300000,
+    1000
+  ],
+  "initial_T_K": [
+    300,
+    300
+  ],
+  "gamma": 1.4,
+  "R_J_kgK": 287.0,
+  "port_area_m2": 0.001,
+  "Cd": 1.0,
+  "initial_action": "open port at t=0",
+  "external_heat_J": 0,
+  "external_mass_kg": 0,
+  "reference": "agent: closed-form isentropic choked blowdown of chamber 1 (raporty/K09_1_specyfikacja.md)",
+  "pochodzenie": "agent: kopia REF-PAIR/case.json, zmiana ['Cd', 'p_abs_Pa', 'volumes_m3'] (tools/gen_K09_1.py)",
+  "cel": "T10 dynamicznie: dławienie przez cały bieg, wzorzec zamknięty"
+}

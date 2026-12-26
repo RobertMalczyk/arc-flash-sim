@@ -1,0 +1,43 @@
+{
+  "karta_id": "F2",
+  "pdf": "inputs/fixture_TECH/K01_5/K01_5_rysunki.pdf",
+  "sha256_pdf": "52020532799bd52540aa3aa28b9fb98a3093c3bd36292e491dd8900921620ffd",
+  "strona": 1,
+  "rysunek": "rys. 1b",
+  "obszar_pt": [
+    10.8,
+    352.8,
+    493.2,
+    619.2
+  ],
+  "osie": {
+    "x": {
+      "wielkosc": "czas",
+      "jednostka": "ms"
+    },
+    "lewa": {
+      "wielkosc": "cisnienie",
+      "jednostka": "kPa"
+    }
+  },
+  "krzywe": [
+    {
+      "kanal_id": "SYN-p6",
+      "os": "lewa",
+      "kolor": "#ff0000",
+      "szerokosc_pt": 1.0,
+      "wielkosc": "cisnienie",
+      "typ_cisnienia": "przyrost"
+    },
+    {
+      "kanal_id": "SYN-p4",
+      "os": "lewa",
+      "kolor": "#bf00bf",
+      "szerokosc_pt": 1.0,
+      "wielkosc": "cisnienie",
+      "typ_cisnienia": "przyrost"
+    }
+  ],
+  "dpi_raster": 600,
+  "opis": "Karta rysunku syntetycznego K01.5 (TECH, nie pomiar); obszar luźny wokół ramki, ramkę wyznacza narzędzie."
+}

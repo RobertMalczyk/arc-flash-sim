@@ -1,0 +1,150 @@
+{
+  "schemat": "K15.5-blokady-v1",
+  "opis": "Przyczyny BLOCKED i warunki odblokowania wielkości V3 (wiersze 74–78 macierzy v078), zapisane przed oceną M18 (R24.3, spec. raporty/K15_5_specyfikacja.md §3). Pola braki_K15_1 to wykaz z runs/K15.1-20261214T113432-985fad8d/wielkosci_V3.csv (kolumna braki) z rozwinięciem odwołania S08:W2 do braków W2. Treść każdego braku (brak, wpływ, odblokowanie) moduł bierze dosłownie z results.json K15.1 (kontrole.K5.wielkosci). Tu: przyczyny spoza K15.1 i warunek odblokowania wielkości.",
+  "autor": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-16, sesja 884aa6b2; przed kodem i przed oceną",
+  "kategorie": ["znany_blad", "decyzja_zakresu", "brak_danych", "warunek_techniczny"],
+  "kategorie_opis": {
+    "znany_blad": "znana wada prognozy z odebranego etapu; plan, „Decyzje o przejściu dla każdej bramki G”: przy kilku przyczynach raport wymienia wszystkie, a znany błąd ma pierwszeństwo przed brakiem danych; statusu wielkości nie zmienia, bo porównania nie wykonano",
+    "decyzja_zakresu": "poza zakresem decyzją właściciela (klasyfikacja C3)",
+    "brak_danych": "brak danych źródła (wykaz K15.1)",
+    "warunek_techniczny": "warunek techniczny po stronie prognozy albo ramy oceny"
+  },
+  "wspolne": {
+    "znany_blad_p": {
+      "kategoria": "znany_blad",
+      "tekst": "K15.3b ODEBRANY_WYNIK_FAIL (kryterium C, K11): klapa nie porusza się w siatce CFD, a jej pracę ujęto jako źródło energii. Wpływ na ciśnienia przedziałów i panelu: do 9% maksymalnego nadciśnienia (okno 30–100 ms, D-V3-PORT v4). Statusu tej wielkości nie zmienia: porównania nie wykonano.",
+      "dowod": "raporty/K15_3b_raport.md; macierz v078 wiersze 158–159; runs/K15.4a-20261216T114509-f732f38d/results.json etykiety.E1"
+    },
+    "znany_blad_u": {
+      "kategoria": "znany_blad",
+      "tekst": "K15.3b ODEBRANY_WYNIK_FAIL (kryterium C, K11): klapa nie porusza się w siatce CFD, a jej pracę ujęto jako źródło energii. Wpływ na ciśnienie panelu: do 9% maksymalnego nadciśnienia (okno 30–100 ms, D-V3-PORT v4). Obciążenie panelu w K15.4a pochodzi z tego przebiegu, więc wada przechodzi na u. Statusu tej wielkości nie zmienia: porównania nie wykonano.",
+      "dowod": "raporty/K15_3b_raport.md; macierz v078 wiersze 158–159; runs/K15.4a-20261216T114509-f732f38d/results.json etykiety.E1"
+    },
+    "zakres_p": {
+      "kategoria": "decyzja_zakresu",
+      "tekst": "D01 v2 (właściciel, 2026-12-14): V3 to pokaz techniczny na geometrii demo, a moc to scenariusz zadany, nie pomiar. Prognoza nie dotyczy geometrii ani próby źródła: rodzina klucza obserwacji V3-DEMO różni się od rodziny referencji.",
+      "dowod": "decyzje/D01.md (v2); zrodla/karty_V3/DEMO-V3.json; runs/K15.1-20261214T113432-985fad8d/results.json odbior.klasy (S08 i S04: demo)"
+    },
+    "zakres_u": {
+      "kategoria": "decyzja_zakresu",
+      "tekst": "D01 v2 (właściciel, 2026-12-14): V3 to pokaz techniczny na geometrii demo. Panel V3 (blacha demo, podpory E7, D-V3-PODPORY v1) nie jest tylną osłoną przedziału kablowego Togay. Rodzina klucza obserwacji V3-DEMO różni się od rodziny referencji.",
+      "dowod": "decyzje/D01.md (v2); decyzje/D-V3-PODPORY.md (v1); zrodla/karty_V3/DEMO-V3.json"
+    },
+    "t09_p": {
+      "kategoria": "warunek_techniczny",
+      "tekst": "Niepewność numeryczna sond V3 nieustalona: T09 V3 BLOCKED (K15.3c, wiersz 162 macierzy, D-V3-T09 v1 bez czwartego poziomu). U95 porównania nie miałaby składnika dyskretyzacji.",
+      "dowod": "runs/K15.3c-20261216T074758-02280148/results.json (T09_wiersz); decyzje/D-V3-T09.md"
+    },
+    "m18_u": {
+      "kategoria": "warunek_techniczny",
+      "tekst": "M18 (arcflash/ocena.py, przypięty w manifeście zamrożenia E3, bez zmian w B5) nie ma metryk przemieszczenia. Przy zgodnej referencji daje E_METRYKA (przypadek X8 tej oceny). Potrzebne rozszerzenie M18 o metryki u (u_dyn, u_res, u_max) z limitem 20% (D02 v1, T24/T25) i regułą zera s. 10, z własnym odbiorem T51.",
+      "dowod": "arcflash/ocena.py (LIMITY_PP, stosowalna); runs/ZAMROZENIE-E3-20261214T065508-035d5a14/zamrozenie_E3.json; przypadek X8"
+    }
+  },
+  "wiersze": [
+    {
+      "wiersz": 74, "etap": "K15", "test": "T22", "wariant": "EXP E5", "etykieta": "EXP",
+      "wielkosc": "p(t) w komorach V3 (sondy S1_wyl, S2_luk, S3_panel)",
+      "W": ["W1"],
+      "cel": "E5: NIST TN 2188, próba 2-19 (zrodla/karty_V3/NIST-2-19.json)",
+      "pakiet": "p", "obserwacje": ["S1_wyl", "S2_luk", "S3_panel"], "metryki": ["pik_dp", "impuls_dp", "nrmse"],
+      "kod_oczekiwany": "E_BRAK_REFERENCJI",
+      "braki_K15_1": ["S08:geometria.przedzialy", "S08:czujniki_p", "S08:zegar_t0", "S08:W2", "S08:port_pomiaru"],
+      "przyczyny_spoza_K15_1": ["znany_blad_p", "zakres_p", "t09_p"],
+      "odblokowanie": {
+        "dane": "jednoznaczne przypisanie czujników PT1–PT4 próby 2-19 do przedziałów ze współrzędnymi; definicja t = 0 osi rys. 39 i 44 albo surowe dane KEMA z kanałem TRIG; wymiary wewnętrzne przedziałów i przegród (GE M-36); surowe U(t) i I(t) z miejscem pomiaru i definicją energii łuku. Krzywe p(t) obu przedziałów są w publikacji (rys. 39, s. 80, ±3%), ale bez tych danych nie da się ich przypisać do sond.",
+        "od_kogo": "NIST i NRC (TN 2188), KEMA (laboratorium próby), rysunki GE M-36 od producenta albo NIST",
+        "wielkosc": "Δp(t) = p − p(t_zapłonu) [Pa] w przedziale wyłącznika i przedziale łuku; moc łuku P(t) [W] na wejściu Replay",
+        "zakres": "od zapłonu co najmniej do 0,2 s (okno rys. 39), z próbkowaniem rozdzielającym pik; pik, impuls i NRMSE oceniane osobno (T22)",
+        "dalej": "odbudowa V3 na geometrii źródła (kroki B2–B4 od nowa, nowy budżet solverów: decyzja właściciela D04), nowa prognoza zamrożona z kluczem rodziny E5, karta referencji z U95, U95 numeryczna sond (T09)"
+      }
+    },
+    {
+      "wiersz": 75, "etap": "K15", "test": "T24", "wariant": "EXP u resztkowe", "etykieta": "EXP",
+      "wielkosc": "u_res środka panelu V3 (węzeł 1265, składowa y)",
+      "W": ["W4"],
+      "cel": "E8: Togay, pomiar po próbie, tab. III (zrodla/karty_V3/TOGAY.json)",
+      "pakiet": "u", "obserwacje": ["U_C"], "metryki": ["u_res"],
+      "kod_oczekiwany": "E_BRAK_REFERENCJI",
+      "braki_K15_1": ["S04:panel.wymiary", "S04:panel.grubosc", "S04:material", "S04:podpory", "S04:u_res", "S04:pomiar_u.metoda_dokladnosc", "S04:proba", "S04:wejscie_energii_proby", "S04:geometria.przedzialy", "S04:odciazenie.w_probie"],
+      "przyczyny_spoza_K15_1": ["znany_blad_u", "zakres_u", "u_res_stan", "u_res_model", "m18_u"],
+      "przyczyny_wlasne": {
+        "u_res_stan": {
+          "kategoria": "warunek_techniczny",
+          "tekst": "Prognoza nie ma stanu po zdjęciu obciążenia i zaniku drgań: okno K15.4a to 0–100 ms, a w 100 ms panel jeszcze drga (u_y = −0,395 mm). Plan: bez ustalonego stanu po odciążeniu zachowujemy u(t), a u_res ma status BLOCKED.",
+          "dowod": "runs/K15.4a-20261216T114509-f732f38d/przebieg_u.csv (wiersz t = 0,1 s)"
+        },
+        "u_res_model": {
+          "kategoria": "warunek_techniczny",
+          "tekst": "Model panelu K15.4a jest sprężysty (bez plastyczności), więc u_res z tego modelu wynosi 0 z definicji. Ilościowe u_res wymaga krzywej plastycznej materiału i warunków podparcia. Przy wartości bliskiej zera potrzebny jest limit absolutny w mm zapisany przed testem i granica detekcji pomiaru (plan s. 10).",
+          "dowod": "raporty/K15_4_specyfikacja.md; runs/K15.4a-20261216T114509-f732f38d/results.json etykiety.E6"
+        }
+      },
+      "odblokowanie": {
+        "dane": "punkt, składowa, rodzaj (trwałe po odciążeniu?) i metoda pomiaru 5,0 mm z tab. III z dokładnością i granicą detekcji; wymiary, grubość, materiał z krzywą plastyczną i rozmieszczenie mocowań tylnej osłony; prąd i oscylogramy U, I próby",
+        "od_kogo": "autorzy publikacji Togay (S04) i laboratorium DEKRA (raport próby)",
+        "wielkosc": "u_res [mm] w punkcie i składowej pomiaru, stan po zdjęciu obciążenia i zaniku drgań",
+        "zakres": "jedna wartość po próbie z U95; limit absolutny w mm zapisany przed testem (reguła zera s. 10)",
+        "dalej": "model panelu z plastycznością na geometrii osłony, bieg do odciążenia i zaniku drgań, rozszerzenie M18 o metrykę u_res z odbiorem T51, nowa prognoza zamrożona z kluczem E8"
+      }
+    },
+    {
+      "wiersz": 76, "etap": "K15", "test": "T24", "wariant": "EXP u dynamiczne", "etykieta": "EXP",
+      "wielkosc": "u(t) środka panelu V3 (węzeł 1265, składowa y)",
+      "W": ["W8"],
+      "cel": "brak źródła: S04 i S08 nie mają zapisu u(t)",
+      "pakiet": "u", "obserwacje": ["U_C"], "metryki": ["u_dyn"],
+      "kod_oczekiwany": "E_BRAK_REFERENCJI",
+      "braki_K15_1": ["S04:pomiar_u_t", "S08:pomiar_u_t"],
+      "przyczyny_spoza_K15_1": ["znany_blad_u", "zakres_u", "u_dyn_zbieznosc", "m18_u"],
+      "przyczyny_wlasne": {
+        "u_dyn_zbieznosc": {
+          "kategoria": "warunek_techniczny",
+          "tekst": "Zbieżność u(t) wykazano tylko dla szczytu w 47 ms (K15.4b, T09 u_max). Po 60 ms zbieżności u(t) nie wykazano.",
+          "dowod": "runs/K15.4b-20261216T142607-d2219541/results.json; macierz v078 wiersz 166"
+        }
+      },
+      "odblokowanie": {
+        "dane": "zapis u(t) panelu metodą DIC albo LVDT z położeniem punktu, składową i wspólnym zegarem z zapłonem łuku",
+        "od_kogo": "nowa próba laboratoryjna albo autorzy lub laboratorium, jeśli taki zapis istnieje (S04 i S08 go nie podają)",
+        "wielkosc": "u(t) [mm] w punkcie panelu, składowa normalna",
+        "zakres": "od zapłonu co najmniej 0–100 ms (szczyt V3 ok. 47 ms), próbkowanie co ≤ 1 ms",
+        "dalej": "rozszerzenie M18 o metrykę u_dyn z odbiorem T51, zbieżność u(t) w całym oknie, prognoza zamrożona z kluczem tej próby"
+      }
+    },
+    {
+      "wiersz": 77, "etap": "K15", "test": "T25", "wariant": "NUM ciśnienie", "etykieta": "NUM",
+      "wielkosc": "p(t) w komorach V3 (sondy S1_wyl, S2_luk, S3_panel)",
+      "W": ["W6"],
+      "cel": "N3: Togay, CFD autorów, rys. 7 i 9 (zrodla/karty_V3/TOGAY.json)",
+      "pakiet": "p", "obserwacje": ["S1_wyl", "S2_luk", "S3_panel"], "metryki": ["pik_dp"],
+      "kod_oczekiwany": "E_BRAK_REFERENCJI",
+      "braki_K15_1": ["S04:rysunek_p_CFD", "S04:geometria.przedzialy", "S04:odciazenie_modelu"],
+      "przyczyny_spoza_K15_1": ["znany_blad_p", "zakres_p", "t09_p"],
+      "odblokowanie": {
+        "dane": "położenie punktów monitorowania ciśnienia z rys. 7 i 9 i przebiegi p(t) w tych punktach (liczby albo wykres z osiami); wymiary przedziałów, komina i kanału wyrzutu (CAD); wymiary, pole i osadzenie klap otwierających się przy 1,5 bar",
+        "od_kogo": "autorzy publikacji Togay (S04; dane „available on request”)",
+        "wielkosc": "p(t) [Pa] z CFD autorów w przedziale i kominie; ten sam pik, ta sama lokalizacja i definicja maksimum (T25)",
+        "zakres": "okno obliczenia autorów; pik w zgodnej lokalizacji i oknie",
+        "dalej": "V3 na geometrii S04 (nowe biegi: decyzja właściciela D04), prognoza zamrożona z kluczem N3, karta NUM z U95"
+      }
+    },
+    {
+      "wiersz": 78, "etap": "K15", "test": "T25", "wariant": "NUM u panelu", "etykieta": "NUM",
+      "wielkosc": "u_max środka panelu V3 (węzeł 1265, składowa y)",
+      "W": ["W5"],
+      "cel": "N3: Togay, FEA autorów, 40,0 mm tab. II (zrodla/karty_V3/TOGAY.json)",
+      "pakiet": "u", "obserwacje": ["U_C"], "metryki": ["u_max"],
+      "kod_oczekiwany": "E_BRAK_REFERENCJI",
+      "braki_K15_1": ["S04:panel.wymiary", "S04:panel.grubosc", "S04:material_modelu", "S04:podpory_modelu", "S04:obciazenie_modelu", "S04:stan_klap"],
+      "przyczyny_spoza_K15_1": ["znany_blad_u", "zakres_u", "m18_u"],
+      "odblokowanie": {
+        "dane": "wymiary i grubość osłony, model materiału, warunki brzegowe i przebieg obciążenia (p na osłonie) z FEA autorów; stan klap przypadku (a); definicja 40,0 mm (punkt, składowa, chwila)",
+        "od_kogo": "autorzy publikacji Togay (S04)",
+        "wielkosc": "u_max [mm] z FEA autorów, ten sam panel, okno i definicja maksimum (T25)",
+        "zakres": "przebieg obciążenia autorów (sprzeczność „Static Structural” a „transient” do wyjaśnienia)",
+        "dalej": "panel V3 na geometrii S04, rozszerzenie M18 o metrykę u_max z odbiorem T51, prognoza zamrożona z kluczem N3"
+      }
+    }
+  ]
+}
